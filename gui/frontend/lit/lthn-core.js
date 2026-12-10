@@ -18,8 +18,8 @@
  *           <lthn-status-dot> <lthn-state-pill> <lthn-sparkline> <lthn-divider>
  *           <lthn-input> <lthn-field> <lthn-toggle> <lthn-brand-mark>
  */
-import { LitElement, html, nothing } from "https://esm.run/lit@3.1.4";
-import { unsafeHTML } from "https://esm.run/lit@3.1.4/directives/unsafe-html.js";
+import { LitElement, html, nothing } from "lit";
+import { unsafeHTML } from "lit/directives/unsafe-html.js";
 
 const define = (name, cls) => { if (!customElements.get(name)) customElements.define(name, cls); };
 const FA = { solid: "fas", regular: "far", light: "fal", duotone: "fad", brands: "fab" };

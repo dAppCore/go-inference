@@ -87,7 +87,7 @@ func main() {
 	setupSystemTray(app, trayService, dashboardService, dockerService, containerService, serveService)
 
 	// Show dashboard on first launch.
-	app.Event.RegisterApplicationEventHook(events.Common.ApplicationStarted, func(event *application.ApplicationEvent) {
+	app.Event.OnApplicationEvent(events.Common.ApplicationStarted, func(event *application.ApplicationEvent) {
 		if w, ok := app.Window.Get("dashboard"); ok {
 			w.Show()
 			w.Focus()
@@ -106,10 +106,16 @@ func main() {
 	}
 }
 
-// spaHandler serves static files with SPA fallback for client-side routing.
+// spaHandler serves static files with SPA fallback for client-side routing,
+// and Wails' own /wails/runtime.js (the page calls the Go services through it).
 func spaHandler(fsys fs.FS) http.Handler {
 	fileServer := http.FileServer(http.FS(fsys))
+	wails := application.BundledAssetFileServer(fsys)
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if core.HasPrefix(r.URL.Path, "/wails/") {
+			wails.ServeHTTP(w, r)
+			return
+		}
 		path := core.TrimPrefix(r.URL.Path, "/")
 		if path == "" {
 			path = "index.html"

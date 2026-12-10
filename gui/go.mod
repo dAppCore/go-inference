@@ -3,8 +3,8 @@ module github.com/dappcore/go-inference/gui
 go 1.26.2
 
 require (
-	github.com/dappcore/go-inference/go v0.14.1-0.20261210121324-dd1db0c5e6d3
-	github.com/wailsapp/wails/v3 v3.0.0-alpha2.117
+	github.com/dappcore/go-inference/go v0.15.0
+	github.com/wailsapp/wails/v3 v3.0.0-alpha2.121
 	golang.org/x/sys v0.47.0
 )
 

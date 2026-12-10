@@ -8,7 +8,10 @@ import '../lit/lthn-core.js';
 import '../lit/lthn-charts.js';
 import '../lit/lthn-datatable.js';
 
+import { provideZonelessChangeDetection } from '@angular/core';
 import { bootstrapApplication } from '@angular/platform-browser';
 import { App } from './app/app';
 
-bootstrapApplication(App).catch((err) => console.error(err));
+// Zoneless: the app is signals throughout (no zone.js is loaded, so without
+// this Angular refuses to start — NG0908, and the window stays blank).
+bootstrapApplication(App, { providers: [provideZonelessChangeDetection()] }).catch((err) => console.error(err));

@@ -65,6 +65,15 @@ jobs:
         shell: bash
         run: go test -count=1 ./tui/...
 
+      # The desktop app (Wails). macOS only: Linux needs the GTK/WebKit dev
+      # headers and Windows the WebView2 SDK, which these runners don't carry.
+      # It was never run in CI, and two regressions slipped through unseen.
+      - name: GUI suite (workspace)
+        if: matrix.os_name == 'macos'
+        working-directory: gui
+        shell: bash
+        run: go test -count=1 ./...
+
       - name: Examples compile + vet (workspace — the acceptance surface)
         working-directory: examples
         shell: bash
