@@ -326,7 +326,9 @@ func TestAcceptManagerReviewChangesReportsGitAndBoundaryFailures(t *testing.T) {
 	t.Run("source fetch", func(t *testing.T) {
 		fixture := ready(t)
 		fixture.runner.setFailure(func(command Command) bool {
-			return workspaceContainsArgument(command.Args, "fetch") && workspaceCommandContains(command, fixture.source)
+			// Matched by the source's folder name: the clone URL spells the temp
+			// path its own way (a Windows runner's RUNNER~1 comes back long).
+			return workspaceContainsArgument(command.Args, "fetch") && workspaceCommandContains(command, core.PathBase(fixture.source))
 		})
 		before := acceptanceSourceSnapshot(t, fixture)
 		core.AssertFalse(t, fixture.manager.ReviewChanges(context.Background(), fixture.project, fixture.run, nil).OK)
