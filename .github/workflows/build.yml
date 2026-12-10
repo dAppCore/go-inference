@@ -15,7 +15,7 @@ name: Build
 
 on:
   push:
-    branches: [dev, main]
+    branches: [main]
     tags: ['v*']            # a version tag publishes the REAL release (guarded on-main)
   workflow_dispatch:
 

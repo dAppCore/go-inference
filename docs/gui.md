@@ -1,27 +1,35 @@
 # The LEM desktop app (`gui/`)
 
-`gui/` is the **LEM Desktop** application — a system-tray app for driving and
-watching local training and inference. It is a **side app**: its own module,
-`github.com/dappcore/go-inference/gui`, distinct from the main `github.com/dappcore/go-inference/go`
-module. It is built on **Wails v3** (`v3.0.0-alpha.96`) and, per its package doc,
-ships as a signed native macOS binary (Lethean CIC), a Linux AppImage, and a
-Windows installer.
+`gui/` is **LEM**, the desktop app: pick a local model, serve it, chat with it.
+A second view, the lab, drives and watches training (metrics, the scoring agent,
+the Docker stack). It is its own module, `github.com/dappcore/go-inference/gui`,
+built on **Wails v3** with an Angular + Lit frontend (`gui/frontend/`), and it
+resolves `github.com/dappcore/go-inference/go` and the rest of the estate from
+released tags: it builds with `GOWORK=off`.
 
 Source: `gui/`. The bridge to go-inference's libraries: `gui/internal/lem/`.
 
-## Builds under `go.work` today
+## Chat (the home view)
 
-`gui/go.mod` only lists `github.com/dappcore/go`, Wails v3, and `golang.org/x/sys` in its
-`require` block, yet the code imports `github.com/dappcore/go-inference/go/...` and
-`github.com/dappcore/go-container/go`. Those resolve through the workspace (`go.work`, which
-`use`s `./gui` alongside `./go` and the `external/` submodules). This is
-deliberate: **the external dev branches are not tagged yet**, so the GUI builds
-in workspace mode rather than pinning released module versions. Build it from the
-repo root with the workspace active.
+The model bar lists every model it can find, in lem's store
+(`~/Lethean/lem/models`) and the Hugging Face cache (`$HF_HUB_CACHE`, else
+`$HF_HOME/hub`, else `~/.cache/huggingface/hub`), named by repo id
+(`mlx-community/gemma-4-e4b-it-4bit`). MTP drafters (`*-assistant*`) are left
+out: `lem serve` pairs them by itself. Gemma 4 E4B is preselected.
+
+**Serve** starts `lem serve --model <path>` on `:36911` (replacing a serve the
+app started; one started elsewhere is left alone), and chat streams from it,
+reasoning in the dim channel and the answer below. The serve only accepts
+browser calls from the app's own window (`--cors wails://localhost,http://wails.localhost`).
+
+The app finds `lem` as `LEM_BINARY`, else beside its own executable, else on
+PATH. A plain (non-embed) `lem` needs its GPU kernels: when
+`MLX_METALLIB_PATH` isn't set, the app points it at an `mlx.metallib` beside
+the binary, in `../lib`, or in a dev tree's `build/dist/lib`.
 
 ## Architecture
 
-`main.go` wires five Wails services, sets up the system tray and four windows,
+`main.go` wires six Wails services, sets up the system tray and four windows,
 and runs the app with the macOS activation policy set to *accessory* (a
 menu-bar/tray app, no dock icon). Configuration is read from the environment
 (see below), with sensible fallbacks.
@@ -34,6 +42,7 @@ menu-bar/tray app, no dock icon). Configuration is read from the environment
 | `AgentRunner` | `agent_runner.go` | starts/stops the scoring agent loop |
 | `DockerService` | `docker.go` | controls the Docker Compose stack (Forgejo, InfluxDB, inference) |
 | `ContainerService` | `container_apple.go` | controls a single Apple container via go-container |
+| `ServeService` | `serve.go` | finds models, starts/stops the managed `lem serve`, polls its status |
 | `TrayService` | `tray.go` | the system tray icon, menu, and aggregate snapshot |
 
 #### DashboardService
@@ -92,19 +101,16 @@ Start/Stop Scoring Agent, Open Dashboard / Workbench / Forge (opens
 
 ### Windows and frontend
 
-`main.go`/`tray.go` register four Wails webview windows, all dark
-(`RGB(15,23,42)`), served from the embedded `gui/frontend/` SPA:
+The frontend is one Angular app (`gui/frontend/src`, standalone, zoneless,
+signals throughout) that hosts the design pack's Lit components
+(`gui/frontend/lit`). It calls the Go services by name through the runtime the
+app serves itself (`/wails/runtime.js`, `Call.ByName("main.ServeService.ListModels")`),
+and loads nothing from the network: fonts and icons are bundled from npm. The
+built `gui/frontend/dist` is committed and embedded.
 
-| Window | Route | Notes |
-|--------|-------|-------|
-| `tray-panel` | `/tray` | frameless dropdown attached to the tray icon |
-| `dashboard` | `/dashboard` | shown on first launch |
-| `workbench` | `/workbench` | model scoring, probes |
-| `settings` | `/settings` | |
-
-The frontend is a single `gui/frontend/index.html` served with an SPA fallback
-(`spaHandler`): any unknown path rewrites to `/`, so the routes above are
-client-side.
+`tray.go` registers the windows: `tray-panel` (frameless, attached to the tray
+icon), `dashboard` (titled "LEM", shown on launch), `workbench` and
+`settings`. The SPA has no router, so every window renders the same app.
 
 ## The `gui/internal/lem` bridge
 
@@ -134,6 +140,9 @@ The shim keeps the GUI's call sites (`lem.NewInfluxClient`, `lem.OpenDB`,
 | `LEM_DEPLOY_DIR` | auto-detected | directory holding `docker-compose.yml` |
 | `LEM_CONTAINER_NAME` | `lem-contained` | Apple container name |
 | `LEM_CONTAINER_IMAGE` | (unset → `alpine:latest`) | Apple container image |
+| `LEM_BINARY` | beside the app, else `lem` on PATH | the `lem` the app serves with |
+| `LEM_SERVE_ADDR` | `:36911` | where the managed `lem serve` listens |
+| `LEM_MODELS_DIR` | lem's store + the Hugging Face cache | where the model bar looks |
 
 `LEM_DEPLOY_DIR` is auto-located by `findDeployDir`: it looks for a `deploy/`
 directory containing `docker-compose.yml` next to the executable, then relative
@@ -143,7 +152,10 @@ it to be provided at deploy time.
 
 ## Building
 
-Build with the Wails v3 tooling from the repo root under the active workspace.
-Because the external dependencies resolve through `go.work` (not tagged module
-versions), do not build `gui/` in isolation with `GOWORK=off` until the external
-dev branches are tagged.
+```bash
+cd gui/frontend && npm ci && npx ng build   # only when the frontend changed: dist/ is committed
+cd gui && go build -o lem-gui .             # or: wails3 build
+LEM_BINARY=$PWD/../bin/lem ./lem-gui        # a dev-tree lem; its metallib is found for it
+```
+
+CI runs the gui suite on macOS (`go test ./...` in `gui/`).

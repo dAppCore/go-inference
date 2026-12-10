@@ -81,6 +81,9 @@ func (m *Manager) Start(modelPath, embedModelPath, scheduler string) core.Result
 		args = append(args, "--scheduler", scheduler)
 	}
 	cmd := execabs.Command(m.binary, args...)
+	if lib := metallibFor(m.binary); lib != "" {
+		cmd.Env = append(core.Environ(), "MLX_METALLIB_PATH="+lib)
+	}
 	if err := cmd.Start(); err != nil {
 		return core.Fail(core.Errorf("start %s serve: %w", m.binary, err))
 	}

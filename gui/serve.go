@@ -8,8 +8,8 @@ import (
 	"time"
 
 	core "github.com/dappcore/go"
-	"github.com/dappcore/go-inference/gui/internal/serve"
 	"github.com/dappcore/go-inference/go/serving"
+	"github.com/dappcore/go-inference/gui/internal/serve"
 	"github.com/wailsapp/wails/v3/pkg/application"
 )
 
@@ -21,9 +21,9 @@ const serveStatusPoll = 5 * time.Second
 // model discovery — and mirrors DockerService's shape (Start/Stop/GetSnapshot
 // plus a background statusLoop) so the tray drives it identically.
 type ServeService struct {
-	client    *serve.Client
-	manager   *serve.Manager
-	modelsDir string
+	client     *serve.Client
+	manager    *serve.Manager
+	modelsDirs []string
 
 	mu     sync.RWMutex
 	status serve.Status
@@ -42,15 +42,17 @@ type ServeSnapshot struct {
 
 // NewServeService builds a serve service for a daemon on addr (e.g. ":36911"),
 // spawning lemBinary and discovering models under modelsDir. An empty modelsDir
-// defaults to serve.DefaultModelsDir(); an empty lemBinary resolves "lem" on PATH.
+// means the lem model store plus the Hugging Face cache; an empty lemBinary
+// means a lem beside the app, else "lem" on PATH (serve.ResolveBinary).
 func NewServeService(addr, lemBinary, modelsDir string) *ServeService {
+	dirs := []string{modelsDir}
 	if modelsDir == "" {
-		modelsDir = serve.DefaultModelsDir()
+		dirs = []string{serve.DefaultModelsDir(), serve.HubCacheDir()}
 	}
 	return &ServeService{
-		client:    serve.NewClient(statusURL(addr), readAdminToken),
-		manager:   serve.NewManager(lemBinary, addr),
-		modelsDir: modelsDir,
+		client:     serve.NewClient(statusURL(addr), readAdminToken),
+		manager:    serve.NewManager(serve.ResolveBinary(lemBinary), addr),
+		modelsDirs: dirs,
 	}
 }
 
@@ -94,7 +96,7 @@ func (s *ServeService) GetSnapshot() ServeSnapshot {
 		Up:        st.Up,
 		Managed:   s.manager.Managed(),
 		ModelPath: st.ModelPath,
-		ModelName: core.PathBase(st.ModelPath),
+		ModelName: serve.ModelName(st.ModelPath),
 		Runtime:   st.Runtime,
 	}
 }
@@ -102,7 +104,39 @@ func (s *ServeService) GetSnapshot() ServeSnapshot {
 // ListModels returns the discoverable models the picker offers (walked fresh so
 // a just-downloaded model appears without a restart).
 func (s *ServeService) ListModels() []serve.Model {
-	return serve.DiscoverModels(s.modelsDir)
+	return serve.DiscoverAll(s.modelsDirs...)
+}
+
+// ServeModel is the page's "Start": serve modelPath, replacing a daemon this
+// app started on another model. A serve started elsewhere (lem.sh, launchd) is
+// left alone and reported as an error.
+//
+//	await Call.ByName('main.ServeService.ServeModel', path)
+func (s *ServeService) ServeModel(modelPath string) error {
+	if modelPath == "" {
+		return core.E("ServeService.ServeModel", "pick a model first", nil)
+	}
+	snap := s.GetSnapshot()
+	if snap.Up && !snap.Managed {
+		return core.E("ServeService.ServeModel", "a lem serve this app didn't start is already running on that port", nil)
+	}
+	if snap.Managed {
+		if r := s.manager.Stop(); !r.OK {
+			return r.Err()
+		}
+	}
+	if r := s.manager.Start(modelPath, "", ""); !r.OK {
+		return r.Err()
+	}
+	return nil
+}
+
+// StopServe is the page's "Stop": the daemon this app started, if any.
+func (s *ServeService) StopServe() error {
+	if r := s.manager.Stop(); !r.OK {
+		return r.Err()
+	}
+	return nil
 }
 
 // Start spawns a managed `lem serve` with optional chat model, embeddings model

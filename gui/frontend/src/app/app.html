@@ -1,21 +1,43 @@
 <!-- LEM Desktop — the design pack's native shell over the live tray state. -->
 <div class="win">
-  <div class="titlebar">
-    <span class="lights"><i></i><i></i><i></i></span>
-    <span class="wtitle">LEM Desktop</span>
-    <span class="wtools"><lthn-icon name="magnifying-glass" size="13"></lthn-icon><lthn-icon name="sliders" size="13"></lthn-icon></span>
-  </div>
+  @if (!native) {
+    <div class="titlebar">
+      <span class="lights"><i></i><i></i><i></i></span>
+      <span class="wtitle">LEM</span>
+    </div>
+  }
   <div class="winbody">
     <nav class="rail">
-      <a [class.on]="view() === 'lab'" title="Lab" (click)="view.set('lab')"><lthn-icon name="cube" size="15"></lthn-icon></a>
       <a [class.on]="view() === 'chat'" title="Chat" (click)="view.set('chat')"><lthn-icon name="comments" size="15"></lthn-icon></a>
+      <a [class.on]="view() === 'lab'" title="Lab" (click)="view.set('lab')"><lthn-icon name="cube" size="15"></lthn-icon></a>
       <a class="last" title="Settings"><lthn-icon name="gear" size="15"></lthn-icon></a>
     </nav>
     @if (view() === 'chat') {
       <div class="content chatview">
         <div class="ctoolbar">
           <h1>Chat</h1>
-          <span class="updated">streaming via resource() · thought channel live</span>
+          <select class="picker" aria-label="Model" [value]="lem.chosenModel()"
+                  (change)="lem.chosenModel.set($any($event.target).value)" [disabled]="lem.serveBusy()">
+            @if (lem.localModels().length === 0) { <option value="">no models found</option> }
+            @for (m of lem.localModels(); track m.path) {
+              <option [value]="m.path" [selected]="m.path === lem.chosenModel()">{{ m.name }}</option>
+            }
+          </select>
+          @if (lem.serve().up && lem.serve().modelPath === lem.chosenModel()) {
+            <button class="nbtn danger" (click)="lem.stopServe()" [disabled]="lem.serveBusy() || !lem.serve().managed"
+                    [title]="lem.serve().managed ? 'Stop the model' : 'Started outside the app'">
+              <lthn-icon name="stop" size="10"></lthn-icon> Stop
+            </button>
+          } @else {
+            <button class="nbtn" (click)="lem.serveChosen()" [disabled]="lem.serveBusy() || !lem.chosenModel()">
+              <lthn-icon name="play" size="10"></lthn-icon> {{ lem.serveBusy() ? 'Loading…' : 'Serve' }}
+            </button>
+          }
+          <span class="updated">
+            <lthn-status-dot [attr.variant]="lem.serve().up ? 'ok' : 'idle'"></lthn-status-dot>
+            {{ lem.serve().up ? (lem.serve().modelName || 'serving') : 'no model loaded' }}
+          </span>
+          @if (lem.serveError()) { <span class="warn">{{ lem.serveError() }}</span> }
         </div>
         <lem-chat></lem-chat>
       </div>
@@ -83,8 +105,13 @@
     }
   </div>
   <div class="statusbar">
-    <lthn-status-dot [attr.variant]="snap().stackRunning ? 'ok' : 'idle'" [attr.pulse]="snap().stackRunning ? '' : null"></lthn-status-dot>
-    {{ snap().stackRunning ? 'Services running' : 'Services stopped' }}
+    @if (view() === 'chat') {
+      <lthn-status-dot [attr.variant]="lem.serve().up ? 'ok' : 'idle'"></lthn-status-dot>
+      {{ lem.serve().up ? 'lem serve · ' + (lem.serve().runtime || 'up') : 'lem serve stopped' }}
+    } @else {
+      <lthn-status-dot [attr.variant]="snap().stackRunning ? 'ok' : 'idle'" [attr.pulse]="snap().stackRunning ? '' : null"></lthn-status-dot>
+      {{ snap().stackRunning ? 'Services running' : 'Services stopped' }}
+    }
     @if (lem.bridge() === 'absent') { <span class="warn">· no Wails bridge (browser preview)</span> }
     @if (lem.error()) { <span class="warn">· {{ lem.error() }}</span> }
     <span class="v">LEM v0.1.0</span>

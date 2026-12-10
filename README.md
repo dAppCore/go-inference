@@ -22,7 +22,7 @@ go-inference** — one repo, and (with `task build:embed`) one self-contained bi
 | **Binary** | `cmd/lem` | `lem` — `serve`, `generate`, `ssd`/`sft`/`tune` (training), `pack`/`ebook`, `quant`, `spec` |
 | **Training** | `train/`, `eval/` | LoRA SFT, self-distillation (SSD), MTP tuning, the score cascade + capture, DuckDB/Influx metrics |
 | **Core lib** | `inference`, `model/`, `kv/`, `decode/` | `TextModel`/`Backend`/`Token`/`Message` contracts, model loading, KV cache + portable snapshots, tokenizer + sampler |
-| **GUI** | `gui/` | The LEM desktop app (Wails v3 — system tray + dashboard), a side module (`github.com/dappcore/go-inference/gui`) |
+| **GUI** | `gui/` | The LEM desktop app (Wails v3): pick a local model, serve it, chat; plus the training lab, a side module (`github.com/dappcore/go-inference/gui`) |
 | **State** | `state/`, `agent/` | Wake/Sleep/Fork agent memory, the scoring agent loop |
 
 ## The `lem` binary

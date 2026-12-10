@@ -39,6 +39,12 @@ task metallib:kernels       # kernels/<family>/*.metal -> build/dist/lib/lthn_ke
 - **No bulk perl/sed refactors** — one site at a time, vet after each.
 - Branch **main** (PR in; `dev` is a tag); origin `github.com/dAppCore/go-inference` (push non-force). Task board via the session task tools; git log is the history of record.
 
+## Correctness focus: Gemma 4
+
+Gemma 4 is the default model family; it is the correctness target until stable. Greedy output with
+`--draft auto` must equal `--draft ""` byte for byte (speculation is lossless), and decode should hold
+parity with mlx-lm on the same snapshot — measure both before claiming either.
+
 ## Qwen hybrid — the FACTORY is the ONLY route (#18/#50)
 
 Since 2026-07-19 (`ae095829`) **qwen3_5 / qwen3_5_moe load through the factory** (`model.Assemble` + `arch_session`) with the fused whole-token chain decode (`engine/metal/arch_qwen_fused.go`): every layer (gated-delta / gated-attention, dense or MoE tail) encodes into ONE command buffer with resident state, CB-recorded and replayed per token where servable. It **beat the composed lane on both local hybrids** — 0.8B 217 vs 195 tok/s greedy, 35B-A3B 30 vs 19 — and #50 (2026-07-20) deleted `model/composed` outright: the factory is no longer the default, it is the only route, for every arch.
@@ -48,7 +54,7 @@ Since 2026-07-19 (`ae095829`) **qwen3_5 / qwen3_5_moe load through the factory**
 - **Replay bookkeeping**: `composedChainReplay` (historic name — it is the factory chain's recorder) advances the `attnKVDeviceState.n` counters ITSELF — bumping them again host-side double-advances the position and silently corrupts KV slot addressing (coherent-but-wrong text; caught by the live-walk A/B).
 - **Activation is per-arch, not per-kernel.** `MoEExpertsQuant` is gemma's **GELU**; the qwen lane is **SiLU** (`MoEExpertsQuantSiLU`). Wrong binding = *coherent-but-wrong* text below the greedy argmax threshold. Gate on the byte-level test (`TestMoEExpertsQuantSiLU`), never on "the output reads fine".
 - **A/B recipe** (from a worktree, GPU free): `task build` → `bin/lem`; `MLX_METALLIB_PATH=build/dist/lib/mlx.metallib bin/lem generate -temp 0 -max-tokens N <snapshot>`; greedy output is the correctness oracle. Run default vs `LTHN_QWEN_FUSED=0`.
-- **#50 residue** (see `go/docs/composed-strip-inventory.md` for the full classification): the `composed_*`-named files in engine/metal ARE the factory chain machinery (rename = follow-up); `examples/pkg/packed-moe` retired with the composed API it demonstrated (a factory packed-MoE example is the follow-up); `examples/pkg/hybrid-quant` serves through the factory unchanged. Next gap to close: mlx-lm ~110 tok/s on the 35B vs our 30 — a unified-engine campaign.
+- **#50 residue** (see `go/docs/composed-strip-inventory.md` for the full classification): the `composed_*`-named files in engine/metal ARE the factory chain machinery (rename = follow-up); `examples/pkg/packed-moe` retired with the composed API it demonstrated (a factory packed-MoE example is the follow-up); `examples/pkg/hybrid-quant` serves through the factory unchanged. The 35B-A3B fused MoE decode currently fails (position desync, #41); `LTHN_QWEN_FUSED=0` is correct but slow.
 
 ## Stability Rules (root contract)
 
@@ -74,6 +80,5 @@ Changes to `go/*.go` interfaces affect every consumer simultaneously.
 
 ## Consumers
 
-- **go-mlx** — the airlock/dev tree the metal engine graduated from (this repo is now canonical for `engine/metal`)
-- **go-rocm** — AMD ROCm engine consuming the shared contract via `engine/hip`
-- **go-ml / go-ai / go-i18n** — scoring, MCP hub, classification consumers of the root interfaces
+go-mlx and go-rocm are retired: `engine/metal` and `engine/hip` live here. Consumers of the root
+interfaces: go-i18n (classification) and the `cli/` and `gui/` modules in this repo.
