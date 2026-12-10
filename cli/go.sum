@@ -164,8 +164,8 @@ github.com/dappcore/go-container/go v0.14.0 h1:ktkxo88FdA8flRl6bTCk1+/3DkrXUxtky
 github.com/dappcore/go-container/go v0.14.0/go.mod h1:Ez/sjMTZcvwwKHxqeMA38d0lGKXQUoARwHM/q9SYk/Q=
 github.com/dappcore/go-i18n/go v0.15.1 h1:QC7tJ0X241eOPB4V5zadPdyuyadIXwmO+42Fk9qVutg=
 github.com/dappcore/go-i18n/go v0.15.1/go.mod h1:qmEMZbGVothNi3kqzgaJntbgTyjJ0xBRxSpSSlpbMHE=
-github.com/dappcore/go-inference/go v0.14.1-0.20261210121324-dd1db0c5e6d3 h1:k1hwYw7rkETA3p+3nVYMPvMZcXRf5yeoW6ku1jPy28U=
-github.com/dappcore/go-inference/go v0.14.1-0.20261210121324-dd1db0c5e6d3/go.mod h1:cDYSkQRz859i4OlVmzsOfG+yZknuJrQIRb9m7dePH1k=
+github.com/dappcore/go-inference/go v0.15.0 h1:B3fxTH+y8rMkGDv4141RSWnXVZhvOPS4rOfNt56FlDk=
+github.com/dappcore/go-inference/go v0.15.0/go.mod h1:cDYSkQRz859i4OlVmzsOfG+yZknuJrQIRb9m7dePH1k=
 github.com/dappcore/go-io/go v0.16.3 h1:07d/67fSd+dPkQc1s9zDzPr6Z/whxg0zm0wg3OIY8kA=
 github.com/dappcore/go-io/go v0.16.3/go.mod h1:JQ6glCamapU04cabaEdjqPwpj1EgNGA/j+5Y/nYA5QY=
 github.com/dappcore/go-log/go v0.14.0 h1:RMLAADMns39B9EnCFlCdu8hSViMhtzIbA7deFGkz7t0=
