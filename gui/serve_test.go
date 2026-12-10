@@ -58,7 +58,9 @@ func TestServe_NewServeService_Good(t *core.T) {
 func TestServe_NewServeService_Bad(t *core.T) {
 	svc := NewServeService(":36911", "", "") // empty modelsDir defaults
 
-	core.AssertTrue(t, core.HasSuffix(svc.modelsDir, "Lethean/lem/models"))
+	core.AssertLen(t, svc.modelsDirs, 2)
+	core.AssertTrue(t, core.HasSuffix(core.PathToSlash(svc.modelsDirs[0]), "Lethean/lem/models"))
+	core.AssertTrue(t, core.HasSuffix(core.PathToSlash(svc.modelsDirs[1]), "huggingface/hub"))
 }
 
 func TestServe_NewServeService_Ugly(t *core.T) {
@@ -237,7 +239,7 @@ func TestServe_ServeService_ListModels_Bad(t *core.T) {
 }
 
 func TestServe_ServeService_ListModels_Ugly(t *core.T) {
-	svc := &ServeService{modelsDir: ""} // no dir configured
+	svc := &ServeService{modelsDirs: []string{""}} // no dir configured
 
 	models := svc.ListModels()
 

@@ -17,14 +17,20 @@ import { LemService } from './lem.service';
   imports: [ChatComponent],
   schemas: [CUSTOM_ELEMENTS_SCHEMA],
   templateUrl: './app.html',
+  host: { '[class.native]': 'native' },
   styleUrl: './app.css',
 })
 export class App {
   readonly lem = inject(LemService);
 
-  readonly view = signal<'lab' | 'chat'>('lab');
+  /** Chat is home: pick a model, serve it, talk to it. The lab is for training. */
+  readonly view = signal<'lab' | 'chat'>('chat');
 
   readonly snap = this.lem.snapshot;
+
+  /** Inside the app the OS draws the window, so the pack's mock chrome (the
+   *  titlebar and its traffic lights) is only drawn in a browser preview. */
+  readonly native = this.lem.inWails;
 
   readonly activeTraining = computed(() => this.snap().training.filter((t) => t.status === 'running').length);
   readonly firstRun = computed(() => this.snap().training[0]);

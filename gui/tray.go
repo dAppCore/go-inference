@@ -177,7 +177,7 @@ func setupSystemTray(app *application.App, tray *TrayService, dashboard *Dashboa
 	// ── Dashboard Window ──
 	app.Window.NewWithOptions(application.WebviewWindowOptions{
 		Name:             "dashboard",
-		Title:            "LEM Dashboard",
+		Title:            "LEM",
 		Width:            1400,
 		Height:           900,
 		URL:              "/dashboard",
