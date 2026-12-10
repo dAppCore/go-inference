@@ -10,7 +10,7 @@ import (
 	_ "image/png"  // register the PNG decoder for image.Decode
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // image.go is GLM-OCR's image preprocessing front end — Glm46VImageProcessor ported host-side

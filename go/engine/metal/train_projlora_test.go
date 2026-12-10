@@ -7,7 +7,7 @@ package native
 import (
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // stableLayerWeights builds a dense layer with SMALL weights so a stacked forward keeps activations

@@ -2,7 +2,7 @@
 
 package deepseekvl2
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleLoad shows the shape of pointing Load at a real checkpoint directory (config.json,
 // tokenizer.json, model.safetensors — the standard deepseek-ai/DeepSeek-OCR layout). This

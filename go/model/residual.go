@@ -2,7 +2,7 @@
 
 package model
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ParallelResidual adds attention and MLP results, computed from the same
 // pre-normalised input, to the residual stream.

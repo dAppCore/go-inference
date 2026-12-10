@@ -31,9 +31,9 @@ import (
 	"strconv"
 	"sync"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/kv/kvtier"
-	state "dappco.re/go/inference/model/state"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/kv/kvtier"
+	state "github.com/dappcore/go-inference/go/model/state"
 )
 
 // reviveAttempts bounds Resolve/Borrow's retry against a concurrent eviction

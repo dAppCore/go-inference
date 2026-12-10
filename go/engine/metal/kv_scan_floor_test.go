@@ -8,7 +8,7 @@ import (
 	"os"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestKVScanBandwidthFloorRealE2B computes the #365 KV-scan bandwidth FLOOR from real

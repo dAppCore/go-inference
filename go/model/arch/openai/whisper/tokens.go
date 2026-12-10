@@ -5,7 +5,7 @@ package whisper
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // tokens.go is the task-token machinery: language auto-detection (one decoder step from

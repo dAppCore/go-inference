@@ -3,8 +3,8 @@
 package agent
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/bundle"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/bundle"
 )
 
 // stateHash returns the SHA-256 hex of value via the bundle package

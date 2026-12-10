@@ -4,7 +4,7 @@
 
 package native
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // assistant_dflash_livetap.go closes the one evidenced engine gap the DFlash live
 // lane still needed: a cheap, NON-CORRUPTING boundary tap for the verifier's

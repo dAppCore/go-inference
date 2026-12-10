@@ -5,10 +5,10 @@ package classify
 import (
 	"context"
 
-	"dappco.re/go"
-	"dappco.re/go/i18n"
-	"dappco.re/go/inference"
-	golog "dappco.re/go/log"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-i18n/go"
+	"github.com/dappcore/go-inference/go"
+	golog "github.com/dappcore/go-log/go"
 )
 
 // ArticlePair holds a noun and its proposed article for validation.

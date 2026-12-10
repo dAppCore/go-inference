@@ -27,7 +27,7 @@ package mxfp4
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // BlockSize is the number of elements that share one E8M0 scale — fixed at

@@ -8,9 +8,9 @@ import (
 	"io"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/serving"
-	"dappco.re/go/inference/serving/continuity"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/serving"
+	"github.com/dappcore/go-inference/go/serving/continuity"
 )
 
 // runServeCommand parses the serve flags and hands them to serving.RunServe.
@@ -18,7 +18,7 @@ import (
 // subcommands + one call into the library. All serve business logic (mux,
 // route handlers, admin bearer auth, reactive drafter resolution, tuned-profile
 // resolution, hot-swap, conversation continuity, graceful shutdown) lives in
-// dappco.re/go/inference/serving.
+// github.com/dappcore/go-inference/go/serving.
 func runServeCommand(ctx context.Context, args []string, stdout, stderr io.Writer) int {
 	fs := flag.NewFlagSet(cliCommandName("serve"), flag.ContinueOnError)
 	fs.SetOutput(stderr)

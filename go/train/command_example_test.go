@@ -7,9 +7,9 @@ import (
 	"fmt"
 	"os"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/train"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/train"
 )
 
 // exampleCommandBackendName is a unique registration name so this fake

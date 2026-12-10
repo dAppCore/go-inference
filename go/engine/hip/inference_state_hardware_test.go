@@ -12,8 +12,8 @@ import (
 	"strings"
 	"testing"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/kv"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 // TestHIPGemma4ExactStateContinuityHardware_Good is the production ROCm

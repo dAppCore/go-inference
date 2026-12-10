@@ -7,7 +7,7 @@ import (
 	"testing"
 )
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func TestExport_WritePackedProjectionSafetensors_Good(t *testing.T) {
 	dir := t.TempDir()

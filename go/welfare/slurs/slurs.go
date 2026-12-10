@@ -13,7 +13,7 @@
 // RFC "Open" item); non-ASCII input folds to word breaks rather than matching.
 package slurs
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // l33t folds common evasion glyphs onto their canonical letter before matching,
 // so "f00" meets "foo".

@@ -5,8 +5,8 @@ package privacyfilter
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestPrivacyFilterRefusal mirrors composed.TestComposedMTPRefusal: openai_privacy_filter is a REGISTERED

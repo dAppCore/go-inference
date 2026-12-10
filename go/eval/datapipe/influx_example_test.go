@@ -1,6 +1,6 @@
 package datapipe
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleNewInfluxClient() {
 	core.Println("ok")

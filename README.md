@@ -1,4 +1,4 @@
-[![Go Reference](https://pkg.go.dev/badge/dappco.re/go/inference.svg)](https://pkg.go.dev/dappco.re/go/inference)
+[![Go Reference](https://pkg.go.dev/badge/github.com/dappcore/go-inference/go.svg)](https://pkg.go.dev/github.com/dappcore/go-inference/go)
 [![Licence: EUPL-1.2](https://img.shields.io/badge/Licence-EUPL--1.2-blue.svg)](LICENCE)
 [![Go Version](https://img.shields.io/badge/Go-1.26-00ADD8?style=flat&logo=go)](go.mod)
 
@@ -10,7 +10,7 @@ training loops, the `lem` command-line binary, and the desktop GUI. go-mlx and
 go-rocm are retired; everything lives here now. The design goal: **you only need
 go-inference** — one repo, and (with `task build:embed`) one self-contained binary.
 
-**Module**: `dappco.re/go/inference` · **Licence**: EUPL-1.2 · **Go**: 1.26
+**Module**: `github.com/dappcore/go-inference/go` · **Licence**: EUPL-1.2 · **Go**: 1.26
 
 ## What's inside
 
@@ -22,7 +22,7 @@ go-inference** — one repo, and (with `task build:embed`) one self-contained bi
 | **Binary** | `cmd/lem` | `lem` — `serve`, `generate`, `ssd`/`sft`/`tune` (training), `pack`/`ebook`, `quant`, `spec` |
 | **Training** | `train/`, `eval/` | LoRA SFT, self-distillation (SSD), MTP tuning, the score cascade + capture, DuckDB/Influx metrics |
 | **Core lib** | `inference`, `model/`, `kv/`, `decode/` | `TextModel`/`Backend`/`Token`/`Message` contracts, model loading, KV cache + portable snapshots, tokenizer + sampler |
-| **GUI** | `gui/` | The LEM desktop app (Wails v3 — system tray + dashboard), a side module (`dappco.re/go/inference/gui`) |
+| **GUI** | `gui/` | The LEM desktop app (Wails v3 — system tray + dashboard), a side module (`github.com/dappcore/go-inference/gui`) |
 | **State** | `state/`, `agent/` | Wake/Sleep/Fork agent memory, the scoring agent loop |
 
 ## The `lem` binary
@@ -58,9 +58,9 @@ external to ship.
 
 ```go
 import (
-    "dappco.re/go/inference"
-    _ "dappco.re/go/inference/engine/metal"   // registers the "metal" backend (darwin/arm64)
-    _ "dappco.re/go/inference/model/builtin"  // registers gemma3/gemma4/mistral/qwen3
+    "github.com/dappcore/go-inference/go"
+    _ "github.com/dappcore/go-inference/go/engine/metal"   // registers the "metal" backend (darwin/arm64)
+    _ "github.com/dappcore/go-inference/go/model/builtin"  // registers gemma3/gemma4/mistral/qwen3
 )
 
 r := inference.LoadModel("/path/to/model/")   // core.Result

@@ -7,7 +7,7 @@ import (
 	"io"
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // parseGGUFWithDataStart reads the header + tensor directory and also reports

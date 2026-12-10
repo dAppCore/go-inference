@@ -3,15 +3,15 @@ package mcp
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // Benchmarks isolate this package's own per-call allocations. The handlers'
 // logging branch (gated by m.logger != nil) is left disabled here: it routes
-// into dappco.re/go's core.Log.Info + core.Username (an OS user lookup) which
+// into github.com/dappcore/go's core.Log.Info + core.Username (an OS user lookup) which
 // allocate outside this package and are inherent to structured logging, so
-// including them would measure dappco.re/go, not mlservice/mcp.
+// including them would measure github.com/dappcore/go, not mlservice/mcp.
 
 var (
 	benchResult  core.Result

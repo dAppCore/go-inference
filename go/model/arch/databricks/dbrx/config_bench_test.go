@@ -5,7 +5,7 @@ package dbrx
 import (
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 var sinkArch model.Arch

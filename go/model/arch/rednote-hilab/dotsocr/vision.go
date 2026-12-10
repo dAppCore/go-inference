@@ -5,7 +5,7 @@ package dotsocr
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // vision.go is DotsVisionTransformer ported host-side: a linear patch embed (see weights.go's

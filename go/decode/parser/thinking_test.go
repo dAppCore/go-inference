@@ -5,7 +5,7 @@ package parser
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestThinking_FilterGemmaHide_Good(t *testing.T) {

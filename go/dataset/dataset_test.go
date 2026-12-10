@@ -5,7 +5,7 @@ package dataset
 import (
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestKnownItemKind(t *core.T) {

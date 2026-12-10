@@ -2,7 +2,7 @@
 
 package kv
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func kvSnapshotLayerWindowLen(layer LayerSnapshot, seqLen, headDim int) (int, error) {
 	// Inline the per-length collect+iterate to skip a [2]int + [4]int

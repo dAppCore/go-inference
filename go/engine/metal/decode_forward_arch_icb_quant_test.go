@@ -11,8 +11,8 @@ import (
 	"testing"
 	"unsafe"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 func TestDecodeForwardArchICBQuantAllocationBudget(t *testing.T) {

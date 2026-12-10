@@ -11,9 +11,9 @@ package openai
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/serving/structured"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/serving/structured"
 )
 
 // ResponseFormat selects structured output for a chat-completion request

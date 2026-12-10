@@ -5,7 +5,7 @@ package lek_test
 import (
 	"fmt"
 
-	"dappco.re/go/inference/eval/score/lek"
+	"github.com/dappcore/go-inference/go/eval/score/lek"
 )
 
 func ExampleLEK() {

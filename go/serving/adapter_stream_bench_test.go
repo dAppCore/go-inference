@@ -13,7 +13,7 @@ package serving
 import (
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 func buildStreamTokens(n int) []inference.Token {

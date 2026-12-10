@@ -5,8 +5,8 @@
 package native
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // load_shared.go consumes the backend-agnostic model.LoadedModel (pkg/model — where the

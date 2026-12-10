@@ -7,7 +7,7 @@ package hip
 import (
 	"context"
 
-	rocmmodel "dappco.re/go/inference/engine/hip/model"
+	rocmmodel "github.com/dappcore/go-inference/go/engine/hip/model"
 )
 
 func (m *rocmModel) CacheProfile(ctx context.Context) (profile rocmmodel.CacheProfile, err error) {

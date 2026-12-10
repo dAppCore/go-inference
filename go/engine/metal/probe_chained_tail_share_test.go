@@ -9,7 +9,7 @@ import (
 	"os"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // TestProbeChainedTailShare (LTHN_PROBE_MODEL-gated) measures the GPU span

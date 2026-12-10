@@ -7,7 +7,7 @@ package native
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // The quant siblings of the decode bookends: in a 4-bit gemma4 checkpoint the embedding

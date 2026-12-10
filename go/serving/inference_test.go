@@ -1,6 +1,6 @@
 package serving
 
-import "dappco.re/go"
+import "github.com/dappcore/go"
 
 func TestInference_DefaultGenOpts_Good(t *core.T) {
 	opts := DefaultGenOpts()

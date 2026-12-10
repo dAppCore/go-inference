@@ -8,10 +8,10 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/tokenizer"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // bench_test.go hunts the engine-neutral serving adapter's hot surface: the

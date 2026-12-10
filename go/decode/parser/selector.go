@@ -3,7 +3,7 @@
 package parser
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // key := parser.NormaliseKey("Qwen-3.5")  // "qwen_3_5"

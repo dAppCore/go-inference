@@ -6,8 +6,8 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	state "dappco.re/go/inference/model/state"
+	core "github.com/dappcore/go"
+	state "github.com/dappcore/go-inference/go/model/state"
 )
 
 // TestStateStore_Snapshot_SaveState_Good writes a snapshot with SaveState and

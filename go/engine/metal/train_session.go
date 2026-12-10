@@ -4,7 +4,7 @@
 
 package native
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // train_session.go begins the real-model side of native training: the ArchSession's normal forward
 // discards every per-layer hidden (it only needs the last one to decode), but a backward pass needs

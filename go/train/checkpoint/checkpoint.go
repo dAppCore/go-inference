@@ -12,7 +12,7 @@
 // different JSON field order that a shared embedded type would disturb),
 // so those types stay domain-owned and are not reproduced here.
 //
-// A leaf package: imports only core (dappco.re/go), nothing else from
+// A leaf package: imports only core (github.com/dappcore/go), nothing else from
 // this module, so distill/grpo/train can each depend on it without any
 // risk of an import cycle.
 //
@@ -25,7 +25,7 @@ package checkpoint
 import (
 	"strconv"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Save marshals meta as indented JSON and writes it to sidecarPath,

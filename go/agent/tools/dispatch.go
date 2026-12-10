@@ -6,7 +6,7 @@ import (
 	"context"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ToolResult is the outcome of running one ToolCall. ID correlates it back to

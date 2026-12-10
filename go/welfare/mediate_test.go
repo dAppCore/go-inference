@@ -5,7 +5,7 @@ package welfare
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // fakeDispatch returns a fixed model reply (and optional error) regardless of

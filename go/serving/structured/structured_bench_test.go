@@ -5,8 +5,8 @@ package structured_test
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/serving/structured"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/serving/structured"
 )
 
 // --- fixtures ------------------------------------------------------------

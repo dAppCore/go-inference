@@ -3,7 +3,7 @@
 package budget
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestBudget_String_Ugly covers the default arm of Decision.String(): a Decision

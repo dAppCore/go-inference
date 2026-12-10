@@ -7,7 +7,7 @@
 // Whisper checkpoint never enters the TextModel factory (model/arch/openai/whisper.Model's own doc
 // comment), so there is nothing for h.resolver.ResolveModel to find. TranscriptionHandler instead holds
 // an inference.Transcriber directly — nil when the serving process was not started with a Whisper
-// --model (the v1 "one process, one purpose" shape; see dappco.re/go/inference/serving's
+// --model (the v1 "one process, one purpose" shape; see github.com/dappcore/go-inference/go/serving's
 // detectAndLoadWhisper) — and every request against a nil transcriber gets the clean capability refusal,
 // mirroring the vision/audio 400 pattern (handler.go's messagesCarryImages/messagesCarryAudios gates):
 // the route is always mounted, never a 404.
@@ -18,8 +18,8 @@ import (
 	"mime"
 	"net/http"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // DefaultTranscriptionsPath is the OpenAI-compatible ASR route.

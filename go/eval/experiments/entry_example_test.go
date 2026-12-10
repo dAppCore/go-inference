@@ -2,7 +2,7 @@
 
 package experiments
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleDataset shows the minimal fields needed to register a dataset.
 func ExampleDataset() {

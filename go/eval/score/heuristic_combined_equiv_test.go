@@ -7,7 +7,7 @@ import (
 	"regexp"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Differential oracle for the combined-regex rewrite of scoreComplianceMarkers

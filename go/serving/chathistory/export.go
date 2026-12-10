@@ -7,8 +7,8 @@ import (
 	"database/sql"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/internal/pathx"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/internal/pathx"
 )
 
 // exportAttachAlias is the catalog name the destination is attached under for

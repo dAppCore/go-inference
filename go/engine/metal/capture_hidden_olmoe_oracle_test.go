@@ -9,9 +9,9 @@ import (
 	"sort"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/internal/enginegate"
-	_ "dappco.re/go/inference/model/arch/allenai/olmoe"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/internal/enginegate"
+	_ "github.com/dappcore/go-inference/go/model/arch/allenai/olmoe"
 )
 
 // capture_hidden_olmoe_oracle_test.go is the (#65) per-layer oracle instrument for the OLMoE

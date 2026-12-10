@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestRunEbookCommand_Good proves the verb renders a model directory into a

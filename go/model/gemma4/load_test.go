@@ -7,10 +7,10 @@ import (
 	"path/filepath"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/safetensors"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/safetensors"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // minimalGemma4Tensors builds a complete dense bf16 gemma4 tensor set for arch — just the required

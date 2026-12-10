@@ -5,9 +5,9 @@ import (
 	"net/http"
 	"time"
 
-	"dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/process"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-process/go"
 )
 
 // LlamaBackend manages a llama-server process and delegates HTTP calls to it.

@@ -2,7 +2,7 @@
 
 package whisper
 
-import "dappco.re/go/inference/model"
+import "github.com/dappcore/go-inference/go/model"
 
 // init registers Whisper's model_type so the reactive loader recognises it. There is no Weights layout to
 // declare: Config.Arch always refuses (see config.go) before model.Load would ever reach model.Assemble —

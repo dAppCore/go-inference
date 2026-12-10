@@ -5,9 +5,9 @@ package mixtral
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // Fixture source: https://huggingface.co/mistralai/Mixtral-8x7B-v0.1/blob/main/config.json

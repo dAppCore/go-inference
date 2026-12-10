@@ -5,10 +5,10 @@ package tui
 import (
 	_ "embed"
 
-	core "dappco.re/go"
-	"dappco.re/go/render/display/tui/style"
-	"dappco.re/go/render/engine/ctml"
-	"dappco.re/go/render/engine/html"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-render/go/display/tui/style"
+	"github.com/dappcore/go-render/go/engine/ctml"
+	"github.com/dappcore/go-render/go/engine/html"
 )
 
 type layoutKind uint8

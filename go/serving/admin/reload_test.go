@@ -5,8 +5,8 @@ package admin
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/internal/testenv"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/internal/testenv"
 )
 
 // TestReload_ListKnownModels_Good proves a models root with several verified

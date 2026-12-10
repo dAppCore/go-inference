@@ -2,7 +2,7 @@
 
 package rwkv7
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // lora.go is the down-project -> activation -> up-project(+bias) LoRA-MLP every RWKV-7 gate (decay w,
 // in-context learning rate a, value-residual mix v, output gate g) is built from — fla.layers.rwkv6.LoRA,

@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // TestAssemble_StandardWeightNames_Good spot-checks the canonical HF layout's model-level

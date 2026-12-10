@@ -7,8 +7,8 @@ package hip
 import (
 	"time"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine"
 )
 
 var _ engine.DecodePhaseTracer = (*hipEngineSession)(nil)

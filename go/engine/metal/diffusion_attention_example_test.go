@@ -7,7 +7,7 @@ package native
 import (
 	"os"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleDiffusionSDPA shows the block-diffusion canvas attention call shape: q attends the full

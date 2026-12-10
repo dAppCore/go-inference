@@ -5,10 +5,10 @@ package llama4
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/safetensors"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/safetensors"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // Fixture source: https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct/blob/main/config.json

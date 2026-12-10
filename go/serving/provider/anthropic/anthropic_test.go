@@ -5,8 +5,8 @@ package anthropic
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 func TestAnthropic_InferenceMessages_Good(t *testing.T) {

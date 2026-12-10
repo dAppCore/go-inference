@@ -6,11 +6,11 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/internal/enginegate"
-	"dappco.re/go/inference/model"
-	_ "dappco.re/go/inference/model/arch/Qwen/qwen2"
-	"dappco.re/go/inference/model/quant/mlxaffine"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/internal/enginegate"
+	"github.com/dappcore/go-inference/go/model"
+	_ "github.com/dappcore/go-inference/go/model/arch/Qwen/qwen2"
+	"github.com/dappcore/go-inference/go/model/quant/mlxaffine"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // real_checkpoint_test.go is board #24 item 2's root-cause receipt: mlx-community/Qwen2.5-Coder-3B-4bit

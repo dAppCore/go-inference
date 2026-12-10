@@ -7,8 +7,8 @@ package native
 import (
 	"testing"
 
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 var sessionStateBlockBytesSink int

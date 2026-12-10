@@ -8,8 +8,8 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	inference "dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	inference "github.com/dappcore/go-inference/go"
 )
 
 // TestBatchedDenseFold12BPairGreedyParity_Ugly is #73's live-stage bisect,

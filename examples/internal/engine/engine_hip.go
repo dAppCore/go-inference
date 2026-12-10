@@ -10,6 +10,6 @@
 package engine
 
 import (
-	_ "dappco.re/go/inference/engine/hip"    // registers the "rocm" backend via init()
-	_ "dappco.re/go/inference/model/builtin" // registers every built-in model architecture
+	_ "github.com/dappcore/go-inference/go/engine/hip"    // registers the "rocm" backend via init()
+	_ "github.com/dappcore/go-inference/go/model/builtin" // registers every built-in model architecture
 )

@@ -5,8 +5,8 @@ package olmo
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 func fixture(t *testing.T, name string) []byte {

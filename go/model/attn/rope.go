@@ -5,7 +5,7 @@ package attn
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // RopeParams declares the backend-neutral geometry of a rotary-position op.

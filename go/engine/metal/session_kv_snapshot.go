@@ -9,9 +9,9 @@ import (
 	"encoding/binary"
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 const nativeKVSnapshotDTypeBF16 = "bfloat16"

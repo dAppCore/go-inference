@@ -12,7 +12,7 @@ import (
 	"strings"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // wrappedServiceModel is a decorator that embeds a TextModel and re-exposes the

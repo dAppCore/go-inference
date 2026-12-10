@@ -5,7 +5,7 @@ package kv
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // exampleNativeSnapshot builds a single-layer native-dtype snapshot whose key

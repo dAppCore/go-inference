@@ -2,7 +2,7 @@
 
 package kv
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleAnalyze_multiHead runs the multi-head coherence path (numHeads > 4)
 // over a synthetic snapshot whose every head carries the same one-hot vector.

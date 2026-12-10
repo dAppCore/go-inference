@@ -3,7 +3,7 @@
 package kv
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleAssembleBlocks splits a native-dtype snapshot into fixed-size blocks

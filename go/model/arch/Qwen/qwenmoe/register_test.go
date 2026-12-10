@@ -5,9 +5,9 @@ package qwenmoe
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 func TestRegister_Good(t *testing.T) {

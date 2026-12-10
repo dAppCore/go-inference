@@ -5,7 +5,7 @@ package openai
 import (
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // TestSupportsGemmaToolSyntax_Good pins the accepted Gemma 4 architecture

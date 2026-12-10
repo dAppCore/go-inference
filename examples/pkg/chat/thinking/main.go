@@ -19,9 +19,9 @@ import (
 	"os"
 	"strings"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/parser"
-	_ "dappco.re/go/inference/examples/internal/engine" // registers the platform engine
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/parser"
+	_ "github.com/dappcore/go-inference/examples/internal/engine" // registers the platform engine
 )
 
 func main() {

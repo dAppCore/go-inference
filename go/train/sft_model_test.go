@@ -13,9 +13,9 @@ import (
 	"iter"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine"
 )
 
 // fakeTextModel is a minimal inference.TextModel: Generate yields the prompt

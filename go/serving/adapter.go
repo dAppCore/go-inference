@@ -6,8 +6,8 @@ import (
 	"context"
 	"iter"
 
-	"dappco.re/go"
-	"dappco.re/go/inference"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // InferenceAdapter bridges a go-inference TextModel (iter.Seq[Token]) to the

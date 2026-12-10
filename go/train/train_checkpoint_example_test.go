@@ -5,9 +5,9 @@ package train_test
 import (
 	"fmt"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval"
-	"dappco.re/go/inference/train"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval"
+	"github.com/dappcore/go-inference/go/train"
 )
 
 // ExampleNewCheckpointMetadata builds the portable checkpoint sidecar

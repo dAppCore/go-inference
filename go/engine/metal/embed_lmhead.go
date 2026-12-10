@@ -7,7 +7,7 @@ package native
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // The decode bookends: the input embedding (token ids → scaled hidden vectors that feed

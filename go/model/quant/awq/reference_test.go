@@ -5,8 +5,8 @@ package awq
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // TestReferenceSchema compares the writer contract with the real

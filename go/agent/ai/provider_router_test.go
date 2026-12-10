@@ -7,8 +7,8 @@ import (
 	"iter"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 func TestProviderRouter_NewProviderRouter_Good_ClonesRoutes(t *testing.T) {

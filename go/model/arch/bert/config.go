@@ -19,7 +19,7 @@
 package bert
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Config is the subset of a BertModel config.json the host encoder consumes.

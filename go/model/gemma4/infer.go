@@ -3,9 +3,9 @@
 package gemma4
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // infer.go — gemma4's weight-shape inference. The SELECTION is gemma4's (which attention-typed layer,

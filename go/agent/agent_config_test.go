@@ -1,6 +1,6 @@
 package agent
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func TestAgentConfig_AdapterMeta_Good(t *core.T) {
 	tag, prefix, stem := AdapterMeta("adapters-27b-reasoning")

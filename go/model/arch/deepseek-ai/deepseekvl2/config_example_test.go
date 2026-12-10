@@ -2,7 +2,7 @@
 
 package deepseekvl2
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleParseConfig() {
 	cfg, err := ParseConfig([]byte(`{"model_type":"deepseek_vl_v2"}`))

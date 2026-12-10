@@ -3,8 +3,8 @@
 package serve
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // Model is a discoverable model the tray's picker offers. A serve daemon can be

@@ -5,7 +5,7 @@
 package native
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // audio.go ports the gemma4 Conformer audio tower to the no-cgo native path — the faithful

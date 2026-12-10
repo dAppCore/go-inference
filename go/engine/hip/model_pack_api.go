@@ -7,7 +7,7 @@ package hip
 import (
 	"context"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // InspectModelPack validates a local model pack without loading tensors.

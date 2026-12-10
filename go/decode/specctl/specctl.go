@@ -40,7 +40,7 @@ package specctl
 import (
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Controller configures the adaptive draft-length policy. Min and Max bound the

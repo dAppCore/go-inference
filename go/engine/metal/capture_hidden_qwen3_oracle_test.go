@@ -10,7 +10,7 @@ import (
 	"sort"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // capture_hidden_qwen3_oracle_test.go is the #66 ground-truth discriminator for

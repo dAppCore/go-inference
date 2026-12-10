@@ -8,8 +8,8 @@ import (
 	"os"
 	"testing"
 
-	core "dappco.re/go"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // chmodUnreadable writes content at dir/name, then strips all permission bits so the path is

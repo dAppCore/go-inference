@@ -50,14 +50,14 @@ The repository holds two Go modules plus vendored externals:
 
 | Path | Module | What |
 |------|--------|------|
-| `go/` | `dappco.re/go/inference` | the whole inference stack (engines, serving, training, model, kv, decode, the `lem` binary) |
-| `gui/` | `dappco.re/go/inference/gui` | the LEM desktop app (a side module — see [gui.md](gui.md)) |
+| `go/` | `github.com/dappcore/go-inference/go` | the whole inference stack (engines, serving, training, model, kv, decode, the `lem` binary) |
+| `gui/` | `github.com/dappcore/go-inference/gui` | the LEM desktop app (a side module — see [gui.md](gui.md)) |
 | `external/` | (submodules) | core dependencies pulled locally for workspace builds |
 | `patches/mlx/` | — | the lthn patch set applied to Apple MLX at build time |
 
 ```
 go-inference/
-├── go/                      # module dappco.re/go/inference
+├── go/                      # module github.com/dappcore/go-inference/go
 │   ├── (moved) cli/     # the `lem` binary (thin verb wiring — own module at the repo root)
 │   ├── engine/
 │   │   ├── metal/           # Apple GPU engine — NO cgo (tmc/apple bindings)
@@ -71,7 +71,7 @@ go-inference/
 │   ├── eval/                # datapipe (Influx/DuckDB), probe, score, bench
 │   ├── agent/               # the scoring agent loop
 │   └── inference.go, …      # the TextModel/Backend/Token/Message contracts
-├── gui/                     # module dappco.re/go/inference/gui (Wails v3)
+├── gui/                     # module github.com/dappcore/go-inference/gui (Wails v3)
 ├── external/                # core + third-party submodules (workspace)
 ├── patches/mlx/             # the 10 lthn MLX patches
 ├── Taskfile.yml             # metallib + build + build:embed
@@ -110,8 +110,8 @@ canonical remote, non-force.
 ## Dependencies
 
 go-inference is no longer a stdlib-only contract package. `go/go.mod` consumes
-the core primitives (`dappco.re/go`, `dappco.re/go/api`, `dappco.re/go/cli`,
-`dappco.re/go/log`, `dappco.re/go/process`, and the `external/` family via the
+the core primitives (`github.com/dappcore/go`, `github.com/dappcore/api/go`, `github.com/dappcore/cli/go`,
+`github.com/dappcore/go-log/go`, `github.com/dappcore/go-process/go`, and the `external/` family via the
 workspace) plus third-party libraries where warranted (gin, go-duckdb, parquet,
 the MCP Go SDK). The GUI additionally depends on Wails v3.
 

@@ -5,8 +5,8 @@ package dataset_test
 import (
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/dataset"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/dataset"
 )
 
 // ExampleIngestPair ingests one prompt/response pair — the primitive a

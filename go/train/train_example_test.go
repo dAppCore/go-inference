@@ -5,7 +5,7 @@ package train_test
 import (
 	"fmt"
 
-	"dappco.re/go/inference/train"
+	"github.com/dappcore/go-inference/go/train"
 )
 
 // ExampleNormalizeConfig shows the defaults NormalizeConfig fills in for

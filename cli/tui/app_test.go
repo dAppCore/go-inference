@@ -15,15 +15,15 @@ import (
 	"github.com/charmbracelet/lipgloss"
 	"github.com/charmbracelet/x/ansi"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/agent/orchestrator"
-	"dappco.re/go/inference/agent/provider"
-	"dappco.re/go/inference/agent/work"
-	"dappco.re/go/inference/agent/workspace"
-	"dappco.re/go/inference/dataset"
-	"dappco.re/go/inference/decode/parser"
-	tea "dappco.re/go/render/display/tui"
-	"dappco.re/go/render/display/tui/list"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/agent/orchestrator"
+	"github.com/dappcore/go-inference/go/agent/provider"
+	"github.com/dappcore/go-inference/go/agent/work"
+	"github.com/dappcore/go-inference/go/agent/workspace"
+	"github.com/dappcore/go-inference/go/dataset"
+	"github.com/dappcore/go-inference/go/decode/parser"
+	tea "github.com/dappcore/go-render/go/display/tui"
+	"github.com/dappcore/go-render/go/display/tui/list"
 )
 
 func TestAppBootstrap_Good(t *testing.T) {

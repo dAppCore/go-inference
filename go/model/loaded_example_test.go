@@ -2,7 +2,7 @@
 
 package model
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleLoadedModel_Tied shows the tied-vs-separate lm_head check: a nil LMHead means the
 // LM head reuses the token embedding (the common weight-tying convention).

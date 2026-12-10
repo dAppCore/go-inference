@@ -5,7 +5,7 @@
 package native
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // session_prompt_reuse.go is the serve-side automatic prompt cache (#377,

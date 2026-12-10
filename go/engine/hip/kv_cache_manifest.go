@@ -7,8 +7,8 @@ package hip
 import (
 	"bytes"
 
-	"dappco.re/go/inference/jsonenc"
-	"dappco.re/go/inference/model/state"
+	"github.com/dappcore/go-inference/go/jsonenc"
+	"github.com/dappcore/go-inference/go/model/state"
 )
 
 var (

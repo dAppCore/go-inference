@@ -5,7 +5,7 @@
 Speech-to-text via the host Whisper encoder-decoder. model/arch/openai/whisper is a pure-CPU float32
 forward pass — like model/arch/bert (see pkg/embed), it never touches the GPU registry the chat/eval
 examples blank-import (no metallib, no engine backend needed), so this example has no
-`_ "dappco.re/go/inference/examples/internal/engine"` line.
+`_ "github.com/dappcore/go-inference/examples/internal/engine"` line.
 
 Fetch a snapshot first:
 

@@ -3,9 +3,9 @@
 package modelmgmt
 
 import (
-	"dappco.re/go"
-	"dappco.re/go/inference/eval/score"
-	coreio "dappco.re/go/io"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/score"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // ---------------------------------------------------------------------------

@@ -2,9 +2,9 @@
 
 package granite
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
-import "dappco.re/go/inference/model/safetensors"
+import "github.com/dappcore/go-inference/go/model/safetensors"
 
 func ExampleConfig() {
 	cfg := Config{ModelType: "granite", HiddenSize: 2048}

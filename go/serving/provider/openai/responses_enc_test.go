@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // TestResponse_AppendRoundTrip locks the hand-rolled Responses-API

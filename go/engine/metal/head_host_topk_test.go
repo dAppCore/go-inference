@@ -9,7 +9,7 @@ import (
 	"sort"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 func bf16FromF32s(vals []float32) []byte {

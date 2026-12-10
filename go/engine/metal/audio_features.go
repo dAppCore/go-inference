@@ -5,8 +5,8 @@
 package native
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/gemma4/audio"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/gemma4/audio"
 )
 
 // audio_features.go binds the no-cgo native path to the engine-neutral mel front-end living in

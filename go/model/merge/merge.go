@@ -37,7 +37,7 @@ package merge
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Method names the tensor merge algorithm.

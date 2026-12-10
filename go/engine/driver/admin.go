@@ -9,7 +9,7 @@ import (
 	"slices"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Engine admin client — the driver-side counterpart of a running LEM

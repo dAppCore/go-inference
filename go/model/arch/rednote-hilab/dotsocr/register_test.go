@@ -5,8 +5,8 @@ package dotsocr
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestDotsocrRegistered_Good pins the dots_ocr / dots_ocr_1_5 "recognised, not yet implemented"

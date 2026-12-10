@@ -7,7 +7,7 @@ package hip
 import (
 	"strings"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 const ProductionCombinedMTPAndTurboQuantMode = "mtp+turboquant-kv"

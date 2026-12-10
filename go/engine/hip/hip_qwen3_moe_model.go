@@ -8,8 +8,8 @@ import (
 	"context"
 	"math"
 
-	core "dappco.re/go"
-	sharedmodel "dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	sharedmodel "github.com/dappcore/go-inference/go/model"
 )
 
 // hipQwen3MoEModel implements the shared model.TokenModel contract (Embedder + Backend +

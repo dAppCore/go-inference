@@ -6,11 +6,11 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine/enginetest"
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine/enginetest"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // stateRestorer mirrors model/state/session.nativeSessionRestorer — the durable

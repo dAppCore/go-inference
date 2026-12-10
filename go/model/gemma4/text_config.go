@@ -2,7 +2,7 @@
 
 package gemma4
 
-import "dappco.re/go/inference/model"
+import "github.com/dappcore/go-inference/go/model"
 
 // text_config.go — the gemma4 config structs. The neutral transformer core (every arch embeds it) was
 // extracted to the pkg/model root as model.TransformerConfig; Gemma4TextConfig embeds it and adds the

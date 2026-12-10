@@ -16,9 +16,9 @@ import (
 	"path/filepath"
 	"strings"
 
-	"dappco.re/go/inference/train"
+	"github.com/dappcore/go-inference/go/train"
 
-	_ "dappco.re/go/inference/examples/internal/engine" // registers the platform engine
+	_ "github.com/dappcore/go-inference/examples/internal/engine" // registers the platform engine
 )
 
 func main() {

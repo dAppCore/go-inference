@@ -8,7 +8,7 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/model/arch/Qwen/qwen35"
+	"github.com/dappcore/go-inference/go/model/arch/Qwen/qwen35"
 )
 
 // qwen_vision_encoder_test.go proves the ported qwen tower forward on synthetic weights: shape,

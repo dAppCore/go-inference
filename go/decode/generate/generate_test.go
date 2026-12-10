@@ -8,9 +8,9 @@ import (
 	"time"
 	"unicode/utf8"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/kv"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 // capModel is a fake inference.TextModel that reports a chosen capability set,

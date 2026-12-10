@@ -14,9 +14,9 @@
 package transform_test
 
 import (
-	core "dappco.re/go"
-	chat "dappco.re/go/inference/serving/chat"
-	"dappco.re/go/inference/serving/transform"
+	core "github.com/dappcore/go"
+	chat "github.com/dappcore/go-inference/go/serving/chat"
+	"github.com/dappcore/go-inference/go/serving/transform"
 )
 
 // Package-level sinks defeat dead-code elimination: each benchmark writes its

@@ -7,8 +7,8 @@ import (
 	"context"
 	"sync"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // Resolver maps request model names to loaded inference models.

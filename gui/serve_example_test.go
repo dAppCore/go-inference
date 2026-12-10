@@ -3,7 +3,7 @@
 package main
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleServeService shows a freshly built serve service before any poll: the

@@ -7,9 +7,9 @@ package hip
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine/hip/memorypretrain"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine/hip/memorypretrain"
 )
 
 // NativeSimpleSelfDistillationMemoryPretrainingConfig configures the ROCm

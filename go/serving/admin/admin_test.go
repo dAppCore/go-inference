@@ -13,9 +13,9 @@ import (
 	"sync"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/internal/testenv"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/internal/testenv"
 )
 
 // jsonString renders s as a JSON string literal. Test bodies interpolate

@@ -6,8 +6,8 @@ import (
 	"encoding/base64"
 	"encoding/binary"
 
-	core "dappco.re/go"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // tinySafetensors builds a valid safetensors blob: one F32 tensor of shape

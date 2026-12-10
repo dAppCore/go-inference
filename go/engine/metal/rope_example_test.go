@@ -7,7 +7,7 @@ package native
 import (
 	"os"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleRoPE shows the single-token decode rotary embedding call shape: x is row-major

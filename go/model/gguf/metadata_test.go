@@ -5,7 +5,7 @@ package gguf
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestMetadata_Good(t *testing.T) {

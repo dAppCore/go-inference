@@ -5,7 +5,7 @@ package merge
 import (
 	"crypto/sha256"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // SamePath reports whether a and b resolve to the same absolute path —

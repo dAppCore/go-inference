@@ -7,7 +7,7 @@ package native
 import (
 	"testing"
 
-	"dappco.re/go/inference/engine"
+	"github.com/dappcore/go-inference/go/engine"
 )
 
 // Both metal TokenModels carry the MemoryReporter capability (mantis #1843).

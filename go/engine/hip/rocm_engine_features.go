@@ -6,8 +6,8 @@ import (
 	"strconv"
 	"strings"
 
-	"dappco.re/go/inference"
-	rocmmodel "dappco.re/go/inference/engine/hip/model"
+	"github.com/dappcore/go-inference/go"
+	rocmmodel "github.com/dappcore/go-inference/go/engine/hip/model"
 )
 
 const rocmEngineFeaturesContract = "rocm-engine-features-v1"

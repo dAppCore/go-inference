@@ -13,7 +13,7 @@ import (
 	"strings"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 const hipKernelSourcePathForTest = "kernels/rocm_kernels.hip"

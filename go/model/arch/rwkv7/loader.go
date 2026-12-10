@@ -5,8 +5,8 @@ package rwkv7
 import (
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // loader.go builds an RWKV7Model from a real checkpoint's safetensors — RWKV-7 weights do not fit the

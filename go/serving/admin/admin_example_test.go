@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleNewMux demonstrates mounting the admin control plane and calling

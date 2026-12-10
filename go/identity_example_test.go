@@ -2,7 +2,7 @@
 
 package inference
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleStateBundle() {
 	bundle := StateBundle{

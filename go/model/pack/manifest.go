@@ -19,7 +19,7 @@ package pack
 import (
 	iofs "io/fs"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // Magic is the 4-byte Trix magic for a .model container.

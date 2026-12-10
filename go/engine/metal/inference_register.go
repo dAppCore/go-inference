@@ -14,14 +14,14 @@ package native
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/tokenizer"
-	"dappco.re/go/inference/engine"
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/arch/Qwen/qwen35"
-	"dappco.re/go/inference/model/arch/rwkv7"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/engine"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/arch/Qwen/qwen35"
+	"github.com/dappcore/go-inference/go/model/arch/rwkv7"
 )
 
 func init() { inference.Register(metalBackend{}) }

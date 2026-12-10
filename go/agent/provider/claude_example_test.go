@@ -3,7 +3,7 @@
 package provider
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func ExampleDefaultRegistry_claude() {

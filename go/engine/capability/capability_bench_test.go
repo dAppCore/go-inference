@@ -5,7 +5,7 @@ package capability
 import (
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // CapabilityReportForBackend is the bridge every serving backend goes through

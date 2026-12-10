@@ -11,7 +11,7 @@ package mamba2
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // SSDScanF32 runs the Mamba-2 selective scan for one sequence (batch 1) and returns the mixed output

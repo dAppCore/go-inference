@@ -2,7 +2,7 @@
 
 package gptoss
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleParseConfig() {
 	cfg, err := ParseConfig([]byte(`{"model_type":"gpt_oss","hidden_size":2880,"num_hidden_layers":24,"num_local_experts":32,"num_experts_per_tok":4}`))

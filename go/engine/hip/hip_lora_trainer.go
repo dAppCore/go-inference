@@ -8,9 +8,9 @@ import (
 	"context"
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine"
 )
 
 // hipLoRATrainer is HIP's retained output-head LoRA session. The Gemma base

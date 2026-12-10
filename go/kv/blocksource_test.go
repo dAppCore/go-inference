@@ -6,8 +6,8 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	state "dappco.re/go/inference/model/state"
+	core "github.com/dappcore/go"
+	state "github.com/dappcore/go-inference/go/model/state"
 )
 
 // stateBlockSourceFixture saves the canonical 4-token / 2-block test snapshot

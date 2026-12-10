@@ -5,12 +5,12 @@
 package native
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/dflash"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/arch/mamba2"
-	"dappco.re/go/inference/model/arch/rwkv7"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/dflash"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/arch/mamba2"
+	"github.com/dappcore/go-inference/go/model/arch/rwkv7"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // load.go is the native backend's directory loader: it delegates to the engine's reactive loader

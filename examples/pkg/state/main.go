@@ -4,7 +4,7 @@
 // <name>` wakes a named slot from disk (KV restored in ~1-3ms), appends ONLY
 // the new turn, generates, then sleeps the session back for the next call.
 // This example calls the same library seam cmd/lem's -state flag delegates to
-// (dappco.re/go/inference/decode/generate) twice against one state name,
+// (github.com/dappcore/go-inference/go/decode/generate) twice against one state name,
 // proving the second turn answers from the first turn's content without
 // resending it.
 //
@@ -19,9 +19,9 @@ import (
 	"os"
 	"path/filepath"
 
-	"dappco.re/go/inference/decode/generate"
+	"github.com/dappcore/go-inference/go/decode/generate"
 
-	_ "dappco.re/go/inference/examples/internal/engine" // registers the platform engine
+	_ "github.com/dappcore/go-inference/examples/internal/engine" // registers the platform engine
 )
 
 func main() {

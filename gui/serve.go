@@ -7,9 +7,9 @@ import (
 	"sync"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/gui/internal/serve"
-	"dappco.re/go/inference/serving"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/gui/internal/serve"
+	"github.com/dappcore/go-inference/go/serving"
 	"github.com/wailsapp/wails/v3/pkg/application"
 )
 

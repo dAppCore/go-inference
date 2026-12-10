@@ -18,14 +18,14 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/kv"
-	mlxbundle "dappco.re/go/inference/model/bundle"
-	"dappco.re/go/inference/model/spine"
-	state "dappco.re/go/inference/model/state"
-	"dappco.re/go/inference/model/state/agent"
-	"dappco.re/go/inference/model/state/session/internal/sessionfake"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/kv"
+	mlxbundle "github.com/dappcore/go-inference/go/model/bundle"
+	"github.com/dappcore/go-inference/go/model/spine"
+	state "github.com/dappcore/go-inference/go/model/state"
+	"github.com/dappcore/go-inference/go/model/state/agent"
+	"github.com/dappcore/go-inference/go/model/state/session/internal/sessionfake"
 )
 
 // ---------------------------------------------------------------------------

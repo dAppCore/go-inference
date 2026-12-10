@@ -2,7 +2,7 @@
 
 # training.go — TrainableModel + Adapter contracts
 
-**Package**: `dappco.re/go/inference`
+**Package**: `github.com/dappcore/go-inference/go`
 **File**: `go/training.go`
 
 ## What this is

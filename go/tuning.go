@@ -6,7 +6,7 @@ import (
 	"context"
 	"strconv"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TuningWorkload identifies the user-facing job a local model profile is

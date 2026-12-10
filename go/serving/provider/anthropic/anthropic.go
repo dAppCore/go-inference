@@ -5,10 +5,10 @@
 package anthropic
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/parser"
-	"dappco.re/go/inference/jsonenc"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/parser"
+	"github.com/dappcore/go-inference/go/jsonenc"
 )
 
 // DefaultMessagesPath is the Anthropic-compatible Messages endpoint.

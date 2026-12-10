@@ -69,7 +69,7 @@ import "C"
 import (
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 var hipAudioROCBlasMu sync.Mutex

@@ -6,7 +6,7 @@ import (
 	"context"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // DedupStore is a content-addressed write-dedup skin over any state.Store: two

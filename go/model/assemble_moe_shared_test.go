@@ -5,7 +5,7 @@ package model
 import (
 	"testing"
 
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // TestAssembleMoE_SharedExpert_Good drives Assemble over a single MoE layer carrying the qwen3_5_moe shared

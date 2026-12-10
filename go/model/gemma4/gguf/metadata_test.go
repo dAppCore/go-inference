@@ -5,7 +5,7 @@ package gguf
 import (
 	"testing"
 
-	basegguf "dappco.re/go/inference/model/gguf"
+	basegguf "github.com/dappcore/go-inference/go/model/gguf"
 )
 
 // gemma4TestConfig is a compact but structurally faithful gemma-4 config.json:

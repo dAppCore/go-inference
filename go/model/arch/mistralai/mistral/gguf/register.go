@@ -2,7 +2,7 @@
 
 package gguf
 
-import basegguf "dappco.re/go/inference/model/gguf"
+import basegguf "github.com/dappcore/go-inference/go/model/gguf"
 
 var mistralSpec = basegguf.TransformerLaneSpec{
 	// Pinned to mistralai/Ministral-3-3B-Instruct-2512 config.json revision

@@ -5,8 +5,8 @@
 package safetensors
 
 import (
-	core "dappco.re/go"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // LoadMmap on non-unix platforms falls back to a full read (no mmap): Mapping.Data holds the

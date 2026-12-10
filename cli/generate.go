@@ -7,8 +7,8 @@ import (
 	"flag"
 	"io"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/generate"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/generate"
 )
 
 // stringListFlag is a repeatable string flag: each occurrence appends, so
@@ -33,7 +33,7 @@ func (s *stringListFlag) Set(value string) error {
 // generate.RunGenerate. Thin: flag parsing + one library call + exit mapping.
 // All generate business logic (load, warm, timed decode + tok/s, the durable
 // --state turn loop, reactive drafter resolution) lives in
-// dappco.re/go/inference/generate.
+// github.com/dappcore/go-inference/go/generate.
 func runGenerateCommand(ctx context.Context, args []string, stdout, stderr io.Writer) int {
 	fs := flag.NewFlagSet(cliCommandName("generate"), flag.ContinueOnError)
 	fs.SetOutput(stderr)

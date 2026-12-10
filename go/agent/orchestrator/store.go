@@ -5,8 +5,8 @@ package orchestrator
 import (
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/agent/work"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/agent/work"
 )
 
 // Commit is one atomic durable write across related agent records.

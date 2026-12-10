@@ -8,7 +8,7 @@ import (
 	"os"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // buildBiasedQwen2QuantLayer is a conditioned quant layer PLUS Qwen2/2.5's distinguishing

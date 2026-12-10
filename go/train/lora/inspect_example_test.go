@@ -13,7 +13,7 @@ package lora
 import (
 	"slices"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleAdapterInfo_IsEmpty shows the zero-value adapter identity reporting

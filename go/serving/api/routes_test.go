@@ -7,10 +7,10 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	core "dappco.re/go"
-	goapi "dappco.re/go/api"
-	mlapi "dappco.re/go/inference/serving/api"
-	"dappco.re/go/inference/serving/mlservice"
+	core "github.com/dappcore/go"
+	goapi "github.com/dappcore/api/go"
+	mlapi "github.com/dappcore/go-inference/go/serving/api"
+	"github.com/dappcore/go-inference/go/serving/mlservice"
 	"github.com/gin-gonic/gin"
 )
 

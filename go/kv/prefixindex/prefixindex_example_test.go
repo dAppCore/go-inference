@@ -5,7 +5,7 @@ package prefixindex_test
 import (
 	"fmt"
 
-	"dappco.re/go/inference/kv/prefixindex"
+	"github.com/dappcore/go-inference/go/kv/prefixindex"
 )
 
 // ExampleIndex shows the cross-conversation share: A publishes its framed

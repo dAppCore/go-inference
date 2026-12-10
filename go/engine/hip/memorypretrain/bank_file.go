@@ -2,7 +2,7 @@
 
 package memorypretrain
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 const (
 	// BankFileKind identifies hierarchical-memory pretraining bank files.

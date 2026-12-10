@@ -8,7 +8,7 @@ import (
 	"regexp"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // This file is the differential oracle gating the combined-regex rewrite of

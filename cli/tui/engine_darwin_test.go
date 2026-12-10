@@ -7,6 +7,6 @@ package tui
 // The engine registration lives in the lem main package; the test binary
 // links it here so the live drive can load a real checkpoint.
 import (
-	_ "dappco.re/go/inference/engine/metal"
-	_ "dappco.re/go/inference/model/builtin"
+	_ "github.com/dappcore/go-inference/go/engine/metal"
+	_ "github.com/dappcore/go-inference/go/model/builtin"
 )

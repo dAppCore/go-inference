@@ -2,7 +2,7 @@
 
 package datapipe
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func TestLQL_LQLStatementUse_Good(t *core.T) {
 	stmt, err := ParseLQL(`USE "models/gemma4-ft.vindex"`)

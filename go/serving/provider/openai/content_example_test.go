@@ -5,7 +5,7 @@ package openai
 import (
 	"encoding/json"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func ExampleChatMessage_UnmarshalJSON() {

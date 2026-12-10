@@ -1,6 +1,6 @@
 package datapipe
 
-import "dappco.re/go"
+import "github.com/dappcore/go"
 
 func TestSeedInflux_SeedInflux_Good(t *core.T) {
 	db := seedGoldenStoreDB(t)

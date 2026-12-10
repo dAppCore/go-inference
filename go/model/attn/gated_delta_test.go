@@ -6,7 +6,7 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 func TestGatedDelta_GatedDeltaConfig_QDim_Good(t *testing.T) {

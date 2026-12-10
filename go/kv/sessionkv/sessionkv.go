@@ -17,10 +17,10 @@ import (
 	"net/http"
 	"strconv"
 
-	core "dappco.re/go"
-	coreapi "dappco.re/go/api"
-	"dappco.re/go/inference/model/state"
-	"dappco.re/go/inference/model/state/filestore"
+	core "github.com/dappcore/go"
+	coreapi "github.com/dappcore/api/go"
+	"github.com/dappcore/go-inference/go/model/state"
+	"github.com/dappcore/go-inference/go/model/state/filestore"
 	"github.com/gin-gonic/gin"
 )
 

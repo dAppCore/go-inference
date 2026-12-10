@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	coreio "dappco.re/go/io"
-	tea "dappco.re/go/render/display/tui"
+	coreio "github.com/dappcore/go-io/go"
+	tea "github.com/dappcore/go-render/go/display/tui"
 	"github.com/charmbracelet/lipgloss"
 	"github.com/charmbracelet/x/ansi"
 )

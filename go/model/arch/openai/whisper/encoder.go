@@ -2,7 +2,7 @@
 
 package whisper
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // encoder.go is WhisperEncoder ported host-side: conv1(k3,s1,p1)+GELU → conv2(k3,s2,p1)+GELU (the 2×
 // time subsample) → transpose to time-major → + the FULL fixed position table (never sliced — Whisper

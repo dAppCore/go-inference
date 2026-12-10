@@ -2,7 +2,7 @@
 
 package decode
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // Generated runnable examples for file-aware public API coverage.
 

@@ -4,7 +4,7 @@ package autoround
 
 import "testing"
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func TestLoad_LoadPackedProjectionFromSafetensors_Good(t *testing.T) {
 	dir := t.TempDir()

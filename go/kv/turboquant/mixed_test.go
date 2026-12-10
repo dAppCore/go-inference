@@ -5,7 +5,7 @@ package turboquant
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestNewMixedSplitDescriptor_Good checks the mask bits land exactly at the

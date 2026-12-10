@@ -2,7 +2,7 @@
 
 package stablelm
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleConfig_Arch() {
 	a, _ := (&Config{ModelType: "stablelm", HiddenSize: 8, IntermediateSize: 16, NumHiddenLayers: 1, NumAttentionHeads: 2, NumKeyValueHeads: 1, VocabSize: 16, PartialRotaryFactor: .5}).Arch()

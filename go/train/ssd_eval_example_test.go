@@ -7,9 +7,9 @@ import (
 	"fmt"
 	"strings"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/train"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/train"
 )
 
 // ExampleRunSSDCodeBenchmark samples one candidate per task and delegates

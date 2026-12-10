@@ -7,8 +7,8 @@ package hip
 import (
 	"strings"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 func rocmGemma4Q4GenerateCapabilityLabels(model inference.ModelIdentity) map[string]string {

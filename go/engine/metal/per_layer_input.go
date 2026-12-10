@@ -10,7 +10,7 @@ import (
 	"sync"
 	"unsafe"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 	"github.com/tmc/apple/metal"
 )
 

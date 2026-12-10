@@ -10,11 +10,11 @@ import (
 	"strings"
 	"testing"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/serving"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/serving"
 
-	_ "dappco.re/go/inference/engine/metal"  // registers the "metal" backend via init()
-	_ "dappco.re/go/inference/model/builtin" // registers the built-in arches (composition wires arches, not the engine)
+	_ "github.com/dappcore/go-inference/go/engine/metal"  // registers the "metal" backend via init()
+	_ "github.com/dappcore/go-inference/go/model/builtin" // registers the built-in arches (composition wires arches, not the engine)
 )
 
 // TestServeRealGemma4ViaEngineMetal proves the metal engine serves a REAL

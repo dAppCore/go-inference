@@ -3,7 +3,7 @@
 package serve
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // fakeModelTree writes a discoverable model (config.json + one .safetensors)

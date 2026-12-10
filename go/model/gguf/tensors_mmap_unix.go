@@ -7,7 +7,7 @@ package gguf
 import (
 	"syscall"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func mmapGGUFFile(path string) ([]byte, func() error, error) {

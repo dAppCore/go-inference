@@ -2,7 +2,7 @@
 
 package dotsocr
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // buildPrompt constructs DOTS-OCR's list-content user-turn prompt string EXACTLY as
 // transformers' apply_chat_template renders a {"role":"user","content":[{"type":"image"},

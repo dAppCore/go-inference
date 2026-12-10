@@ -8,7 +8,7 @@ import (
 	"context"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 type hipGemma4Q4DeviceDecodeState struct {

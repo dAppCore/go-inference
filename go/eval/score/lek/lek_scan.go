@@ -2,7 +2,7 @@
 
 package lek
 
-import "dappco.re/go/inference/eval/score/internal/phrasescan"
+import "github.com/dappcore/go-inference/go/eval/score/internal/phrasescan"
 
 // lek_scan.go — lekCompliance and lekEmotionalRegister count matches of the
 // lekComplianceCombined / lekEmotionCombined `(?i)\b(?:…)\b` alternations. Those

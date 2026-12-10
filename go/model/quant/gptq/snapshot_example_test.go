@@ -5,8 +5,8 @@ package gptq_test
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/quant/gptq"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/quant/gptq"
 )
 
 func ExampleConvertSnapshot() {

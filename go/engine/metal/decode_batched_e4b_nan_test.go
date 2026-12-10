@@ -8,8 +8,8 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	inference "dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	inference "github.com/dappcore/go-inference/go"
 )
 
 // TestBatchedDenseFoldE4BPlain4BitNaN_Ugly is the live-stage bisect for the

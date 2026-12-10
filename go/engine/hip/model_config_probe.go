@@ -6,8 +6,8 @@ import (
 	"encoding/json"
 	"os"
 
-	core "dappco.re/go"
-	rocmmodel "dappco.re/go/inference/engine/hip/model"
+	core "github.com/dappcore/go"
+	rocmmodel "github.com/dappcore/go-inference/go/engine/hip/model"
 )
 
 const ROCmModelConfigProbeContract = rocmmodel.ConfigProbeContract

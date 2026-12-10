@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"dappco.re/go"
-	"dappco.re/go/inference"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // Package-level sinks keep the compiler from eliminating benchmarked work.

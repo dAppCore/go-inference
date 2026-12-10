@@ -2,7 +2,7 @@
 
 package registry
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ModelCard is the EU AI Act model card carried by a catalogue entry: the
 // human-readable record of what a model is for, where it came from, how it

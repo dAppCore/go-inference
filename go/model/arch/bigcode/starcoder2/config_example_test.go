@@ -2,7 +2,7 @@
 
 package starcoder2
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleParseConfig() {
 	cfg, err := ParseConfig([]byte(`{"model_type":"starcoder2","hidden_size":8,"intermediate_size":16,"max_position_embeddings":16,"num_attention_heads":2,"num_hidden_layers":1,"num_key_value_heads":1,"sliding_window":4,"vocab_size":32}`))

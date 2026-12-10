@@ -5,7 +5,7 @@ package falcon
 import (
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // Tensor names are from https://huggingface.co/tiiuae/falcon-7b/blob/main/model.safetensors.index.json

@@ -4,7 +4,7 @@
 
 package native
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // train_real_shared.go extends the FD-gated real-arch layer reference (train_real_layer.go, #40)
 // across KV-CACHE SHARING (#42) — the gemma4 E2B/E4B tail, where a CONSUMER layer

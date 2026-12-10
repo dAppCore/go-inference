@@ -5,7 +5,7 @@ package creds
 import (
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Resolver resolves the credential for a request: it wraps a Store of remote

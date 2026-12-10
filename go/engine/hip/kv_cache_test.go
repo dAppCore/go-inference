@@ -10,7 +10,7 @@ import (
 	"encoding/binary"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 type fakeSystemKVPoolHIPDriver struct {

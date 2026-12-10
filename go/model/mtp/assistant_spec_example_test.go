@@ -3,8 +3,8 @@
 package mtp
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // ExampleRegisterAssistant shows the reactive assistant registration: a model package's

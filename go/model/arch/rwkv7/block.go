@@ -5,7 +5,7 @@ package rwkv7
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // block.go assembles the RWKV-7 time-mix block from WKV7F32 + the projections, mirroring metal's

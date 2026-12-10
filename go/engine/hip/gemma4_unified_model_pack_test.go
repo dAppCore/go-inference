@@ -10,8 +10,8 @@ import (
 	"os"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 func TestModelPackInspectorGemma4Unified12BQ6(t *testing.T) {

@@ -3,9 +3,9 @@
 package tui
 
 import (
-	container "dappco.re/go/container"
+	container "github.com/dappcore/go-container/go"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 type runtimeCapability struct {

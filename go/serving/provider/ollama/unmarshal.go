@@ -13,7 +13,7 @@
 package ollama
 
 import (
-	"dappco.re/go/inference/jsonenc"
+	"github.com/dappcore/go-inference/go/jsonenc"
 )
 
 // UnmarshalJSON walks the ChatRequest wire shape in a single pass.

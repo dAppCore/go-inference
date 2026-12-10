@@ -15,7 +15,7 @@ package parser
 import (
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // Sinks defeat compiler DCE.

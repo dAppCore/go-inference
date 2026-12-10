@@ -6,7 +6,7 @@ import (
 	"encoding/binary"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestSnapshotDecode_Snapshot_UnmarshalBinary_Good asserts UnmarshalBinary

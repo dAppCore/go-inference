@@ -10,7 +10,7 @@ import (
 	"slices"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // laneSetFixtureModel builds a synthetic uniform dense gemma4 token model — no

@@ -5,9 +5,9 @@ package pipeline
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval/score/lek"
-	chat "dappco.re/go/inference/serving/chat"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/score/lek"
+	chat "github.com/dappcore/go-inference/go/serving/chat"
 )
 
 // TestScorerAdapter_Score_Good pins that a real (prompt, response) pair scores

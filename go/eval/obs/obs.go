@@ -27,7 +27,7 @@ import (
 	"sync"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Status is a run's lifecycle state (RFC.inference-stack §3.7 — a run carries a

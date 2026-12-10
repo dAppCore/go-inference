@@ -4,7 +4,7 @@
 
 package lora
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // fitError is the typed admission failure. Kind distinguishes a structural
 // impossibility (CannotFit — the pool is too small even when empty) from a

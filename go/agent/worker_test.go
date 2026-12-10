@@ -4,9 +4,9 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/internal/testenv"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/internal/testenv"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 func testWorkerServer() *httptest.Server {

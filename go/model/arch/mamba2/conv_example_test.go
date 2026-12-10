@@ -2,7 +2,7 @@
 
 package mamba2
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleCausalConv1dF32() {
 	const L, convDim, K = 4, 2, 3

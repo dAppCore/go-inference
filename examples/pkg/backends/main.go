@@ -19,10 +19,10 @@ import (
 	"fmt"
 	"os"
 
-	"dappco.re/go/inference"
-	_ "dappco.re/go/inference/engine/hip" // registers "rocm" (real on linux/amd64, an honest unavailable stub elsewhere)
+	"github.com/dappcore/go-inference/go"
+	_ "github.com/dappcore/go-inference/go/engine/hip" // registers "rocm" (real on linux/amd64, an honest unavailable stub elsewhere)
 
-	_ "dappco.re/go/inference/examples/internal/engine" // registers the platform engine (e.g. "metal" on darwin/arm64)
+	_ "github.com/dappcore/go-inference/examples/internal/engine" // registers the platform engine (e.g. "metal" on darwin/arm64)
 )
 
 func main() {

@@ -3,9 +3,9 @@
 package mistral
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	_ "dappco.re/go/inference/model/arch/mistralai/mistral/gguf"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	_ "github.com/dappcore/go-inference/go/model/arch/mistralai/mistral/gguf"
 )
 
 // init registers mistral's ArchSpec for the Mistral model_type ids, so the engine's reactive loader

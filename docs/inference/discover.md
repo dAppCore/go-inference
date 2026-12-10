@@ -2,7 +2,7 @@
 
 # discover.go — model directory scanning
 
-**Package**: `dappco.re/go/inference`
+**Package**: `github.com/dappcore/go-inference/go`
 **File**: `go/discover.go`
 
 ## What this is

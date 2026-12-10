@@ -8,8 +8,8 @@ import (
 	"sync"
 	"unsafe"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 	"github.com/tmc/apple/metal"
 )
 

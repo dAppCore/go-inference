@@ -3,11 +3,11 @@
 package ai
 
 import (
-	"dappco.re/go/inference/internal/testenv"
+	"github.com/dappcore/go-inference/go/internal/testenv"
 	"testing"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // AX-11 baseline benchmarks for the ai/metrics hot path.

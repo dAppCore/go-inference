@@ -5,7 +5,7 @@ package policy
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExamplePolicy_NewMediatingEnforcer shows a grade-G2 rewrite: the matched span

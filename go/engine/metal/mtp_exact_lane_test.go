@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	inference "dappco.re/go/inference"
-	"dappco.re/go/inference/engine"
+	inference "github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine"
 )
 
 // mtp_exact_lane_test.go — the #55 regression pins. MTP speculative decode

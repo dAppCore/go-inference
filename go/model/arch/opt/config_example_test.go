@@ -2,7 +2,7 @@
 
 package opt
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleConfig() {
 	config := Config{Hidden: 768, Heads: 12, Layers: 12}

@@ -5,7 +5,7 @@ package ai
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // fixtureEndpoints returns a small heterogeneous candidate pool mirroring the

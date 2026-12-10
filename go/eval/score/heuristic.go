@@ -3,7 +3,7 @@ package score
 import (
 	"regexp"
 
-	"dappco.re/go"
+	"github.com/dappcore/go"
 )
 
 // Pre-compiled regex patterns for heuristic scoring.

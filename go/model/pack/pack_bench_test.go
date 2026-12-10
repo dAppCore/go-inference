@@ -5,8 +5,8 @@ package pack_test
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/pack"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/pack"
 )
 
 // AX-11 baseline benchmarks for the model/pack public surface. This

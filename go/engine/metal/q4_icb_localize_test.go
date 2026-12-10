@@ -8,7 +8,7 @@ import (
 	"os"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestQ4ICBvsReencodePerLayer localises the q4 ICB-replay decode bug at REAL scale: it loads the

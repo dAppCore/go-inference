@@ -1,6 +1,6 @@
 package api
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleNewRoutes() {
 	core.Println("ok")

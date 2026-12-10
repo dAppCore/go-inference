@@ -7,9 +7,9 @@ import (
 	"sync"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	state "dappco.re/go/inference/model/state"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	state "github.com/dappcore/go-inference/go/model/state"
 )
 
 // failingStateWriter is a test stub that always errors on Put. Used to

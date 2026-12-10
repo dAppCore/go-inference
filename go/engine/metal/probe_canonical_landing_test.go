@@ -8,8 +8,8 @@ import (
 	"os"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/tokenizer"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
 )
 
 // TestProbeCanonicalLanding (LTHN_PROBE_MODEL-gated) is the #1846 KV-level

@@ -12,9 +12,9 @@
 package budget_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/kv/budget"
-	"dappco.re/go/inference/serving/chat"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/kv/budget"
+	"github.com/dappcore/go-inference/go/serving/chat"
 )
 
 // Sinks defeat compiler dead-code elimination — every benchmarked call writes

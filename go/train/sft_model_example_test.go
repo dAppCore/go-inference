@@ -7,11 +7,11 @@ import (
 	"fmt"
 	"iter"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine"
-	"dappco.re/go/inference/train"
-	"dappco.re/go/inference/train/dataset"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine"
+	"github.com/dappcore/go-inference/go/train"
+	"github.com/dappcore/go-inference/go/train/dataset"
 )
 
 // echoModel is a minimal inference.TextModel usable from outside the train

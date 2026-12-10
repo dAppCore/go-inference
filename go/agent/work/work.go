@@ -6,7 +6,7 @@ package work
 import (
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // RunStatus is the durable lifecycle state of one immutable process attempt.

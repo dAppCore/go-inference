@@ -4,8 +4,8 @@
 package awq
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/quant/autoround"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/quant/autoround"
 )
 
 // Options controls AWQ weight-only quantisation.

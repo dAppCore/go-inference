@@ -7,7 +7,7 @@ package hip
 import (
 	"strings"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // ROCmModelProfile is the runtime-facing model registry result. Portable builds

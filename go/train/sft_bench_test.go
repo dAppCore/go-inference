@@ -9,8 +9,8 @@ package train
 import (
 	"testing"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/train/dataset"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/train/dataset"
 )
 
 // benchChatSample is a real-shaped multi-turn chat row: a system turn plus

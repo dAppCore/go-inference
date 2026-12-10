@@ -7,11 +7,11 @@ import (
 	"sync/atomic"
 	"time"
 
-	tea "dappco.re/go/render/display/tui"
+	tea "github.com/dappcore/go-render/go/display/tui"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/serving"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/serving"
 )
 
 // The Service tab hosts the OpenAI/Anthropic/Ollama-compatible HTTP API for

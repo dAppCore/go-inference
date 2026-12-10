@@ -6,8 +6,8 @@ import (
 	"context"
 	"testing"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/serving/structured"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/serving/structured"
 )
 
 // --- ResponseFormat.needsValidation -----------------------------------------

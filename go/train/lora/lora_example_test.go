@@ -5,7 +5,7 @@
 
 package lora
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleAdapterRef_ID shows the deterministic id: the same Name+Path always
 // derives the same id, so every node minting refs from the same

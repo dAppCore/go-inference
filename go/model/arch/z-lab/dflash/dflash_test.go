@@ -7,9 +7,9 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
-	dflash "dappco.re/go/inference/model/arch/z-lab/dflash"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	dflash "github.com/dappcore/go-inference/go/model/arch/z-lab/dflash"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // dflash_test.go proves the z-lab drafter checkpoint contract: ParseConfig on

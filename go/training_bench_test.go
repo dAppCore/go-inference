@@ -14,7 +14,7 @@ package inference
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Sinks defeat compiler DCE. Distinct names from the other bench files.

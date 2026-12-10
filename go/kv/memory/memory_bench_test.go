@@ -16,7 +16,7 @@ package memory
 import (
 	"testing"
 
-	mp "dappco.re/go/inference/model/modelpack"
+	mp "github.com/dappcore/go-inference/go/model/modelpack"
 )
 
 // Sinks defeat compiler DCE.

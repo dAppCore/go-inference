@@ -7,7 +7,7 @@ package native
 import (
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // mtp_reengage.go — the MTP low-accept re-engagement policy (#299), shared by

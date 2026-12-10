@@ -4,7 +4,7 @@
 // pure-CPU float32 forward pass (NaViT-style vision tower + Qwen2 decoder) — like model/arch/openai/
 // whisper (see pkg/transcribe), it never touches the GPU registry the chat/eval examples blank-import
 // (no metallib, no engine backend needed), so this example has no
-// `_ "dappco.re/go/inference/examples/internal/engine"` line. DOTS-OCR's multimodal (image+text ->
+// `_ "github.com/dappcore/go-inference/examples/internal/engine"` line. DOTS-OCR's multimodal (image+text ->
 // text) shape does not fit the neutral inference.TextModel contract, so it is driven directly via the
 // package's own Load/OCR surface, mirroring whisper's Load/Transcribe (and the CLI precedent: `lem
 // transcribe`, not `lem generate` — the sibling lane wires an analogous `lem ocr` verb onto this
@@ -22,7 +22,7 @@ import (
 	"fmt"
 	"os"
 
-	"dappco.re/go/inference/model/arch/rednote-hilab/dotsocr"
+	"github.com/dappcore/go-inference/go/model/arch/rednote-hilab/dotsocr"
 )
 
 // defaultPrompt is DOTS-OCR's own README-documented "prompt_layout_all_en" task — the exact

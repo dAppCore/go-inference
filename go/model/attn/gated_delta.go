@@ -6,11 +6,11 @@ import (
 	"math"
 	"runtime"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/arch/deltanet"
-	"dappco.re/go/inference/model/arch/mamba2"
-	"dappco.re/go/inference/model/quant/mlxaffine"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/arch/deltanet"
+	"github.com/dappcore/go-inference/go/model/arch/mamba2"
+	"github.com/dappcore/go-inference/go/model/quant/mlxaffine"
 )
 
 // gated_delta.go is the GENERIC GatedDeltaNet linear-attention mixer — the "linear_attention" layers of a

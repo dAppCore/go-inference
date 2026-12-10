@@ -9,7 +9,7 @@ import (
 	"github.com/charmbracelet/lipgloss"
 	"github.com/charmbracelet/x/ansi"
 
-	"dappco.re/go/render/engine/html"
+	"github.com/dappcore/go-render/go/engine/html"
 )
 
 func TestRenderPanelBar_Good(t *testing.T) {

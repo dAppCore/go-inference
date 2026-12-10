@@ -5,7 +5,7 @@ package state
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ArtifactVersion is the schema version stamped onto every Artifact

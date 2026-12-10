@@ -6,14 +6,14 @@
 
 Historically this was a contract-only package that GPU backends in separate repositories (`go-mlx`, `go-rocm`) implemented. Those repositories are retired: their engines have been migrated in-tree as `engine/metal` and `engine/hip`, and the `lem` binary now compiles from `go-inference` alone.
 
-Module path: `dappco.re/go/inference` · Go 1.26 · Licence EUPL-1.2.
+Module path: `github.com/dappcore/go-inference/go` · Go 1.26 · Licence EUPL-1.2.
 
 ## Dependencies
 
 The package is **not** stdlib-only. It consumes the Core externals and a handful of third-party libraries:
 
-- `dappco.re/go` (core) — the `core.Result`, `core.E`, `core.Fs`, and process primitives used throughout.
-- `dappco.re/go/api`, `dappco.re/go/cli`, `dappco.re/go/log`, `dappco.re/go/process` — Core service surface.
+- `github.com/dappcore/go` (core) — the `core.Result`, `core.E`, `core.Fs`, and process primitives used throughout.
+- `github.com/dappcore/api/go`, `github.com/dappcore/cli/go`, `github.com/dappcore/go-log/go`, `github.com/dappcore/go-process/go` — Core service surface.
 - `github.com/gin-gonic/gin`, `github.com/google/uuid`, `github.com/modelcontextprotocol/go-sdk` — serving + MCP.
 - `github.com/marcboeker/go-duckdb/v2`, `github.com/parquet-go/parquet-go` — dataset/eval storage.
 
@@ -68,11 +68,11 @@ Package clause `native`, path `engine/metal`. "Metal" names the Apple Metal API 
 - It loads the **same** compiled `mlx.metallib` the reference MLX build ships, located via `MLX_METALLIB_PATH`, plus an optional sibling `lthn_kernels.metallib` of go-inference's own fused kernels (absent ⇒ those ops fall back to composed primitives).
 - The kernels are shared with MLX; the **innovation is the encode path.** Because decode and diffusion are fixed per-step command sequences, the engine records the sequence once into an **Indirect Command Buffer (ICB)** and replays it per token, bypassing the host-side re-encode that dominates MLX's decode. A MoE arch falls back to the re-encode path (the ICB cannot host the router's host-side top-k).
 
-Registers as backend `"metal"` when imported: `_ "dappco.re/go/inference/engine/metal"`.
+Registers as backend `"metal"` when imported: `_ "github.com/dappcore/go-inference/go/engine/metal"`.
 
 ### engine/hip — AMD ROCm (linux/amd64)
 
-Package `hip`, path `engine/hip`. Native-first ROCm/HIP engine (the old `llama-server` subprocess bridge survives only behind the `rocm_legacy_server` build tag and is not built by default). Three build-tag variants of the backend exist: the native runtime (`linux && amd64 && !rocm_legacy_server`), a portable stub that reports `Available() == false` (`!linux || !amd64`), and the legacy server path. GGUF loading works; safetensors model-pack loading is not yet available in the current quarantine landing. Registers as backend `"rocm"` when imported: `_ "dappco.re/go/inference/engine/hip"`.
+Package `hip`, path `engine/hip`. Native-first ROCm/HIP engine (the old `llama-server` subprocess bridge survives only behind the `rocm_legacy_server` build tag and is not built by default). Three build-tag variants of the backend exist: the native runtime (`linux && amd64 && !rocm_legacy_server`), a portable stub that reports `Available() == false` (`!linux || !amd64`), and the legacy server path. GGUF loading works; safetensors model-pack loading is not yet available in the current quarantine landing. Registers as backend `"rocm"` when imported: `_ "github.com/dappcore/go-inference/go/engine/hip"`.
 
 ## Serving and the lem binary
 

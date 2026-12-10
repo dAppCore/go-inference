@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // writeWhisperishConfig writes a minimal config.json declaring model_type "whisper" — enough for

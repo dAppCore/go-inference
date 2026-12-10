@@ -5,7 +5,7 @@ package gemma4
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestLoadGemma4ImageFeatureConfigs_Good(t *testing.T) {

@@ -4,8 +4,8 @@ import (
 	"context"
 	"sync"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/gui/internal/lem"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/gui/internal/lem"
 	"github.com/wailsapp/wails/v3/pkg/application"
 )
 

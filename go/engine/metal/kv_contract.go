@@ -8,9 +8,9 @@ import (
 	"context"
 	"iter"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/kv"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 // kv_contract.go binds pkg/native's kv.Snapshot-native capture/restore machinery

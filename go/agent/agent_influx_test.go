@@ -4,11 +4,11 @@ import (
 	"context"
 	"net/http"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval/score"
-	"dappco.re/go/inference/serving"
-	coreio "dappco.re/go/io"
-	"dappco.re/go/store"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/score"
+	"github.com/dappcore/go-inference/go/serving"
+	coreio "github.com/dappcore/go-io/go"
+	"github.com/dappcore/go-store/go"
 )
 
 func capabilityJudge() *score.Judge {

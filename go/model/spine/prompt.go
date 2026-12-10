@@ -5,7 +5,7 @@ package spine
 import (
 	"iter"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // PromptChunksToString concatenates a chunk sequence into one prompt

@@ -5,7 +5,7 @@ package main
 import (
 	"testing"
 
-	"dappco.re/go/inference/eval/score/lek"
+	"github.com/dappcore/go-inference/go/eval/score/lek"
 )
 
 // TestScore_lekScoreFunc_NonNil proves the sft/ssd score hook is non-nil. The

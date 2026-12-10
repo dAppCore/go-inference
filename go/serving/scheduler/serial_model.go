@@ -16,7 +16,7 @@ import (
 	"context"
 	"iter"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // serialModel gates a single-session base model so only one Generate/Chat

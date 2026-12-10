@@ -7,7 +7,7 @@ package native
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // train_optim.go is the loss + optimiser half of native training (12-14): the cross-entropy objective

@@ -13,11 +13,11 @@ import (
 	"strings"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model/arch/bert"
-	"dappco.re/go/inference/serving/compat"
-	"dappco.re/go/inference/serving/provider/openai"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model/arch/bert"
+	"github.com/dappcore/go-inference/go/serving/compat"
+	"github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 // newTestServeModel loads the same tiny synthetic on-disk snapshot model_test.go's triplets

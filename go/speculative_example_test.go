@@ -5,7 +5,7 @@ package inference_test
 import (
 	"fmt"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 type exampleSpeculativeModel struct{}

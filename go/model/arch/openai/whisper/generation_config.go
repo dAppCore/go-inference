@@ -2,7 +2,7 @@
 
 package whisper
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // generation_config.go reads generation_config.json's task-token machinery straight off the checkpoint
 // (never guessed): decoder_start_token_id ("<|startoftranscript|>"), the language-code→token-id table

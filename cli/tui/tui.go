@@ -7,9 +7,9 @@ import (
 	"flag"
 	"io"
 
-	tea "dappco.re/go/render/display/tui"
+	tea "github.com/dappcore/go-render/go/display/tui"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Run is the `lem tui` verb. It opens the durable ~/.lem workspace before

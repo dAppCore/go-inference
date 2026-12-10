@@ -22,8 +22,8 @@ import (
 	"sync"
 	"sync/atomic"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // interleaveReq is one admitted-or-queued unit of work; only the run loop

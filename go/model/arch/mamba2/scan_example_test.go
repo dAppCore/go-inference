@@ -2,7 +2,7 @@
 
 package mamba2
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleSSDScanF32() {
 	const H, P, N = 1, 2, 2

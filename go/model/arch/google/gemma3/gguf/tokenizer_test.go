@@ -7,9 +7,9 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/tokenizer"
-	basegguf "dappco.re/go/inference/model/gguf"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	basegguf "github.com/dappcore/go-inference/go/model/gguf"
 )
 
 // gemma3TestPiece builds one SentencePiece submessage: piece (field 1), score

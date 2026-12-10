@@ -14,7 +14,7 @@ package hip
 import (
 	"testing"
 
-	"dappco.re/go/inference/kv"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 // hipKVSnapshotTestConfig builds a forward config with the given per-layer

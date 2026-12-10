@@ -7,8 +7,8 @@ package native
 import (
 	"testing"
 
-	"dappco.re/go/inference/internal/enginegate"
-	_ "dappco.re/go/inference/model/arch/allenai/olmoe"
+	"github.com/dappcore/go-inference/go/internal/enginegate"
+	_ "github.com/dappcore/go-inference/go/model/arch/allenai/olmoe"
 )
 
 // real_checkpoint_olmoe_gpu_test.go is #59's real-checkpoint parity receipt for the factory MoE zoo

@@ -2,7 +2,7 @@
 
 package qwen2
 
-import "dappco.re/go/inference/model"
+import "github.com/dappcore/go-inference/go/model"
 
 // init registers Qwen2ForCausalLM. The Qwen2.5 safetensors index proves the
 // Llama/Mistral norm and projection names. QKV biases need no family mapping:

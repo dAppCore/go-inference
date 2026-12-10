@@ -7,8 +7,8 @@ package hip
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 func (model *hipLoadedModel) loadedGemma4Q4PackageForwardConfig() (hipGemma4Q4ForwardConfig, bool, error) {

@@ -6,10 +6,10 @@ import (
 	"context"
 	"fmt"
 
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/kv/memory"
-	pkgbundle "dappco.re/go/inference/model/bundle"
-	state "dappco.re/go/inference/model/state"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/kv/memory"
+	pkgbundle "github.com/dappcore/go-inference/go/model/bundle"
+	state "github.com/dappcore/go-inference/go/model/state"
 )
 
 // exampleIndexBundle builds a small two-block durable bundle used by the

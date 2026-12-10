@@ -7,7 +7,7 @@
 
 package lora
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // AdapterConfig is the shared adapter_config.json metadata surface read by
 // adapter inspection (see Inspect) and by an engine's own adapter loader.

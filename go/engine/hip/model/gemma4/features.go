@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // Features is the Gemma-4 model-family settings surface. It describes what a

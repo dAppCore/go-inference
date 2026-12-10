@@ -14,8 +14,8 @@
 package generate
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // maxDecodedImageBytes caps one decoded image, mirroring serve's decoder cap:

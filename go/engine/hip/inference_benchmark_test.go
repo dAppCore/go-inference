@@ -20,10 +20,10 @@ import (
 	"time"
 	"unsafe"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	inferengine "dappco.re/go/inference/engine"
-	"dappco.re/go/inference/kv"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	inferengine "github.com/dappcore/go-inference/go/engine"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 const inferenceBenchmarkKernelRouteMetricsEnv = "GO_ROCM_BENCH_KERNEL_ROUTE_METRICS"

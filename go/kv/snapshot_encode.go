@@ -9,7 +9,7 @@ import (
 	"sync"
 	"unsafe"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Save writes the snapshot to path using the stable go-mlx KV binary format.

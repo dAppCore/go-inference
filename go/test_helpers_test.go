@@ -5,7 +5,7 @@ import (
 	"reflect"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func checkNoError(t *testing.T, err error) {

@@ -6,8 +6,8 @@ import (
 	"slices"
 	"testing"
 
-	"dappco.re/go/inference"
-	prof "dappco.re/go/inference/eval/profile"
+	"github.com/dappcore/go-inference/go"
+	prof "github.com/dappcore/go-inference/go/eval/profile"
 )
 
 func containsCapabilityProvide(values []string, want string) bool {

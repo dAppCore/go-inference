@@ -9,8 +9,8 @@
 package openai
 
 import (
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/parser"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/parser"
 )
 
 // supportsToolSyntax reports whether serving has a matching native declaration

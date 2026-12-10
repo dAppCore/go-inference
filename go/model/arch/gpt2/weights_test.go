@@ -3,7 +3,7 @@
 package gpt2
 
 import (
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 	"testing"
 )
 

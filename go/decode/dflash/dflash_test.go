@@ -6,7 +6,7 @@ import (
 	"math/rand"
 	"testing"
 
-	"dappco.re/go/inference/decode/dflash"
+	"github.com/dappcore/go-inference/go/decode/dflash"
 )
 
 // eqInts reports whether two token slices are element-wise equal; a nil and an

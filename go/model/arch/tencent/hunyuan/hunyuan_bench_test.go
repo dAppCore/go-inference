@@ -2,7 +2,7 @@
 package hunyuan
 
 import (
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 	"testing"
 )
 

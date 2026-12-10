@@ -5,8 +5,8 @@ package gpt2
 import (
 	"maps"
 
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // NormalizeWeights applies the HF Conv1D [in,out] convention and exposes fused QKV by role.

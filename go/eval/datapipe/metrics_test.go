@@ -1,8 +1,8 @@
 package datapipe
 
 import (
-	"dappco.re/go"
-	"dappco.re/go/store"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-store/go"
 )
 
 func seedGoldenStoreDB(t *core.T) *store.DuckDB {

@@ -5,7 +5,7 @@ package whisper
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // mel.go is Whisper's OWN log-mel front end — NOT a reuse of engine/metal's gemma4-derived

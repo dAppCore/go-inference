@@ -5,8 +5,8 @@
 package hip
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 func checkROCmGemma4AttachedDrafterTargetIdentity(operation string, identity inference.ModelIdentity) error {

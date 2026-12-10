@@ -5,7 +5,7 @@ package radix_test
 import (
 	"testing"
 
-	"dappco.re/go/inference/kv/radix"
+	"github.com/dappcore/go-inference/go/kv/radix"
 )
 
 // --- corpus ----------------------------------------------------------------

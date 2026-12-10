@@ -28,15 +28,15 @@ func TestImportBoundary_NoForbiddenRuntimeImports_Good(t *testing.T) {
 func forbiddenWorkflowRuntimeImports() []string {
 	// go-rocm (dappco.re/go/rocm + mirrors) is intentionally absent: it is this
 	// engine's legitimate cgo backend. dappco.re/go/mlx is likewise absent —
-	// engine/hip's own sub-packages (dappco.re/go/inference/engine/hip/...) are
+	// engine/hip's own sub-packages (github.com/dappcore/go-inference/go/engine/hip/...) are
 	// not foreign couplings. The guard is the workflow/agent layer above the
 	// engine: an engine builds contracts, it does not consume the fleet.
 	return []string{
 		"dappco.re/go/ai",
-		"dappco.re/go/api",
+		"github.com/dappcore/api/go",
 		"dappco.re/go/ml",
 		"dappco.re/go/rag",
-		"dappco.re/go/ratelimit",
+		"github.com/dappcore/go-ratelimit/go",
 		"forge.lthn.ai/core/go-ai",
 		"forge.lthn.ai/core/go-ml",
 		"forge.lthn.ai/core/go-rag",

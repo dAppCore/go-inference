@@ -2,7 +2,7 @@
 
 package glmocr
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // vision.go is GlmOcrVisionModel ported host-side: patch_embed (a Linear — see weights.go's
 // doc comment for why the reference's Conv3d collapses to one) → 2D rotary table → depth

@@ -29,8 +29,8 @@ import (
 	"context"
 	"testing"
 
-	"dappco.re/go/inference/kv"
-	state "dappco.re/go/inference/model/state"
+	"github.com/dappcore/go-inference/go/kv"
+	state "github.com/dappcore/go-inference/go/model/state"
 )
 
 // Sinks defeat compiler DCE for the snapshot read-back benches.

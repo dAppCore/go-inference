@@ -11,7 +11,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // train_real_globals_probe_test.go is the #42 global-layer INSTRUMENT: the per-layer LoRA host

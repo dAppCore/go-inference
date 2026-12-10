@@ -20,8 +20,8 @@
 package anthropic
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/jsonenc"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/jsonenc"
 )
 
 // UnmarshalJSON walks the MessageRequest wire shape in a single pass.

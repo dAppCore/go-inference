@@ -2,7 +2,7 @@
 
 package gguf
 
-import basegguf "dappco.re/go/inference/model/gguf"
+import basegguf "github.com/dappcore/go-inference/go/model/gguf"
 
 var qwen3Spec = basegguf.TransformerLaneSpec{
 	// Pinned to Qwen/Qwen3-0.6B config revision

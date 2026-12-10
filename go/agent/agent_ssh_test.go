@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestAgentSsh_WithPort_Good(t *core.T) {

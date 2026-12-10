@@ -3,7 +3,7 @@
 package engine
 
 import (
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // trainer.go adds the engine-neutral TRAINING seam that sits beside [Session]:

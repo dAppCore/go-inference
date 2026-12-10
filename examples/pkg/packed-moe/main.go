@@ -30,12 +30,12 @@ import (
 	"os"
 	"path/filepath"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/quant/mlxaffine"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/quant/mlxaffine"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 
-	_ "dappco.re/go/inference/examples/internal/engine" // registers the platform engine + every built-in arch (incl. mixtral)
+	_ "github.com/dappcore/go-inference/examples/internal/engine" // registers the platform engine + every built-in arch (incl. mixtral)
 )
 
 // The checkpoint geometry — deliberately tiny but real Mixtral shapes: hidden_size/

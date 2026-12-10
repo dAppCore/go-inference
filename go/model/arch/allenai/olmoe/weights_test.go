@@ -6,8 +6,8 @@ import (
 	"bytes"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // TestFactoryWeightNames_Good pins the OLMoE factory tensor layout: the llama/mistral 2-norm coupling

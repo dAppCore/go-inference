@@ -1,9 +1,9 @@
 package modelmgmt
 
 import (
-	"dappco.re/go"
-	"dappco.re/go/inference/model/gguf"
-	coreio "dappco.re/go/io"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/gguf"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 func writeOllamaManifest(t *core.T, root string, model string) {

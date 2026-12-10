@@ -7,8 +7,8 @@ package native
 import (
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/arch/Qwen/qwen35"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/arch/Qwen/qwen35"
 )
 
 // qwen_vision_encoder.go is the engine's forward for the qwen35 factory vision tower — the verbatim

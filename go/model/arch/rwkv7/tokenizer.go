@@ -6,8 +6,8 @@ import (
 	_ "embed"
 	"encoding/hex"
 
-	core "dappco.re/go"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // tokenizer.go is the RWKV "World" tokenizer every RWKV-7 "Goose" checkpoint ships (hf_rwkv_tokenizer.py's

@@ -3,8 +3,8 @@
 package session
 
 import (
-	core "dappco.re/go"
-	chat "dappco.re/go/inference/serving/chat"
+	core "github.com/dappcore/go"
+	chat "github.com/dappcore/go-inference/go/serving/chat"
 )
 
 // userTurn builds a single-text user message — the common test fixture for one

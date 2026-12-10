@@ -5,8 +5,8 @@ import (
 	"io"
 	"slices"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval/datapipe"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/datapipe"
 )
 
 // trainingRow holds deduplicated training status + loss for a single model.

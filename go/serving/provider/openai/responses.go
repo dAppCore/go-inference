@@ -5,7 +5,7 @@ package openai
 import (
 	"time"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // DefaultResponsesPath is the OpenAI-compatible Responses endpoint.

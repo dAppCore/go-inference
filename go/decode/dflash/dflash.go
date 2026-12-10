@@ -34,7 +34,7 @@ package dflash
 import (
 	"slices"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Config carries the drafter-facing fields of a real DFlash speculator checkpoint:

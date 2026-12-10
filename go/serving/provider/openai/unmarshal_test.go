@@ -7,7 +7,7 @@ import (
 	"reflect"
 	"testing"
 
-	"dappco.re/go/inference/jsonenc"
+	"github.com/dappcore/go-inference/go/jsonenc"
 )
 
 // TestUnmarshalChatCompletionRequest_ThinkingControls pins the hand-rolled

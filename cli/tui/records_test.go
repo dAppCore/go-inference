@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"dappco.re/go/orm"
+	"github.com/dappcore/orm/go"
 	"github.com/google/uuid"
 )
 

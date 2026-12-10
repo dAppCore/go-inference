@@ -2,8 +2,8 @@
 package mxfp4_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/quant/mxfp4"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/quant/mxfp4"
 )
 
 func ExampleQuantize() {

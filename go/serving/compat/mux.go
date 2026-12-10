@@ -23,13 +23,13 @@ import (
 	"time"
 	"unicode/utf8"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/parser"
-	"dappco.re/go/inference/internal/pathx"
-	anthropiccompat "dappco.re/go/inference/serving/provider/anthropic"
-	ollamacompat "dappco.re/go/inference/serving/provider/ollama"
-	openaicompat "dappco.re/go/inference/serving/provider/openai"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/parser"
+	"github.com/dappcore/go-inference/go/internal/pathx"
+	anthropiccompat "github.com/dappcore/go-inference/go/serving/provider/anthropic"
+	ollamacompat "github.com/dappcore/go-inference/go/serving/provider/ollama"
+	openaicompat "github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 // NewResolver returns a resolver that lazily loads modelPath through the

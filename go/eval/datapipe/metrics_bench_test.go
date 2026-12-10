@@ -5,8 +5,8 @@ package datapipe
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/store"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-store/go"
 )
 
 // seedStoreGolden seeds a store.DuckDB golden_set table with `rows` rows for the

@@ -6,10 +6,10 @@ import (
 	"strings"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/tokenizer"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // chatMLFixtureTokenizerJSON is fixtureTokenizerJSON plus the ChatML turn

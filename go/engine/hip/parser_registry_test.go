@@ -7,8 +7,8 @@ package hip
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 func TestParserRegistry_Good_QwenThinkTags(t *testing.T) {

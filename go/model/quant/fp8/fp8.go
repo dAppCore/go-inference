@@ -6,7 +6,7 @@ package fp8
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 const MaxE4M3 = float32(448)

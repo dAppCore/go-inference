@@ -23,7 +23,7 @@ import (
 	"slices"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Credential is one provider's secret (RFC §6.17 per-provider secrets). Secret

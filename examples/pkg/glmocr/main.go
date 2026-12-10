@@ -4,7 +4,7 @@
 // float32 forward pass — like model/arch/openai/whisper (see pkg/transcribe) and model/arch/bert
 // (see pkg/embed), it never touches the GPU registry the chat/eval examples blank-import (no
 // metallib, no engine backend needed), so this example has no
-// `_ "dappco.re/go/inference/examples/internal/engine"` line. GLM-OCR is a vision-language OCR
+// `_ "github.com/dappcore/go-inference/examples/internal/engine"` line. GLM-OCR is a vision-language OCR
 // decoder, a different shape from the decoder-only causal-LM the neutral inference.TextModel
 // contract assumes, so it is driven directly rather than through inference.LoadModel (mirroring
 // the CLI: a `lem ocr` verb wires this package in at a sibling lane, not `lem generate`).
@@ -26,7 +26,7 @@ import (
 	"fmt"
 	"os"
 
-	"dappco.re/go/inference/model/arch/zai-org/glmocr"
+	"github.com/dappcore/go-inference/go/model/arch/zai-org/glmocr"
 )
 
 func main() {

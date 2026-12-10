@@ -5,7 +5,7 @@ package session
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestDefaults_DefaultNewSessionText_Good confirms the engine-facing alias

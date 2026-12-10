@@ -11,10 +11,10 @@ import (
 	"strings"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model/state"
-	"dappco.re/go/inference/model/state/filestore"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model/state"
+	"github.com/dappcore/go-inference/go/model/state/filestore"
 )
 
 func TestStateSession_Good_WakeStateReturnsRefs(t *testing.T) {

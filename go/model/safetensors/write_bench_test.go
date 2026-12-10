@@ -3,7 +3,7 @@
 package safetensors
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 	"testing"
 )
 

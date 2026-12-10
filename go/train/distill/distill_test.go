@@ -6,7 +6,7 @@ import (
 	"context"
 	"testing"
 
-	"dappco.re/go/inference/train/dataset"
+	"github.com/dappcore/go-inference/go/train/dataset"
 )
 
 // --- NewMemoryLogitCache ---

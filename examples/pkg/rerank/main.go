@@ -3,7 +3,7 @@
 // Document reranking via the host BERT encoder — same bert.Load as pkg/embed.
 // model/bert never touches the GPU registry the chat/eval examples
 // blank-import (no metallib, no engine backend), so this example carries no
-// `_ "dappco.re/go/inference/examples/internal/engine"` line either.
+// `_ "github.com/dappcore/go-inference/examples/internal/engine"` line either.
 //
 //	go run ./pkg/rerank -model ~/.cache/huggingface/hub/models--BAAI--bge-small-en-v1.5/snapshots/<rev>
 //
@@ -18,8 +18,8 @@ import (
 	"fmt"
 	"os"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model/arch/bert"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model/arch/bert"
 )
 
 func main() {

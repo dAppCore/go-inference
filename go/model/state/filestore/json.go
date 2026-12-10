@@ -3,7 +3,7 @@
 // filestore hand-rolled JSON: record-meta append encoder and the extractRecordURI reader/walker.
 package filestore
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // appendJSONField appends a "key":"value" pair (prefixed by a comma
 // when not the first field) to buf. Key is ASCII-only and not

@@ -3,9 +3,9 @@
 package qwenmoe_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/arch/Qwen/qwenmoe"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/arch/Qwen/qwenmoe"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 func ExampleConfig_Arch() {

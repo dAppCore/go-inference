@@ -4,8 +4,8 @@ import (
 	"context"
 	"regexp"
 
-	"dappco.re/go"
-	"dappco.re/go/inference/serving"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/serving"
 )
 
 // codeBlockRe matches a fenced markdown code block, optionally tagged json,

@@ -39,8 +39,8 @@
 package dataset
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // Sample is one supervised fine-tuning or evaluation record — an alias onto

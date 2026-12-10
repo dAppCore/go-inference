@@ -1,8 +1,8 @@
 package hip
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/engine/hip/internal/gguf"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/engine/hip/internal/gguf"
 )
 
 //	models, err := DiscoverModels("/data/lem/gguf")

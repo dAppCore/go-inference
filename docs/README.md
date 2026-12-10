@@ -2,16 +2,16 @@
 
 # go-inference — documentation index
 
-**Module**: `dappco.re/go/inference`
+**Module**: `github.com/dappcore/go-inference/go`
 **Role**: The sovereign local-inference repository — the shared contract, the in-tree GPU engines, the serving layer, and the `lem` binary, in one place.
 
 ## Repository position
 
-`go-inference` sits on top of Core (`dappco.re/go`) and contains the whole local-inference stack. The engines that used to live in separate repositories (`go-mlx`, `go-rocm`) are retired and now live in-tree as `engine/metal` and `engine/hip`, registering against the contract at `init` time.
+`go-inference` sits on top of Core (`github.com/dappcore/go`) and contains the whole local-inference stack. The engines that used to live in separate repositories (`go-mlx`, `go-rocm`) are retired and now live in-tree as `engine/metal` and `engine/hip`, registering against the contract at `init` time.
 
 ```
                  +------------------------------+
-                 |      dappco.re/go (core)      |  core.Result, core.E, core.Fs, ...
+                 |      github.com/dappcore/go (core)      |  core.Result, core.E, core.Fs, ...
                  +--------------+---------------+
                                 |
    +----------------------------+-----------------------------+

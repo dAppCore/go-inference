@@ -3,7 +3,7 @@
 package retry
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleClassify demonstrates mapping an HTTP-ish status onto its failure

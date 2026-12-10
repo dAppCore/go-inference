@@ -8,7 +8,7 @@ import (
 	"runtime/debug"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // Real-E2B CONTRACT token-loop bench (AX-11). The sibling decode/prefill benches measure

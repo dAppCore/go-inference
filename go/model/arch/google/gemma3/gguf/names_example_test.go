@@ -2,7 +2,7 @@
 
 package gguf
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // Example_gemma3CanonicalTensorName shows an HF gemma-3 tensor name mapped to
 // the canonical GGUF name llama.cpp looks the text stack up by (unexported, so

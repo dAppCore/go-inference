@@ -2,9 +2,9 @@
 package glm4_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	_ "dappco.re/go/inference/model/arch/zai-org/glm4"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	_ "github.com/dappcore/go-inference/go/model/arch/zai-org/glm4"
 )
 
 func ExampleConfig() {

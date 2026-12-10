@@ -5,8 +5,8 @@ package workspace
 import (
 	"context"
 
-	core "dappco.re/go"
-	process "dappco.re/go/process"
+	core "github.com/dappcore/go"
+	process "github.com/dappcore/go-process/go"
 )
 
 func ExampleProcessRunner_Run() {

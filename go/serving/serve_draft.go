@@ -22,9 +22,9 @@
 package serving
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/dflash"
-	"dappco.re/go/inference/model/mtp"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/dflash"
+	"github.com/dappcore/go-inference/go/model/mtp"
 )
 
 // MTPDefaultDraftBlock is the dense-arch engine-default MTP draft block

@@ -6,7 +6,7 @@ Every example here (and any app you build the same way) selects its GPU
 engine with one blank import:
 
 ```go
-import _ "dappco.re/go/inference/examples/internal/engine"
+import _ "github.com/dappcore/go-inference/examples/internal/engine"
 ```
 
 Copy that tiny package into your own project (it is three build-tagged

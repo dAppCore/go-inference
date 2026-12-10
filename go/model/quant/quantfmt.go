@@ -23,7 +23,7 @@ package quant
 import (
 	"strconv"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Method is the quantisation method a model was produced with. The string

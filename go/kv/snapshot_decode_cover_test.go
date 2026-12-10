@@ -6,7 +6,7 @@ import (
 	"encoding/binary"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestSnapshotDecodeCover_ParseTokensIntoEmpty drives the tokenCount == 0 early

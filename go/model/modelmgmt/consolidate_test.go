@@ -3,8 +3,8 @@ package modelmgmt
 import (
 	"syscall"
 
-	"dappco.re/go"
-	coreio "dappco.re/go/io"
+	"github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 func installConsolidateScripts(t *core.T, sshBody, scpBody string) {

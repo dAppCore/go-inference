@@ -6,7 +6,7 @@ import (
 	"math"
 	"unsafe"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // widen.go converts a checkpoint's F16 float tensors to BF16 at load. Many MLX community packs ship

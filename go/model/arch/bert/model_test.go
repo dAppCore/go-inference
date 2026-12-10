@@ -9,9 +9,9 @@ import (
 	"path/filepath"
 	"testing"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model/arch/bert"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model/arch/bert"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // syntheticSnapshotCfg is the tiny geometry every synthetic on-disk snapshot in this file

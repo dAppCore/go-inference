@@ -5,7 +5,7 @@ package provider
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestParser_ParseFinalStatus_Good(t *testing.T) {

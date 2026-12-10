@@ -5,7 +5,7 @@
 
 package lora
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleParseAdapterConfig shows a PEFT-style adapter_config.json (r /
 // lora_alpha / target_modules) read into the canonical AdapterConfig shape:

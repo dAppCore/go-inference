@@ -11,7 +11,7 @@ import (
 	"os"
 	"testing"
 
-	"dappco.re/go/inference/kv/turboquant"
+	"github.com/dappcore/go-inference/go/kv/turboquant"
 )
 
 // turboquant_device_test.go proves the S2 device kernels (kernels/quant/lthn_turboquant.metal) against the

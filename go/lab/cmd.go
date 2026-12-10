@@ -12,8 +12,8 @@ import (
 	"syscall"
 	"time"
 
-	"dappco.re/go"
-	"dappco.re/go/cli/pkg/cli"
+	"github.com/dappcore/go"
+	"github.com/dappcore/cli/go/pkg/cli"
 )
 
 const defaultBindAddr = "127.0.0.1:8080"

@@ -8,20 +8,20 @@ import (
 	"sync"
 	"time"
 
-	tea "dappco.re/go/render/display/tui"
-	"dappco.re/go/render/display/tui/key"
-	"dappco.re/go/render/display/tui/list"
-	"dappco.re/go/render/display/tui/spinner"
-	"dappco.re/go/render/display/tui/style"
-	"dappco.re/go/render/display/tui/textarea"
-	"dappco.re/go/render/display/tui/viewport"
+	tea "github.com/dappcore/go-render/go/display/tui"
+	"github.com/dappcore/go-render/go/display/tui/key"
+	"github.com/dappcore/go-render/go/display/tui/list"
+	"github.com/dappcore/go-render/go/display/tui/spinner"
+	"github.com/dappcore/go-render/go/display/tui/style"
+	"github.com/dappcore/go-render/go/display/tui/textarea"
+	"github.com/dappcore/go-render/go/display/tui/viewport"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/dataset"
-	"dappco.re/go/inference/decode/parser"
-	"dappco.re/go/render/engine/ctml"
-	"dappco.re/go/render/engine/html"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/dataset"
+	"github.com/dappcore/go-inference/go/decode/parser"
+	"github.com/dappcore/go-render/go/engine/ctml"
+	"github.com/dappcore/go-render/go/engine/html"
 )
 
 // transcriptCTML is the chat panel's turn-list markup -- see transcript.ctml

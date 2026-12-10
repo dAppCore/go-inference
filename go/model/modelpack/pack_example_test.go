@@ -6,7 +6,7 @@
 
 package modelpack
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ApplyOptions reduces functional options onto a ModelPackConfig. With no
 // options it returns the default: chat template required, no quant or

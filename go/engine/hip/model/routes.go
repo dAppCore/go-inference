@@ -7,8 +7,8 @@ import (
 	"strconv"
 	"strings"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine/hip/profile"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine/hip/profile"
 )
 
 const RouteSetContract = "rocm-model-route-set-v1"

@@ -11,9 +11,9 @@ import (
 	"encoding/hex"
 	"slices"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/internal/pathx"
-	"dappco.re/go/inference/model/state"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/internal/pathx"
+	"github.com/dappcore/go-inference/go/model/state"
 )
 
 // errAdapterPathRequired is the sentinel returned by Inspect when the

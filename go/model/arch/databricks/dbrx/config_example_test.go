@@ -3,8 +3,8 @@
 package dbrx_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/arch/databricks/dbrx"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/arch/databricks/dbrx"
 )
 
 func ExampleConfig() {

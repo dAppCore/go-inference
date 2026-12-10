@@ -2,7 +2,7 @@
 
 package gguf
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleMetadata reads a .gguf file's raw key/value metadata map.
 func ExampleMetadata() {

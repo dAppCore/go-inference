@@ -2,7 +2,7 @@
 
 package rwkv7
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // config.go reads the two facts about a checkpoint that loader.go genuinely cannot derive from the weight
 // TENSORS themselves (norm_eps is a bare number; hidden_act/attn are architecture-choice flags), mirroring

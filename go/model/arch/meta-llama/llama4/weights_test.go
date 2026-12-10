@@ -6,9 +6,9 @@ import (
 	"bytes"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // TestFactoryWeightNames_Good pins the Llama 4 factory tensor layout: the llama 2-norm coupling

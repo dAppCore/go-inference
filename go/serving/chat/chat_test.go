@@ -2,7 +2,7 @@
 
 package chat
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // --- ParseRole: wire-string reader, tolerant of case + whitespace (§6.1) ---
 

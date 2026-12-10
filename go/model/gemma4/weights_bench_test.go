@@ -5,8 +5,8 @@ package gemma4
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // benchRawWeights builds a realistic mixed checkpoint tensor set: an audio Conformer tower, a

@@ -11,9 +11,9 @@ import (
 	"slices"
 	"testing"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/tokenizer"
-	"dappco.re/go/inference/internal/enginegate"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/internal/enginegate"
 )
 
 // train_trainer_smoke_test.go is THE receipt for the train seam: a full SFT round trip on a real

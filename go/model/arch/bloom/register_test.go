@@ -5,7 +5,7 @@ package bloom
 import (
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // Tensor names are from https://huggingface.co/bigscience/bloom-7b1/blob/main/model.safetensors.index.json

@@ -7,7 +7,7 @@
 //	r := parser.ForHint(parser.Hint{Architecture: "qwen3"}).ParseReasoning(nil, text)
 package parser
 
-import "dappco.re/go/inference"
+import "github.com/dappcore/go-inference/go"
 
 // hint := parser.Hint{Architecture: "qwen3", AdapterName: "lora-coder"}
 // out := parser.ForHint(hint).ParseReasoning(nil, response)

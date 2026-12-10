@@ -6,7 +6,7 @@ import (
 	"math"
 	"sort"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // decoder.go is the DeepSeek-V2-lite MoE decoder ported host-side: token/vision embeddings (built

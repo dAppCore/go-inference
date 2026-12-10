@@ -4,7 +4,7 @@ package autoround
 
 import "testing"
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // TestPackedCov_ThreeBit_SpansByteBoundary covers the multi-byte write and read
 // branches of packUnsignedBits / unpackUnsignedBits. Only 3-bit packing crosses

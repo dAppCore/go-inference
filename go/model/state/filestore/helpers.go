@@ -7,7 +7,7 @@ import (
 	"context"
 	stdio "io"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // limitedPayloadWriter bounds a single record payload write to the

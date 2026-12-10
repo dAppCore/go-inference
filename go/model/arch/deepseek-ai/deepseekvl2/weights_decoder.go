@@ -2,7 +2,7 @@
 
 package deepseekvl2
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // weights_decoder.go reads the DeepSeek-V2-lite MoE decoder (modeling_deepseekv2.py's
 // DeepseekV2Model/DeepseekV2ForCausalLM, unmodified by the OCR checkpoint — DeepseekOCRModel only

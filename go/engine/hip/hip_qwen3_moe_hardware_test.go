@@ -9,8 +9,8 @@ import (
 	"os"
 	"testing"
 
-	core "dappco.re/go"
-	sharedmodel "dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	sharedmodel "github.com/dappcore/go-inference/go/model"
 )
 
 // hipQwen3MoESkipUnlessHardware gates a test on the same GO_ROCM_RUN_HIP_TESTS convention

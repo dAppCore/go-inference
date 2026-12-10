@@ -5,9 +5,9 @@ package queue
 import (
 	"maps"
 
-	core "dappco.re/go"
-	coreconfig "dappco.re/go/config"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	coreconfig "github.com/dappcore/config/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 const (

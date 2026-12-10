@@ -8,7 +8,7 @@ import (
 	_ "image/jpeg" // register the JPEG decoder with image.Decode
 	_ "image/png"  // register the PNG decoder with image.Decode
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // vision.go is DeepseekOCRModel.forward's image-conditioning half ported host-side: decode the

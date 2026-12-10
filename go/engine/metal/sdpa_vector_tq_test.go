@@ -10,7 +10,7 @@ import (
 	"os"
 	"testing"
 
-	"dappco.re/go/inference/kv/turboquant"
+	"github.com/dappcore/go-inference/go/kv/turboquant"
 )
 
 // sdpa_vector_tq_test.go — the S3 kernel gate: the TurboQuant live-KV store

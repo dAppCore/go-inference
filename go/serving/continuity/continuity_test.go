@@ -7,12 +7,12 @@ import (
 	"iter"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/model/spine"
-	state "dappco.re/go/inference/model/state"
-	"dappco.re/go/inference/model/state/session"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/model/spine"
+	state "github.com/dappcore/go-inference/go/model/state"
+	"github.com/dappcore/go-inference/go/model/state/session"
 )
 
 // decliningSessionHandle is an inference.SessionHandle whose block-sleep declines — the shape a composed

@@ -15,12 +15,12 @@ Source: `cli/`. Build instructions: [build.md](build.md).
 `main.go` blank-imports three packages so their `init()` hooks register into the
 inference registry before any verb runs:
 
-- `dappco.re/go/inference/engine/hip` — the ROCm backend (linux/amd64; a no-op
+- `github.com/dappcore/go-inference/go/engine/hip` — the ROCm backend (linux/amd64; a no-op
   stub off-platform).
-- `dappco.re/go/inference/engine/metal` — the no-cgo Apple "metal" backend
+- `github.com/dappcore/go-inference/go/engine/metal` — the no-cgo Apple "metal" backend
   (darwin/arm64, dispatches Apple MLX's compiled kernels via the Objective-C
   runtime).
-- `dappco.re/go/inference/model/builtin` — the built-in architectures
+- `github.com/dappcore/go-inference/go/model/builtin` — the built-in architectures
   (gemma3, gemma4, mistral, qwen3).
 
 The invoked binary name is taken from `argv[0]`, so a renamed copy of the binary

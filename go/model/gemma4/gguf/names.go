@@ -5,7 +5,7 @@ package gguf
 import (
 	"strconv"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // gemma4TopLevelTensorNames maps gemma-4 source checkpoint tensor names (the

@@ -3,7 +3,7 @@
 package glmocr
 
 import (
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // init registers glm_ocr and its nested text_config alias glm_ocr_text

@@ -2,7 +2,7 @@
 
 package memorypretrain
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 const (
 	// FFNMemoryBankFileKind identifies ROCm hierarchical FFN memory parameter files.

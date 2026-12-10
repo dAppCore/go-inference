@@ -5,8 +5,8 @@ package qwen2
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestRegister_WeightIndex_Good pins the mapping evidenced by Qwen/Qwen2.5-7B's index:

@@ -9,8 +9,8 @@ import (
 	"net/http/httptest"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/serving/compat"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/serving/compat"
 )
 
 // ExampleWithReadHeaderTimeout shows the option applied to a raw serveConfig.

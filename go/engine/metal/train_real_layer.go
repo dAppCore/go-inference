@@ -7,7 +7,7 @@ package native
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // train_real_layer.go is the REAL-ARCH successor to the #31 simplified-layer reference

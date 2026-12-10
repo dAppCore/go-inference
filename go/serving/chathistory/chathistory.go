@@ -46,7 +46,7 @@ import (
 	_ "embed"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 	"github.com/google/uuid"
 
 	// duckdb driver registers itself with database/sql via init().

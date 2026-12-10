@@ -11,9 +11,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	servingscheduler "dappco.re/go/inference/serving/scheduler"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	servingscheduler "github.com/dappcore/go-inference/go/serving/scheduler"
 )
 
 // SchedulerConfig controls the package-first ROCm scheduler wrapper.

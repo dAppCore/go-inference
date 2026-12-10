@@ -6,8 +6,8 @@ import (
 	"strconv"
 	"strings"
 
-	"dappco.re/go/inference"
-	rocmprofile "dappco.re/go/inference/engine/hip/profile"
+	"github.com/dappcore/go-inference/go"
+	rocmprofile "github.com/dappcore/go-inference/go/engine/hip/profile"
 )
 
 // IsSizeQuantIdentity reports whether architecture belongs to Gemma-4 text or

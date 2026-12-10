@@ -7,9 +7,9 @@ import (
 	"net/http"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	openaicompat "dappco.re/go/inference/serving/provider/openai"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	openaicompat "github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 const (
@@ -28,7 +28,7 @@ type AdminConfig struct {
 	// host supplies it (the serve knows its --model); nil yields an empty list.
 	Models func() []string
 	// Transcriber wires POST /v1/audio/transcriptions when the host loaded a Whisper checkpoint (see
-	// dappco.re/go/inference/serving's detectAndLoadWhisper) — nil leaves the route mounted but every
+	// github.com/dappcore/go-inference/go/serving's detectAndLoadWhisper) — nil leaves the route mounted but every
 	// request gets the clean capability refusal (openai.TranscriptionHandler's nil-transcriber branch),
 	// matching the vision/audio 400 pattern rather than a 404.
 	Transcriber inference.Transcriber

@@ -10,8 +10,8 @@ import (
 	_ "image/png"
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/gemma4"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/gemma4"
 )
 
 func hipNormalizeVisionImageFeatureConfig(cfg *gemma4.Gemma4ImageFeatureConfig) *gemma4.Gemma4ImageFeatureConfig {

@@ -7,7 +7,7 @@ import (
 	"testing"
 )
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // TestExportCov_WriteNativePack_NilContext covers the ctx==nil branch of
 // WriteNativePack: a nil context is replaced with context.Background() and the

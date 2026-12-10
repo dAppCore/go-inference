@@ -10,7 +10,7 @@ import (
 	"os"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // composed_bf16_backend_test.go gates the dense bf16 matvec seam (#26) against the widened host

@@ -5,7 +5,7 @@ package classify
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestClassify_failResult_AllArms drives every branch of failResult, which was

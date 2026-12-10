@@ -2,7 +2,7 @@
 
 package gguf
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // Quantize packs float32 values into one GGUF quantised payload in the
 // given format — the exported entry to the nine kernels, so engines

@@ -13,9 +13,9 @@ import (
 	"slices"
 	"strconv"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/jsonenc"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/jsonenc"
 )
 
 // SupportsToolSyntax reports whether architecture — a loaded model's

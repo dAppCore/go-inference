@@ -6,8 +6,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/serving/provider/openai"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 func TestHTTPBackend_Generate_Good(t *testing.T) {

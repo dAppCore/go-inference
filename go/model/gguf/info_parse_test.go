@@ -8,7 +8,7 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestInfoParse_parseGGUF_Good(t *testing.T) {

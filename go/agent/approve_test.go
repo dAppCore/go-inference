@@ -1,9 +1,9 @@
 package agent
 
 import (
-	core "dappco.re/go"
-	coreio "dappco.re/go/io"
-	"dappco.re/go/store"
+	core "github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
+	"github.com/dappcore/go-store/go"
 )
 
 func seedApproveDB(t *core.T) *store.DuckDB {

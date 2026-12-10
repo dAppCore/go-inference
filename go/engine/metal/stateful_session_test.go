@@ -7,7 +7,7 @@ package native
 import (
 	"testing"
 
-	"dappco.re/go/inference/kv"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 // stateful_session_test.go is #25's acceptance: composedEngineSession holds ONE open

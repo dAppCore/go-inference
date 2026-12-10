@@ -7,9 +7,9 @@ package architecture
 import (
 	"maps"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine/hip/model"
-	rocmprofile "dappco.re/go/inference/engine/hip/profile"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine/hip/model"
+	rocmprofile "github.com/dappcore/go-inference/go/engine/hip/profile"
 )
 
 // ProfileFactory resolves any registered or built-in architecture profile into

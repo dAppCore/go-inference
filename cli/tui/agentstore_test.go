@@ -10,10 +10,10 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/agent/orchestrator"
-	"dappco.re/go/inference/agent/work"
-	"dappco.re/go/inference/agent/workspace"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/agent/orchestrator"
+	"github.com/dappcore/go-inference/go/agent/work"
+	"github.com/dappcore/go-inference/go/agent/workspace"
 )
 
 func TestAgentStore_Good(t *testing.T) {

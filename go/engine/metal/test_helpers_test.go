@@ -10,11 +10,11 @@ import (
 	"runtime/debug"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/arch/mistralai/mistral"
-	g4 "dappco.re/go/inference/model/gemma4"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/arch/mistralai/mistral"
+	g4 "github.com/dappcore/go-inference/go/model/gemma4"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 func requireNativeRuntime(t testing.TB) {

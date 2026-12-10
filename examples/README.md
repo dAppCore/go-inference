@@ -81,4 +81,4 @@ hf download mlx-community/gemma-4-E2B-it-bf16    # train examples (train in bf16
 Inside the repository the root `go.work` points these examples at the live
 `./go` tree — you are always building against the code you are reading. As a
 standalone module, `examples/go.mod` resolves the released
-`dappco.re/go/inference` (tag `go/v0.12.0`).
+`github.com/dappcore/go-inference/go` (tag `go/v0.12.0`).

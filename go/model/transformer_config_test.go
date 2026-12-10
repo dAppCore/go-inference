@@ -5,7 +5,7 @@ package model
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestTransformerConfig_JSON_Good covers the config.json round-trip every arch's

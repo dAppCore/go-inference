@@ -8,11 +8,11 @@ import (
 	"strings"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/kv/memory"
-	pkgbundle "dappco.re/go/inference/model/bundle"
-	state "dappco.re/go/inference/model/state"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/kv/memory"
+	pkgbundle "github.com/dappcore/go-inference/go/model/bundle"
+	state "github.com/dappcore/go-inference/go/model/state"
 )
 
 // faultStore wraps an in-memory state store and injects failures on

@@ -5,8 +5,8 @@ package lek
 import (
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/i18n/reversal"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-i18n/go/reversal"
 )
 
 // tokeniser is the package-level reversal tokeniser, lazily initialised
@@ -27,7 +27,7 @@ func sharedTokeniser() *reversal.Tokeniser {
 }
 
 // Imprint extracts the 6-dimensional grammar fingerprint from a piece
-// of text via dappco.re/go/i18n/reversal. Returns nil when the input
+// of text via github.com/dappcore/go-i18n/go/reversal. Returns nil when the input
 // produces no tokens (empty string, pure punctuation).
 //
 // Imprint is a pure function — safe to call concurrently. The shared

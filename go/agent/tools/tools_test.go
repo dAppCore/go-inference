@@ -5,7 +5,7 @@ package tools
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // fakeExecutor is a test double: it echoes a fixed reply, or fails on demand,

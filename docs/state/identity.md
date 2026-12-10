@@ -2,9 +2,9 @@
 
 # state/identity.go — portable identity DTOs
 
-**Package**: `dappco.re/go/inference/model/state`
+**Package**: `github.com/dappcore/go-inference/go/model/state`
 **File**: `go/model/state/identity.go`
-**Aliased into**: `dappco.re/go/inference` (via `identity.go` —
+**Aliased into**: `github.com/dappcore/go-inference/go` (via `identity.go` —
 `inference.ModelIdentity` etc. are aliases of these types)
 
 ## What this is

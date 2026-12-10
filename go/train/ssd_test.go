@@ -11,10 +11,10 @@ import (
 	"reflect"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/train/dataset"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/train/dataset"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // recordingRunner is a fake SSDRunner: Generate echoes the prompt (so responses

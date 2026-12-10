@@ -4,8 +4,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"dappco.re/go"
-	coreio "dappco.re/go/io"
+	"github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 func ollamaTestServer(t *core.T, createBody string, deleteStatus int) *httptest.Server {

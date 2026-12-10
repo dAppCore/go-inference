@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestHeadSoftcapArgmaxIdentity proves the greedy decode is TOKEN-identical with the head's final-logit

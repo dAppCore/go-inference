@@ -7,7 +7,7 @@ import (
 	"slices"
 	"testing"
 
-	coreio "dappco.re/go/io"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // snapshotDir is the local Needle checkpoint. Tests that need the real weights

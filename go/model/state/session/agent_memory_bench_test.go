@@ -13,8 +13,8 @@ package session
 import (
 	"testing"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model/state/agent"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model/state/agent"
 )
 
 // Sinks defeat compiler DCE.

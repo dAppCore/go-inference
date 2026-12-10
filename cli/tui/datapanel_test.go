@@ -10,8 +10,8 @@ import (
 	"github.com/charmbracelet/lipgloss"
 	"github.com/charmbracelet/x/ansi"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/dataset"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/dataset"
 )
 
 // ---- fixtures ----

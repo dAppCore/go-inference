@@ -11,9 +11,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TokenModel is the loaded-decode-model surface a concrete engine must provide
@@ -237,7 +237,7 @@ func (m *TextModel) openSession() (Session, error) {
 // OpenTrainer opens a retained LoRA SFT [Trainer] over the loaded model when the
 // underlying engine [TokenModel] supports training ([TrainerModel]) — the forward
 // that makes the head-LoRA train seam reachable through the neutral
-// inference.LoadModel surface, so a training driver (dappco.re/go/inference/train)
+// inference.LoadModel surface, so a training driver (github.com/dappcore/go-inference/go/train)
 // never needs the concrete engine type. Returns a clear error when the engine has
 // no trainer, exactly as probing an unsupported capability should.
 //

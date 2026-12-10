@@ -7,7 +7,7 @@ import (
 	"errors"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // mb returns n mebibytes in bytes — keeps the budget tests readable against the

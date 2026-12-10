@@ -7,9 +7,9 @@ import (
 	"maps"
 	"slices"
 
-	"dappco.re/go"
-	coreio "dappco.re/go/io"
-	goexec "dappco.re/go/process/exec"
+	"github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
+	goexec "github.com/dappcore/go-process/go/exec"
 )
 
 // ConsolidateConfig holds options for the consolidate operation.

@@ -2,7 +2,7 @@
 
 `gui/` is the **LEM Desktop** application — a system-tray app for driving and
 watching local training and inference. It is a **side app**: its own module,
-`dappco.re/go/inference/gui`, distinct from the main `dappco.re/go/inference`
+`github.com/dappcore/go-inference/gui`, distinct from the main `github.com/dappcore/go-inference/go`
 module. It is built on **Wails v3** (`v3.0.0-alpha.96`) and, per its package doc,
 ships as a signed native macOS binary (Lethean CIC), a Linux AppImage, and a
 Windows installer.
@@ -11,9 +11,9 @@ Source: `gui/`. The bridge to go-inference's libraries: `gui/internal/lem/`.
 
 ## Builds under `go.work` today
 
-`gui/go.mod` only lists `dappco.re/go`, Wails v3, and `golang.org/x/sys` in its
-`require` block, yet the code imports `dappco.re/go/inference/...` and
-`dappco.re/go/container`. Those resolve through the workspace (`go.work`, which
+`gui/go.mod` only lists `github.com/dappcore/go`, Wails v3, and `golang.org/x/sys` in its
+`require` block, yet the code imports `github.com/dappcore/go-inference/go/...` and
+`github.com/dappcore/go-container/go`. Those resolve through the workspace (`go.work`, which
 `use`s `./gui` alongside `./go` and the `external/` submodules). This is
 deliberate: **the external dev branches are not tagged yet**, so the GUI builds
 in workspace mode rather than pinning released module versions. Build it from the
@@ -113,8 +113,8 @@ consolidated packages. It is the new home of what the GUI used to import from
 `dappco.re/lthn/lem/pkg/lem` before the AI features consolidated into
 go-inference:
 
-- the metrics client + DuckDB store now live in `dappco.re/go/inference/eval/datapipe`,
-- the scoring agent loop in `dappco.re/go/inference/agent`.
+- the metrics client + DuckDB store now live in `github.com/dappcore/go-inference/go/eval/datapipe`,
+- the scoring agent loop in `github.com/dappcore/go-inference/go/agent`.
 
 The shim keeps the GUI's call sites (`lem.NewInfluxClient`, `lem.OpenDB`,
 `lem.InfluxClient`, `lem.DB`, `lem.RunAgent`) intact, and adapts datapipe's

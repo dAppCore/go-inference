@@ -7,7 +7,7 @@ package native
 import (
 	"os"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleLoRAEffectiveWeightF32 folds a rank-1 LoRA into a 1×2 base weight: eff = w + scaling·(B·A).

@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	tea "dappco.re/go/render/display/tui"
+	core "github.com/dappcore/go"
+	tea "github.com/dappcore/go-render/go/display/tui"
 	"github.com/charmbracelet/x/ansi"
 )
 

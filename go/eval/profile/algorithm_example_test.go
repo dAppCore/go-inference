@@ -13,8 +13,8 @@ package profile_test
 import (
 	"fmt"
 
-	"dappco.re/go/inference"
-	prof "dappco.re/go/inference/eval/profile"
+	"github.com/dappcore/go-inference/go"
+	prof "github.com/dappcore/go-inference/go/eval/profile"
 )
 
 // LookupAlgorithmProfile resolves one capability ID to its built-in profile.

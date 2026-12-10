@@ -5,8 +5,8 @@
 package native
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // tq_kv_mode.go — the -kv-cache mode contract for the TurboQuant live KV lane

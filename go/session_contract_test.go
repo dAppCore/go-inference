@@ -7,8 +7,8 @@ import (
 	"iter"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/kv"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 // fakeSessionHandle is a minimal in-memory SessionHandle recording what the

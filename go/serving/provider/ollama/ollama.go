@@ -4,7 +4,7 @@
 // inference contracts.
 package ollama
 
-import "dappco.re/go/inference"
+import "github.com/dappcore/go-inference/go"
 
 const (
 	DefaultChatPath     = "/api/chat"

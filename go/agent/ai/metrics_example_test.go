@@ -1,10 +1,10 @@
 package ai
 
 import (
-	"dappco.re/go/inference/internal/testenv"
+	"github.com/dappcore/go-inference/go/internal/testenv"
 	"time"
 
-	. "dappco.re/go"
+	. "github.com/dappcore/go"
 )
 
 func withMetricsExampleHome(fn func()) {

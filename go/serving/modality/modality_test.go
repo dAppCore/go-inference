@@ -2,7 +2,7 @@
 
 package modality
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // --- Requested: validate / normalise a requested output set (§6.12) ---
 

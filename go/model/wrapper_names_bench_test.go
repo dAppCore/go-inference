@@ -5,8 +5,8 @@ package model
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // The NormalizeWrapperNames benches baseline the multimodal-wrapper alias pass (AX-11): at

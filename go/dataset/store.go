@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ComparisonOp is the tiny comparison grammar [ScoreExpression] uses —
@@ -109,7 +109,7 @@ type ItemFilter struct {
 // Store is the persistence boundary a driver implements — the CLI
 // module's DuckDB-backed store for production, [MemoryStore] for
 // root-module tests. Mirrors the shape
-// dappco.re/go/inference/agent/orchestrator.Store established for the
+// github.com/dappcore/go-inference/go/agent/orchestrator.Store established for the
 // CoreAgent port: every method returns core.Result so validation and
 // not-found both flow through the one channel.
 //

@@ -5,7 +5,7 @@ package inference
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestDefaultTuningWorkloads_Good(t *testing.T) {

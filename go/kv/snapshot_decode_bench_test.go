@@ -13,7 +13,7 @@ package kv
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func BenchmarkSnapshot_Load_512Tokens(b *testing.B) {

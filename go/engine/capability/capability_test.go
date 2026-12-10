@@ -5,9 +5,9 @@ package capability
 import (
 	"context"
 
-	"dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/serving"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/serving"
 )
 
 type capabilityTestBackend struct {

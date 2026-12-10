@@ -5,8 +5,8 @@ package grpo
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval"
 )
 
 // --- NewCheckpointMetadata ---

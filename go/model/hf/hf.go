@@ -27,8 +27,8 @@ import (
 	"context"
 	"strconv"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/quant/jang"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/quant/jang"
 )
 
 const (

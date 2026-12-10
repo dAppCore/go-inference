@@ -2,7 +2,7 @@
 
 # dataset.go — DatasetStream contract
 
-**Package**: `dappco.re/go/inference`
+**Package**: `github.com/dappcore/go-inference/go`
 **File**: `go/dataset.go`
 
 ## What this is

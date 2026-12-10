@@ -7,7 +7,7 @@ import (
 	"errors"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestParseHeader_Parity_Synthetic asserts the hand-rolled parser

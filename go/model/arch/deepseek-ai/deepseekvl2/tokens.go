@@ -3,8 +3,8 @@
 package deepseekvl2
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/tokenizer"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
 )
 
 // tokens.go is the prompt-token/embedding assembly (modeling_deepseekocr.py's infer(), the

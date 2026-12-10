@@ -15,7 +15,7 @@ package codebook
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Sinks defeat compiler DCE.

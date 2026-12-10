@@ -5,7 +5,7 @@ package agent
 import (
 	"testing"
 
-	"dappco.re/go/inference/model/bundle"
+	"github.com/dappcore/go-inference/go/model/bundle"
 )
 
 // --- stateHash ------------------------------------------------------------

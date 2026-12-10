@@ -7,8 +7,8 @@ package serving
 import (
 	"log/slog"
 
-	"dappco.re/go"
-	"dappco.re/go/inference"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // SetMLXMemoryLimits applies Metal cache and memory hard limits before the

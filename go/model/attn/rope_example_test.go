@@ -3,8 +3,8 @@
 package attn_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/attn"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/attn"
 )
 
 func ExampleRopeParams() {

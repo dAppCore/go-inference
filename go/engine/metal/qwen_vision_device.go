@@ -8,8 +8,8 @@ import (
 	"math"
 	"os"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/arch/Qwen/qwen35"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/arch/Qwen/qwen35"
 )
 
 // qwen_vision_device.go is the #59 follow-up (design doc §6): a DEVICE-RESIDENT bf16 mirror of the

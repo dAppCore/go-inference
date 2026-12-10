@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestStringListFlag_Set proves the repeatable flag appends each occurrence in

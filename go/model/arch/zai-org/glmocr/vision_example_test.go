@@ -2,7 +2,7 @@
 
 package glmocr
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleVisionForward runs the vision tower over a tiny synthetic checkpoint's geometry (the
 // same toy dimensions weights_test.go's syntheticCheckpoint builds) and a deterministic patch

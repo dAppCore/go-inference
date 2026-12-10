@@ -1,12 +1,12 @@
 package ai
 
 import (
-	"dappco.re/go/inference/internal/testenv"
+	"github.com/dappcore/go-inference/go/internal/testenv"
 	"testing"
 	"time"
 
-	"dappco.re/go"
-	coreio "dappco.re/go/io"
+	"github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 func withTempHome(t *testing.T) {

@@ -7,7 +7,7 @@ import (
 	"math"
 	"unsafe"
 
-	sharedsafetensors "dappco.re/go/inference/model/safetensors"
+	sharedsafetensors "github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 func normalizeKVSnapshotTensorDType(dtype string) (string, int) {

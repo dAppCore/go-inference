@@ -2,7 +2,7 @@
 
 package profile
 
-import "dappco.re/go/inference"
+import "github.com/dappcore/go-inference/go"
 
 // AlgorithmRuntimeStatus is the ROCm implementation state for a shared runtime
 // algorithm.

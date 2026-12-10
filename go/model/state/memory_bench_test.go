@@ -15,7 +15,7 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Sinks defeat compiler DCE. Distinct names per state-package bench file.

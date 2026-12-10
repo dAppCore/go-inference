@@ -7,8 +7,8 @@ package native
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/tokenizer"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
 )
 
 // TestSpeculativeModel_DFlashZLab_Round1Proposals is a diagnostic instrument,

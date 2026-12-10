@@ -40,8 +40,8 @@ package grpo
 import (
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // Sentinel errors hoisted to package vars — each previously allocated a

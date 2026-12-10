@@ -9,7 +9,7 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestSubsetHeaderEncoded_ParityWithJSONMarshal anchors the hand-rolled

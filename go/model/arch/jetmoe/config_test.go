@@ -5,8 +5,8 @@ package jetmoe
 import (
 	"testing"
 
-	core "dappco.re/go"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // TestConfig_Arch_Good pins the documented "happy path" for an always-refuses arch: a

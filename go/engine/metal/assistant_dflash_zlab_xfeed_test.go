@@ -9,9 +9,9 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/tokenizer"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // TestSpeculativeModel_DFlashZLab_TorchExactContextFeed is the capture-vs-

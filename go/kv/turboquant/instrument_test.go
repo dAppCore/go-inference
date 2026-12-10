@@ -6,7 +6,7 @@ import (
 	"math/rand/v2"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // writeTestFixture writes a minimal real-KV fixture (uint32 LE dimension

@@ -9,7 +9,7 @@ package train
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // benchCaptureEvals is a real-shaped eval pass: eight probe generations of a

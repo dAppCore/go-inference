@@ -8,7 +8,7 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/internal/enginegate"
+	"github.com/dappcore/go-inference/go/internal/enginegate"
 )
 
 // TestAssistantQuantTargetDraftSelfConsistency is the quant-lane extension of the

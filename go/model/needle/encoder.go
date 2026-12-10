@@ -2,7 +2,7 @@
 
 package needle
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // encode runs the full bidirectional encoder over token ids: embed (scaled by
 // sqrt(hidden)), then 12 gated self-attention layers with no FFN, then final_norm.

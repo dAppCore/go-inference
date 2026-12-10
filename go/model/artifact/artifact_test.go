@@ -6,9 +6,9 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/kv"
-	memvid "dappco.re/go/inference/model/state"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/kv"
+	memvid "github.com/dappcore/go-inference/go/model/state"
 )
 
 func TestExport_Good(t *testing.T) {

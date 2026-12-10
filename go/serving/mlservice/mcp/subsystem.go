@@ -5,14 +5,14 @@ package mcp
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine/capability"
-	"dappco.re/go/inference/eval/datapipe"
-	"dappco.re/go/inference/eval/score"
-	"dappco.re/go/inference/serving"
-	"dappco.re/go/inference/serving/mlservice"
-	coremcp "dappco.re/go/mcp/pkg/mcp"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine/capability"
+	"github.com/dappcore/go-inference/go/eval/datapipe"
+	"github.com/dappcore/go-inference/go/eval/score"
+	"github.com/dappcore/go-inference/go/serving"
+	"github.com/dappcore/go-inference/go/serving/mlservice"
+	coremcp "github.com/dappcore/mcp/go/pkg/mcp"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 )
 
@@ -37,7 +37,7 @@ func (m *MLSubsystem) Name() string { return "ml" }
 
 // RegisterTools adds ML tools to the core/mcp service. It implements the
 // coremcp.Subsystem contract, so the ML tools register through the shared
-// MCP framework (dappco.re/go/mcp) rather than a bespoke server.
+// MCP framework (github.com/dappcore/mcp/go) rather than a bespoke server.
 func (m *MLSubsystem) RegisterTools(svc *coremcp.Service) {
 	server := svc.Server()
 

@@ -7,7 +7,7 @@ import (
 	"math/rand/v2"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestQuantiseUnit_Good checks quantiseUnit/dequantiseUnit round-trip with

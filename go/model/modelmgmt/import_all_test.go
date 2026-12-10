@@ -1,8 +1,8 @@
 package modelmgmt
 
 import (
-	"dappco.re/go"
-	coreio "dappco.re/go/io"
+	"github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 func TestImportAll_ImportAll_Good(t *core.T) {

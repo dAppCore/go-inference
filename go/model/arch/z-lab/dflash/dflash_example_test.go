@@ -3,8 +3,8 @@
 package dflash_test
 
 import (
-	core "dappco.re/go"
-	dflash "dappco.re/go/inference/model/arch/z-lab/dflash"
+	core "github.com/dappcore/go"
+	dflash "github.com/dappcore/go-inference/go/model/arch/z-lab/dflash"
 )
 
 // ExampleParseConfig recognises a z-lab-convention DFlash drafter from its

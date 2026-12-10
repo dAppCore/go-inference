@@ -5,7 +5,7 @@ package dataset
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // --- BatchConfig ---

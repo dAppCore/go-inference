@@ -5,7 +5,7 @@ package registry
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // sampleEntry builds a populated catalogue entry for tests.

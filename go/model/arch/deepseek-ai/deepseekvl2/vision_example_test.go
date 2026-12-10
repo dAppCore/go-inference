@@ -8,7 +8,7 @@ import (
 	"image/color"
 	"image/png"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleDecodeAndNormaliseImage documents the exact [-1,1] normalisation

@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func requireResultOK(t testing.TB, r core.Result) {

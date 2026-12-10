@@ -7,7 +7,7 @@ import (
 	"iter"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // recordingModel is a stubModel that captures the messages each Chat call

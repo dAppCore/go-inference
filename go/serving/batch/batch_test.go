@@ -8,7 +8,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // fakeCall is the deterministic stand-in for a real chat/embedding call

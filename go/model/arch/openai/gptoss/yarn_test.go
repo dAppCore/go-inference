@@ -6,7 +6,7 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/model/arch/Qwen/qwen35"
+	"github.com/dappcore/go-inference/go/model/arch/Qwen/qwen35"
 )
 
 const yarnTol = 1e-3

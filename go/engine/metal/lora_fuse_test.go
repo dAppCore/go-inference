@@ -7,7 +7,7 @@ package native
 import (
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestFuseLoRAIntoModel proves the training→serving bridge: a LoRA delta folded into a BF16Model's

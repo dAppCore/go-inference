@@ -3,7 +3,7 @@
 package dataset
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestContentHash_Good(t *core.T) {

@@ -35,7 +35,7 @@ import (
 	"slices"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Tier names a level of the KV-cache hierarchy, ordered hot → cold. TierNone is

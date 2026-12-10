@@ -3,7 +3,7 @@
 package session
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // flakyStore is a Store test double whose Get / Put / Delete can each be made to

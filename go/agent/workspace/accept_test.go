@@ -6,9 +6,9 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/agent/queue"
-	"dappco.re/go/inference/agent/work"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/agent/queue"
+	"github.com/dappcore/go-inference/go/agent/work"
 )
 
 type acceptanceFixture struct {

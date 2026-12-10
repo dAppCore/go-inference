@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // writeJudgeTemplateFile writes raw content to dir/<name>.md, creating dir

@@ -3,7 +3,7 @@
 package ai
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // SortMode ranks surviving endpoints by a single cost axis (§6.2 `sort`).

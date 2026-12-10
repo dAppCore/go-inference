@@ -6,13 +6,13 @@ import (
 	"encoding/binary"
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/gemma4"
-	"dappco.re/go/inference/model/gemma4/audio"
-	"dappco.re/go/inference/model/quant/mlxaffine"
-	"dappco.re/go/inference/model/safetensors"
-	"dappco.re/go/inference/model/vision"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/gemma4"
+	"github.com/dappcore/go-inference/go/model/gemma4/audio"
+	"github.com/dappcore/go-inference/go/model/quant/mlxaffine"
+	"github.com/dappcore/go-inference/go/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/vision"
 )
 
 // UnifiedVisionTower owns Gemma 4's encoder-free image/video projection

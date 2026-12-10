@@ -5,8 +5,8 @@ package memory_test
 import (
 	"testing"
 
-	"dappco.re/go/inference/kv/memory"
-	mp "dappco.re/go/inference/model/modelpack"
+	"github.com/dappcore/go-inference/go/kv/memory"
+	mp "github.com/dappcore/go-inference/go/model/modelpack"
 )
 
 // TestMemory_NewPlan_ContextDerivedFromMemory proves the plan derives context

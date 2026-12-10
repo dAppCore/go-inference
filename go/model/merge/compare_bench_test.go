@@ -5,9 +5,9 @@ package merge
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // The compare benches baseline the per-tensor delta computation (AX-11), run once per tensor

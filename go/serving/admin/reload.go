@@ -8,8 +8,8 @@ import (
 	"net/http"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // /v1/admin/serve/reload — hot-swap the loaded model. CRITICAL-class: any caller

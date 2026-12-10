@@ -12,9 +12,9 @@ package mistral
 import (
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // Config is the architecture-relevant subset of a Ministral-3 config.json. Real packs are the

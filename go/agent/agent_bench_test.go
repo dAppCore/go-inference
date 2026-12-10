@@ -7,10 +7,10 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/engine/capability"
-	"dappco.re/go/inference/eval/score"
-	"dappco.re/go/inference/serving"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/engine/capability"
+	"github.com/dappcore/go-inference/go/eval/score"
+	"github.com/dappcore/go-inference/go/serving"
 )
 
 // Package-level sinks defeat dead-code elimination so the benchmarked work

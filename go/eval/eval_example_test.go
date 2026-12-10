@@ -5,7 +5,7 @@ package eval
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleRunDataset demonstrates evaluating a dataset stream end to end:

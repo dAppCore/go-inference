@@ -5,8 +5,8 @@
 package hip
 
 import (
-	"dappco.re/go/inference"
-	outputparser "dappco.re/go/inference/decode/parser"
+	"github.com/dappcore/go-inference/go"
+	outputparser "github.com/dappcore/go-inference/go/decode/parser"
 )
 
 // ParserRegistry provides architecture-aware reasoning and tool parsing.

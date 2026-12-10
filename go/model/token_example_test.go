@@ -2,7 +2,7 @@
 
 package model
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleGenerate shows the greedy token-in/token-out loop: Generate drives a TokenModel
 // from a prompt to maxNew new tokens, re-embedding each generated token for the next

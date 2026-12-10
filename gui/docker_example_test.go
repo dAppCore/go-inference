@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	. "dappco.re/go"
+	. "github.com/dappcore/go"
 	"github.com/wailsapp/wails/v3/pkg/application"
 )
 

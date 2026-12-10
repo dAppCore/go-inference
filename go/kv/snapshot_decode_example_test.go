@@ -3,7 +3,7 @@
 package kv
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleLoad shows the file round-trip: Save writes a snapshot to a path and

@@ -7,7 +7,7 @@ package hip
 import (
 	"strings"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 const rocmModelRegistryName = "rocm-model-registry-v1"

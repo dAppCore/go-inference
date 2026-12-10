@@ -3,9 +3,9 @@
 package session_test
 
 import (
-	core "dappco.re/go"
-	chat "dappco.re/go/inference/serving/chat"
-	session "dappco.re/go/inference/serving/session"
+	core "github.com/dappcore/go"
+	chat "github.com/dappcore/go-inference/go/serving/chat"
+	session "github.com/dappcore/go-inference/go/serving/session"
 )
 
 // Allocation benchmarks for the conversation registry (RFC §6.10). The session

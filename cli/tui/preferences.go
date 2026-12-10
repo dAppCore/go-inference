@@ -3,9 +3,9 @@
 package tui
 
 import (
-	core "dappco.re/go"
-	config "dappco.re/go/config"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	config "github.com/dappcore/config/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 const (

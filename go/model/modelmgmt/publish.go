@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"time"
 
-	"dappco.re/go"
-	coreio "dappco.re/go/io"
+	"github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // PublishConfig holds options for the publish operation.

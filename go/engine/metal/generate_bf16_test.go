@@ -9,8 +9,8 @@ import (
 	"os"
 	"testing"
 
-	"dappco.re/go/inference/model"
-	g4 "dappco.re/go/inference/model/gemma4"
+	"github.com/dappcore/go-inference/go/model"
+	g4 "github.com/dappcore/go-inference/go/model/gemma4"
 )
 
 // TestGenerateBF16 gates the token loop end to end: on a small (but SDPA-real,

@@ -6,8 +6,8 @@ import (
 	"context"
 	"strings"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 const runtimeLaneBackendPendingDetail = "runtime lane is compiled and packaged, but backend-specific runtime dispatch is pending"

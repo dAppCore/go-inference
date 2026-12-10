@@ -5,7 +5,7 @@
 package hip
 
 import (
-	rocmprofile "dappco.re/go/inference/engine/hip/profile"
+	rocmprofile "github.com/dappcore/go-inference/go/engine/hip/profile"
 )
 
 type ProductionArchitectureStatusReport struct {

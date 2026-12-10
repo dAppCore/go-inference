@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/internal/testenv"
-	coreprocess "dappco.re/go/process"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/internal/testenv"
+	coreprocess "github.com/dappcore/go-process/go"
 )
 
 // --- NewService ---

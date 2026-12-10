@@ -13,12 +13,12 @@ import (
 	"iter"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/internal/enginegate"
-	"dappco.re/go/inference/model/arch/Qwen/qwen35"
-	"dappco.re/go/inference/model/safetensors"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/internal/enginegate"
+	"github.com/dappcore/go-inference/go/model/arch/Qwen/qwen35"
+	"github.com/dappcore/go-inference/go/model/safetensors"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // qwenVisionChatter is the Chat/Err slice of the served engine.TextModel these receipts drive.

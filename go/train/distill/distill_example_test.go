@@ -6,8 +6,8 @@ import (
 	"context"
 	"fmt"
 
-	"dappco.re/go/inference/train/dataset"
-	"dappco.re/go/inference/train/distill"
+	"github.com/dappcore/go-inference/go/train/dataset"
+	"github.com/dappcore/go-inference/go/train/distill"
 )
 
 // ExampleNewMemoryLogitCache stores and retrieves teacher logits for a

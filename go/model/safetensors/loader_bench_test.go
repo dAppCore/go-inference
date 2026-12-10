@@ -6,8 +6,8 @@ import (
 	"strconv"
 	"testing"
 
-	core "dappco.re/go"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // benchTensors builds n small tensors named like a real gemma4 shard's weight keys

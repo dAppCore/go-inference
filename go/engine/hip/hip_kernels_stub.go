@@ -8,7 +8,7 @@ import (
 	"context"
 	"iter"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 type hipKernelStub struct{}

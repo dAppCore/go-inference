@@ -9,13 +9,13 @@ import (
 	"testing"
 	"unsafe"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	_ "dappco.re/go/inference/model/arch/Qwen/qwen2"   // register qwen2 (the b1 serve fixture's arch)
-	_ "dappco.re/go/inference/model/arch/Qwen/qwenmoe" // register qwen2_moe (the packExperts fixture's arch)
-	"dappco.re/go/inference/model/quant/mlxaffine"
-	"dappco.re/go/inference/model/safetensors"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	_ "github.com/dappcore/go-inference/go/model/arch/Qwen/qwen2"   // register qwen2 (the b1 serve fixture's arch)
+	_ "github.com/dappcore/go-inference/go/model/arch/Qwen/qwenmoe" // register qwen2_moe (the packExperts fixture's arch)
+	"github.com/dappcore/go-inference/go/model/quant/mlxaffine"
+	"github.com/dappcore/go-inference/go/model/safetensors"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // owned_bind_test.go — receipts for the owned-weight device binding (#60, docs/

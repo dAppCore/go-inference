@@ -11,7 +11,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // train_e2b_sublayer_probe_test.go is the #49 drill-down under

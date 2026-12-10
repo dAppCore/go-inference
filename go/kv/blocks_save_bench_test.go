@@ -6,7 +6,7 @@ import (
 	"context"
 	"testing"
 
-	state "dappco.re/go/inference/model/state"
+	state "github.com/dappcore/go-inference/go/model/state"
 )
 
 func BenchmarkSaveStateBlocks_NativeLayerSingleHeadSlabThreeBlocks(b *testing.B) {

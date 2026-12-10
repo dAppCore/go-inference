@@ -6,8 +6,8 @@ import (
 	"bytes"
 	"testing"
 
-	"dappco.re/go/inference/model/quant/mlxaffine"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/quant/mlxaffine"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // TestLoadLinear_QuantAgnostic is the R2 proof: one load path, the format decided per weight

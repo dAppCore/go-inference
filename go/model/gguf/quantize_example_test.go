@@ -5,7 +5,7 @@ package gguf
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleQuantizeModelPack converts a dense safetensors model pack into a

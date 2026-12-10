@@ -6,7 +6,7 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // quietModel is a zero-bookkeeping bench stand-in for a routed model: it returns

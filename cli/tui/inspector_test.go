@@ -6,10 +6,10 @@ import (
 	"strings"
 	"testing"
 
-	"dappco.re/go/inference/decode/parser"
-	coreio "dappco.re/go/io"
-	tea "dappco.re/go/render/display/tui"
-	"dappco.re/go/render/display/tui/list"
+	"github.com/dappcore/go-inference/go/decode/parser"
+	coreio "github.com/dappcore/go-io/go"
+	tea "github.com/dappcore/go-render/go/display/tui"
+	"github.com/dappcore/go-render/go/display/tui/list"
 	"github.com/charmbracelet/lipgloss"
 )
 

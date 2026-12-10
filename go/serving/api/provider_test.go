@@ -3,12 +3,12 @@
 package api
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 	"net/http"
 	"net/http/httptest"
 	"testing"
 
-	coreprovider "dappco.re/go/api/pkg/provider"
+	coreprovider "github.com/dappcore/api/go/pkg/provider"
 	"github.com/gin-gonic/gin"
 )
 

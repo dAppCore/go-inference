@@ -6,8 +6,8 @@ import (
 	"context"
 	"iter"
 
-	"dappco.re/go"
-	"dappco.re/go/inference"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // HTTPTextModel wraps an HTTPBackend with CoreGo Result-returning helpers.

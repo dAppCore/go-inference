@@ -5,7 +5,7 @@ package experiments
 import (
 	"slices"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Eval is the evaluation-data façade. It wraps a Store with the dataset-aware

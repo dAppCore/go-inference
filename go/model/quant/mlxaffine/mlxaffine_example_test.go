@@ -5,7 +5,7 @@ package mlxaffine_test
 import (
 	"fmt"
 
-	"dappco.re/go/inference/model/quant/mlxaffine"
+	"github.com/dappcore/go-inference/go/model/quant/mlxaffine"
 )
 
 // ExampleQuantizeTensor group-affine quantises a one-row weight and shows the byte

@@ -6,9 +6,9 @@ import (
 	"strconv"
 	"strings"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine/hip/internal/registry"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine/hip/internal/registry"
 )
 
 const (

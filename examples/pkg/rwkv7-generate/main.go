@@ -19,8 +19,8 @@ import (
 	"fmt"
 	"os"
 
-	"dappco.re/go/inference/model/arch/rwkv7"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/arch/rwkv7"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 func main() {

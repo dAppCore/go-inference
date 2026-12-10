@@ -4,7 +4,7 @@
 
 package native
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // lora_fuse.go bridges native training to native serving: a LoRA adapter trained by the train_*.go
 // stack (or loaded from disk) is folded directly into a BF16Model's projection weights in memory, so

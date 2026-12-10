@@ -5,9 +5,9 @@
 package native
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/dflash"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/dflash"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // assistant_dflash_load.go builds a DFlashDrafter from a checkpoint on disk. It

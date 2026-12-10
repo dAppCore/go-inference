@@ -19,8 +19,8 @@
 package model
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/engine/scheme"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/engine/scheme"
 )
 
 // QuantMatVec is the backend-agnostic quant decode projection: out = x @ Wᵀ for a

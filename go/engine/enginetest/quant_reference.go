@@ -5,7 +5,7 @@ package enginetest
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // quant_reference.go is the pure-Go, engine-independent reference for the

@@ -27,12 +27,12 @@ import (
 	"os"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/tokenizer"
-	"dappco.re/go/inference/engine"
-	"dappco.re/go/inference/engine/enginetest"
-	"dappco.re/go/inference/kv"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/engine"
+	"github.com/dappcore/go-inference/go/engine/enginetest"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 const (

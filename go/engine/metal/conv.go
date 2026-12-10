@@ -5,7 +5,7 @@
 package native
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Conv2dBF16 is a byte-parity NHWC 2-D convolution: out[n,oh,ow,oc] = Σ_{kh,kw,ic}

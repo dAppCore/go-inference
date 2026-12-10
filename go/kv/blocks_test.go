@@ -8,9 +8,9 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
-	state "dappco.re/go/inference/model/state"
-	filestore "dappco.re/go/inference/model/state/filestore"
+	core "github.com/dappcore/go"
+	state "github.com/dappcore/go-inference/go/model/state"
+	filestore "github.com/dappcore/go-inference/go/model/state/filestore"
 )
 
 func TestKVSnapshotBlocks_Good_SplitAndAssemble(t *testing.T) {

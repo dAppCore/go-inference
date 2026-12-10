@@ -2,7 +2,7 @@
 
 package welfare
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // TestService_Register_Good pins the core-registration hook: Register builds a
 // defaulted welfare Service and hands it back as an OK result — the value

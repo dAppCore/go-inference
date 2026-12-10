@@ -7,7 +7,7 @@ package lora
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestErrors_IsCannotFit_Good covers the structural "can never fit" failure:

@@ -5,7 +5,7 @@ package bundle
 import (
 	"math"
 
-	"dappco.re/go/inference/kv"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 // SAMIResult is the SAMI BOResult-compatible model-state visualization

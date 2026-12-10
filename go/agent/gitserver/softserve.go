@@ -10,7 +10,7 @@ import (
 	"time"
 
 	charmlog "charm.land/log/v2"
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 	"github.com/charmbracelet/keygen"
 	"github.com/charmbracelet/soft-serve/pkg/access"
 	softbackend "github.com/charmbracelet/soft-serve/pkg/backend"

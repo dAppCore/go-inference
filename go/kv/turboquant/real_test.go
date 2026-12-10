@@ -6,7 +6,7 @@ import (
 	"math/rand/v2"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestMeasureReal_Good checks the report shape and the codec-discriminates-

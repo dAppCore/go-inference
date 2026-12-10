@@ -5,7 +5,7 @@ package dataset
 import (
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // --- Func.Next ---

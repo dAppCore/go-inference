@@ -6,7 +6,7 @@ One blank import selects the GPU engine for the running platform and registers
 every built-in model architecture:
 
 ```go
-import _ "dappco.re/go/inference/examples/internal/engine"
+import _ "github.com/dappcore/go-inference/examples/internal/engine"
 ```
 
 darwin/arm64 → `engine/metal` · linux/amd64 → `engine/hip` (amd/cuda/cpu

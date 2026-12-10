@@ -2,7 +2,7 @@
 
 package modelmgmt
 
-import "dappco.re/go/inference/model/safetensors"
+import "github.com/dappcore/go-inference/go/model/safetensors"
 
 // DecodeFloat32 decodes a safetensors tensor's raw byte payload to float32
 // values according to its dtype. Delegates to the safetensors format

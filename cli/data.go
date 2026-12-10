@@ -8,11 +8,11 @@ import (
 	"io"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/cli/tui"
-	"dappco.re/go/inference/dataset"
-	"dappco.re/go/inference/serving/chathistory"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/cli/tui"
+	"github.com/dappcore/go-inference/go/dataset"
+	"github.com/dappcore/go-inference/go/serving/chathistory"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // runDataCommand wires go/dataset's root domain package (Dataset/Item/Score/

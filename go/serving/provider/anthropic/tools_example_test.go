@@ -2,7 +2,7 @@
 
 package anthropic
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleRenderToolDeclarations() {
 	tools := []Tool{{

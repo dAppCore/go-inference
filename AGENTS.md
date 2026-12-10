@@ -1,6 +1,6 @@
 # Agent Guide
 
-This repository defines `dappco.re/go/inference`, the small contract package
+This repository defines `github.com/dappcore/go-inference/go`, the small contract package
 shared by model backends and applications that consume them. Keep it portable:
 the root package must compile without native GPU libraries, cgo flags, model
 weights, or backend-specific dependencies.
@@ -25,7 +25,7 @@ test files, or `ax7*` files; extend the sibling test or example file instead.
 
 ## Core/Go Compliance
 
-Consumer code in this repository uses `dappco.re/go` wrappers instead of the
+Consumer code in this repository uses `github.com/dappcore/go` wrappers instead of the
 banned direct stdlib imports for formatting, errors, filesystem access, paths,
 JSON, strings, logging, bytes, and process execution. Public production
 functions that can fail return `core.Result`; callers branch on `r.OK` and use
@@ -34,7 +34,7 @@ functions that can fail return `core.Result`; callers branch on `r.OK` and use
 contracts, but root package loader functions adapt those pairs into
 `core.Result`.
 
-Examples use `Println` from `dappco.re/go`, not `fmt.Println`. Tests should
+Examples use `Println` from `github.com/dappcore/go`, not `fmt.Println`. Tests should
 assert behavior directly against the symbol named by the test. A triplet named
 `TestOptions_WithMaxTokens_Bad` must invoke `WithMaxTokens` in its own body,
 not route through a dispatcher helper.
@@ -61,7 +61,7 @@ then reads `r.Value`; the `_Bad`/`_Ugly` tests assert `!r.OK`.
 
 **Examples are compiled documentation.** `func ExampleWithMaxTokens()` ends with
 a `// Output:` block so `go test` runs and diffs it — a stale example fails the
-build. Print with `Println` from `dappco.re/go`, never `fmt.Println`.
+build. Print with `Println` from `github.com/dappcore/go`, never `fmt.Println`.
 
 **Benchmarks measure the load path.** Shape:
 

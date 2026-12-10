@@ -3,8 +3,8 @@
 package model
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/vision"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/vision"
 )
 
 // loaded.go is the neutral loaded-weights set: the single hand-off between a model package's weight

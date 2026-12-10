@@ -3,10 +3,10 @@
 package model
 
 import (
-	core "dappco.re/go"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // exampleFs is the filesystem handle these examples use for temp dirs (mirroring

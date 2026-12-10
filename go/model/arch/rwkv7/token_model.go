@@ -5,8 +5,8 @@ package rwkv7
 import (
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // token_model.go adapts an RWKV7Model to the engine's model.TokenModel / model.SessionModel contract, so

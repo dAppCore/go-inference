@@ -2,7 +2,7 @@
 
 package deepseek
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleConfig_QHeadDim() {
 	cfg := Config{QKNoPEHeadDim: 128, QKRoPEHeadDim: 64}

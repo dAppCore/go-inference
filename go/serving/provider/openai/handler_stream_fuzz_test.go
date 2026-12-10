@@ -15,8 +15,8 @@ import (
 	"slices"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/parser"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/parser"
 )
 
 // oracleStreamer is the frozen reference: serveStreaming's per-token detection

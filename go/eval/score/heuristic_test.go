@@ -1,7 +1,7 @@
 package score
 
 import (
-	"dappco.re/go"
+	"github.com/dappcore/go"
 	"testing"
 )
 

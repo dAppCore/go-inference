@@ -6,7 +6,7 @@ import (
 	"context"
 	"iter"
 
-	"dappco.re/go/inference/kv"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 // Persistent conversation-state contracts — the engine-neutral session

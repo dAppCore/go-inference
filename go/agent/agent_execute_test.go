@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval/datapipe"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/datapipe"
 )
 
 // runAgentLoopInfluxServer returns an httptest server that answers InfluxDB

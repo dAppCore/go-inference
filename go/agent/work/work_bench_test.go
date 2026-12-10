@@ -5,7 +5,7 @@ package work
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 var transitionBenchmarkSink core.Result

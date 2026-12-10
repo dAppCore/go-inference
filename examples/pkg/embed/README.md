@@ -5,7 +5,7 @@
 Text embeddings via the host BERT encoder. model/bert is a pure-CPU
 float32 forward pass — it never touches the GPU registry the chat/eval
 examples blank-import (no metallib, no engine backend needed), so this
-example has no `_ "dappco.re/go/inference/examples/internal/engine"` line.
+example has no `_ "github.com/dappcore/go-inference/examples/internal/engine"` line.
 
 Fetch a snapshot first:
 

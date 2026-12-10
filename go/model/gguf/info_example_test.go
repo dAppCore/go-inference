@@ -2,7 +2,7 @@
 
 package gguf
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleReadInfo reads a GGUF file's metadata without loading any tensor
 // data into a concrete engine's array type.

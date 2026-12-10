@@ -10,7 +10,7 @@
 package openai
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // maxDecodedImageBytes caps one decoded image. The vision front-end resizes

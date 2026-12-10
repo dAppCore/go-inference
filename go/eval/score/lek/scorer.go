@@ -2,7 +2,7 @@
 
 package lek
 
-import "dappco.re/go/i18n/reversal"
+import "github.com/dappcore/go-i18n/go/reversal"
 
 // Score evaluates a single piece of text against the lem-scorer
 // detectors and returns the unified ScoreResult.

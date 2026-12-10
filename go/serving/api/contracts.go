@@ -2,7 +2,7 @@
 
 package api
 
-import "dappco.re/go/inference/eval/score/lek"
+import "github.com/dappcore/go-inference/go/eval/score/lek"
 
 // ScoreRequest is the body for the scoring and behavioural-embedding
 // endpoints. Supply Text for single-text analysis, or Prompt+Response for

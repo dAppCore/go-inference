@@ -5,8 +5,8 @@ package agent
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval/datapipe"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/datapipe"
 )
 
 // Agent orchestrates model evaluation and fleet training. It wraps the

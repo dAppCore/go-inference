@@ -7,7 +7,7 @@ import (
 	"iter"
 	"testing"
 
-	"dappco.re/go/inference/kv"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 type kvStateModel struct {

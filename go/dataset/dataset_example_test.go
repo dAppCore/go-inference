@@ -3,8 +3,8 @@
 package dataset_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/dataset"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/dataset"
 )
 
 // ExamplePairContent shows the wire shape a KindPair Item's Content

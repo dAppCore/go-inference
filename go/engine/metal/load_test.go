@@ -7,9 +7,9 @@ package native
 import (
 	"testing"
 
-	"dappco.re/go/inference/model"
-	_ "dappco.re/go/inference/model/arch/mistralai/mistral" // register the mistral loaders
-	_ "dappco.re/go/inference/model/gemma4"                 // register the gemma4 loaders for the dispatch check
+	"github.com/dappcore/go-inference/go/model"
+	_ "github.com/dappcore/go-inference/go/model/arch/mistralai/mistral" // register the mistral loaders
+	_ "github.com/dappcore/go-inference/go/model/gemma4"                 // register the gemma4 loaders for the dispatch check
 )
 
 // TestLoadDirReactiveDispatch pins the reactive registry dispatch the generic loader runs:

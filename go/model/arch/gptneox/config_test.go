@@ -5,7 +5,7 @@ package gptneox
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Config receipts are from the named checkpoints' public config.json files:

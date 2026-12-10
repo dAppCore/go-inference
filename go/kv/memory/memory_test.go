@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"dappco.re/go/inference/eval/profile"
-	mp "dappco.re/go/inference/model/modelpack"
+	"github.com/dappcore/go-inference/go/eval/profile"
+	mp "github.com/dappcore/go-inference/go/model/modelpack"
 )
 
 func hasNote(plan Plan, fragment string) bool {

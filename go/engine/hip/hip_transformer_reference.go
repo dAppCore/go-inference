@@ -7,7 +7,7 @@ package hip
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 type hipReferenceTinyLMConfig struct {

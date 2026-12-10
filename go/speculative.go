@@ -71,7 +71,7 @@ type SpeculativeMetricsProvider interface {
 //
 // The metal engine implements this by delegating to its existing pair-loading
 // machinery (assistant-pair + composed-pair loading, already proven by serve's
-// MTP lane); dappco.re/go/inference/train/tune discovers it this way — via
+// MTP lane); github.com/dappcore/go-inference/go/train/tune discovers it this way — via
 // [Default] or [Get] plus a type assertion, exactly how [LoadModel] discovers a
 // plain-load [Backend] — to run the MTP draft-block autotune sweep without
 // importing any concrete engine.

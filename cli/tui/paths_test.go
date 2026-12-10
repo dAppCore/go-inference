@@ -7,7 +7,7 @@ import (
 	"os"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestAppPaths_Good(t *testing.T) {

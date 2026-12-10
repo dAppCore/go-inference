@@ -7,12 +7,12 @@ package native
 import (
 	"os"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/tokenizer"
-	"dappco.re/go/inference/engine"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/arch/Qwen/qwen35"
-	"dappco.re/go/inference/model/vision"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/engine"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/arch/Qwen/qwen35"
+	"github.com/dappcore/go-inference/go/model/vision"
 )
 
 // NativeTokenModel binds the no-cgo decode backend + the embed/head bookend

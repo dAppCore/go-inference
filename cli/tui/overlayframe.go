@@ -3,10 +3,10 @@
 package tui
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/render/engine/html"
-	"dappco.re/go/render/engine/ctml"
-	"dappco.re/go/render/display/tui/style"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-render/go/engine/html"
+	"github.com/dappcore/go-render/go/engine/ctml"
+	"github.com/dappcore/go-render/go/display/tui/style"
 )
 
 // The overlay layer renders its text chrome through .ctml <layout>

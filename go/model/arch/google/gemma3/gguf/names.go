@@ -5,7 +5,7 @@ package gguf
 import (
 	"strconv"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // gemma3TopLevelTensorNames maps a gemma-3 source checkpoint's whole-model

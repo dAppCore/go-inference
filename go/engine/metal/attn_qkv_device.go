@@ -8,7 +8,7 @@ import (
 	"sync"
 	"unsafe"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // attn_qkv_device.go — the fused q/k/v projection for the dense full-attention mixer:

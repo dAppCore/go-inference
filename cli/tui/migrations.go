@@ -6,9 +6,9 @@ import (
 	"database/sql"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/orm"
-	"dappco.re/go/store"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/orm/go"
+	"github.com/dappcore/go-store/go"
 )
 
 type workspaceMigration struct {

@@ -8,7 +8,7 @@ import (
 	"testing"
 )
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func TestAutoround_BuiltinProfiles_Good(t *testing.T) {
 	profiles := BuiltinProfiles()

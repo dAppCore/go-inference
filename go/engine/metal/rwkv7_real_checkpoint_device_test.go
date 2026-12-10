@@ -10,10 +10,10 @@ import (
 	"os"
 	"testing"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/internal/enginegate"
-	"dappco.re/go/inference/model/arch/rwkv7"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/internal/enginegate"
+	"github.com/dappcore/go-inference/go/model/arch/rwkv7"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // rwkv7_real_checkpoint_device_test.go is #36's device-vs-host VERDICT receipt on the real

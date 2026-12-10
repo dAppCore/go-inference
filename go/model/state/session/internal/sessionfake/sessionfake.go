@@ -12,9 +12,9 @@ import (
 	"context"
 	"iter"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/eval/probe"
-	"dappco.re/go/inference/kv"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/eval/probe"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 // Handle is a recording fake inference.SessionHandle. Zero value is usable;

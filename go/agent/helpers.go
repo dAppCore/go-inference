@@ -3,7 +3,7 @@
 package agent
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // repeatStr returns s repeated count times (empty for count <= 0 or empty s).

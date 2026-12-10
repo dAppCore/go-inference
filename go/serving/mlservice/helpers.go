@@ -2,7 +2,7 @@
 
 package mlservice
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // fprintf writes a formatted line to any io.Writer-shaped value, concentrating
 // the formatting in one place.

@@ -14,7 +14,7 @@ import (
 	"bytes"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func BenchmarkSnapshot_Save_512Tokens(b *testing.B) {

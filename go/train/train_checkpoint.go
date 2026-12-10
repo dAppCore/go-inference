@@ -3,9 +3,9 @@
 package train
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval"
-	"dappco.re/go/inference/train/checkpoint"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval"
+	"github.com/dappcore/go-inference/go/train/checkpoint"
 )
 
 // CheckpointMetadataVersion is the current schema version stamped into

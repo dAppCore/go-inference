@@ -2,7 +2,7 @@
 
 package whisper
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // wav.go decodes the fixed WAV contract `lem transcribe` documents: 16-bit PCM, mono, 16 kHz (the
 // existing --audio ingestion precedent — decode/generate/multimodal.go's doc comment on the --audio

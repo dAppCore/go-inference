@@ -9,8 +9,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // gemma3ToyConfigJSON is a gemma-3 config.json carrying every hyperparameter

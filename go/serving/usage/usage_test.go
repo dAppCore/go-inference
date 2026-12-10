@@ -2,7 +2,7 @@
 
 package usage
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // TestUsage_Sum_Good aggregates several turns of a request — prompt, completion,
 // reasoning, and cached tokens all add up, and Total is filled from the parts

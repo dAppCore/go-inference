@@ -5,10 +5,10 @@ package gemma4
 import (
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/safetensors"
-	"dappco.re/go/inference/model/vision"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/vision"
 )
 
 // vision_assemble.go is the gemma4 vision tower's loader output: it gathers the SigLIP tower's weights

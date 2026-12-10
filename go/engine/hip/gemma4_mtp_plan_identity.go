@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"strings"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 func productionMTPPlanTargetIdentity(plan AttachedDrafterPlan) inference.ModelIdentity {

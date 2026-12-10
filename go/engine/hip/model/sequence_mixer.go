@@ -8,9 +8,9 @@ import (
 	"strconv"
 	"strings"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/engine/hip/internal/registry"
-	rocmscheme "dappco.re/go/inference/engine/hip/scheme"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/engine/hip/internal/registry"
+	rocmscheme "github.com/dappcore/go-inference/go/engine/hip/scheme"
 )
 
 const (

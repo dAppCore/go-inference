@@ -20,7 +20,7 @@ import (
 	"math"
 	"slices"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Embedder turns texts into vectors. Implemented by go-mlx's bert model on

@@ -8,7 +8,7 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestHIPQwen3MoERouterSelect_Normalise_Good pins the norm_topk_prob=true combine order:

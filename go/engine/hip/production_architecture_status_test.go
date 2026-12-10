@@ -7,7 +7,7 @@ package hip
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestProductionArchitectureStatus_DefaultProductionArchitectureStatus_CountsReconcile_Good

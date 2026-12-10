@@ -5,8 +5,8 @@ package glmocr
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // TestConfig_ParseConfig_Good pins that a malformed config.json is rejected at

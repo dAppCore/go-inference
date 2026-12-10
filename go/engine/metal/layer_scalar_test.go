@@ -10,7 +10,7 @@ import (
 	"os"
 	"testing"
 
-	g4 "dappco.re/go/inference/model/gemma4"
+	g4 "github.com/dappcore/go-inference/go/model/gemma4"
 )
 
 // TestGemma4LayerScalar gates gemma4's per-layer output scalar: on a single-layer model the

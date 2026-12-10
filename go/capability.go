@@ -7,7 +7,7 @@ import (
 	"maps"
 	"slices"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // CapabilityGroup identifies the layer a capability belongs to.

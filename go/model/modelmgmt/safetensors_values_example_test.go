@@ -2,7 +2,7 @@
 
 package modelmgmt
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleDecodeFloat32() {
 	core.Println("ok")

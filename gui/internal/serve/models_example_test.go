@@ -3,7 +3,7 @@
 package serve
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleDefaultModelsDir shows the tray's default model-discovery root, the

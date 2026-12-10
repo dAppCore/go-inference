@@ -10,7 +10,7 @@ package jang
 import (
 	"maps"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // info := jang.Info{Profile: "JANGTQ", GroupSize: 64}

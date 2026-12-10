@@ -11,7 +11,7 @@ import (
 	"strings"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // stubTranscriber is a minimal inference.Transcriber: returns fixed text/language, or err when set —

@@ -17,7 +17,7 @@
 //	results := tools.Dispatch(ctx, calls, registry, true)
 package tools
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // Tool declares one tool the model may call. A function tool sets Name,
 // Description, and Parameters (a JSON-schema document, given either as a raw

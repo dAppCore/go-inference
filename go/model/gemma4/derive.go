@@ -2,7 +2,7 @@
 
 package gemma4
 
-import "dappco.re/go/inference/model"
+import "github.com/dappcore/go-inference/go/model"
 
 // derive.go bridges the literal config copy (Gemma4TextConfig — the faithful parse with the
 // wrapper-merge, validation, rope-merge and don't-guess discipline) to the neutral model.Arch the

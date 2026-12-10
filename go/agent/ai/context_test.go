@@ -10,8 +10,8 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 func TestContext_RAGContextAssembler_Good_UsesLastUserMessage(t *testing.T) {

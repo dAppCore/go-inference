@@ -7,7 +7,7 @@ package native
 import (
 	"os"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleRoPEFreqsBF16 shows the explicit-frequency (YaRN long-context spectrum) rotary

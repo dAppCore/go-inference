@@ -5,7 +5,7 @@ package train_test
 import (
 	"fmt"
 
-	"dappco.re/go/inference/train"
+	"github.com/dappcore/go-inference/go/train"
 )
 
 // ExampleScoreFunc shows the shape a driver's own scorer implements: score

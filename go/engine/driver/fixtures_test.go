@@ -13,8 +13,8 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/internal/testenv"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/internal/testenv"
 	"github.com/gin-gonic/gin"
 )
 

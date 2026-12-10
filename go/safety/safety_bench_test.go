@@ -3,9 +3,9 @@
 package safety_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/safety"
-	"dappco.re/go/inference/welfare"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/safety"
+	"github.com/dappcore/go-inference/go/welfare"
 )
 
 // Package sinks — keep the compiler from optimising the benchmarked work away.

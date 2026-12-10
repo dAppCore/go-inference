@@ -6,8 +6,8 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // weights_test.go covers LoadWeights' error paths (missing/malformed tensors, incomplete config)

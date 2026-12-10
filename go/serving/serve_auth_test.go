@@ -8,8 +8,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/internal/testenv"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/internal/testenv"
 )
 
 // TestAdminTokenPath_Good pins the canonical token location under $HOME — the

@@ -3,9 +3,9 @@
 package dataset
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval/score/lek"
-	"dappco.re/go/inference/welfare"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/score/lek"
+	"github.com/dappcore/go-inference/go/welfare"
 )
 
 // welfareScreen wraps welfare.Service for the ingest door. Only Detect
@@ -33,7 +33,7 @@ func newWelfareScreen() *welfareScreen {
 
 // screenHostility adapts the lem-scorer's directed-anger read as the
 // welfare detector's Hostility hook — pure CPU, goroutine-safe. Mirrors
-// dappco.re/go/inference/serving's welfareHostility adapter
+// github.com/dappcore/go-inference/go/serving's welfareHostility adapter
 // (reimplemented here, not imported, to keep this package independent
 // of the serving package).
 func screenHostility(text string) float64 {

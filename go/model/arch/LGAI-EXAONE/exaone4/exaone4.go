@@ -6,10 +6,10 @@ package exaone4
 import (
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/arch/meta-llama/llama"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/arch/meta-llama/llama"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 type Config struct {

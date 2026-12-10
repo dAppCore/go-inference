@@ -2,7 +2,7 @@
 
 package gguf
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // QuantizeLane is an architecture's own dense-safetensors→GGUF conversion —
 // canonical tensor names, per-tensor type policy, and the full metadata +

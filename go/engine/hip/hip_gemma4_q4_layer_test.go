@@ -9,7 +9,7 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestHIPGemma4Q4Layer_ValueNormDeviceKernel_PerHead_Good pins the gemma4 value

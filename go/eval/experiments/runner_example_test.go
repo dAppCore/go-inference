@@ -5,7 +5,7 @@ package experiments
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // exampleTarget is a Target that always answers "yes" — enough to demonstrate

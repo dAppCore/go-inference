@@ -8,9 +8,9 @@ import (
 	iofs "io/fs"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model/pack"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model/pack"
 )
 
 // fixtureFile is one synthetic file written into the fixture pack dir.

@@ -5,7 +5,7 @@ package safetensors_test
 import (
 	"fmt"
 
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // ExampleFloat32ToBFloat16 rounds a float32 to bfloat16 bits with round-to-nearest-even —

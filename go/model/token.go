@@ -4,7 +4,7 @@ package model
 
 import "slices"
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // The token-loop contract — the rung above Backend that turns a backend's
 // hidden-state decode into real tokens. Backend.DecodeForward runs the

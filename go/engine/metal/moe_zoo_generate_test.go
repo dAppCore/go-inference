@@ -8,14 +8,14 @@ import (
 	"os"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	_ "dappco.re/go/inference/model/arch/Qwen/qwenmoe"           // register "qwen2_moe" (this file's qwenmoe fixture's arch)
-	_ "dappco.re/go/inference/model/arch/databricks/dbrx"        // register "dbrx" (this file's dbrx fixture's arch)
-	_ "dappco.re/go/inference/model/arch/ibm-granite/granitemoe" // register "granitemoe" (this file's granitemoe fixture's arch)
-	_ "dappco.re/go/inference/model/arch/mistralai/mixtral"      // register "mixtral" (this file's mixtral fixtures' arch)
-	"dappco.re/go/inference/model/safetensors"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	_ "github.com/dappcore/go-inference/go/model/arch/Qwen/qwenmoe"           // register "qwen2_moe" (this file's qwenmoe fixture's arch)
+	_ "github.com/dappcore/go-inference/go/model/arch/databricks/dbrx"        // register "dbrx" (this file's dbrx fixture's arch)
+	_ "github.com/dappcore/go-inference/go/model/arch/ibm-granite/granitemoe" // register "granitemoe" (this file's granitemoe fixture's arch)
+	_ "github.com/dappcore/go-inference/go/model/arch/mistralai/mixtral"      // register "mixtral" (this file's mixtral fixtures' arch)
+	"github.com/dappcore/go-inference/go/model/safetensors"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // moe_zoo_generate_test.go — the end-to-end serve receipts for #59's zoo MoE arches actually SERVING:

@@ -7,8 +7,8 @@ package hip
 import (
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 func rocmReferenceHeadSelection(scores []float32, topK, layer int, sink inference.ProbeSink) (inference.ProbeHeadSelection, error) {

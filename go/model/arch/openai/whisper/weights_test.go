@@ -6,7 +6,7 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // f32Tensor builds an F32 safetensors.Tensor from f32 values (mirrors mamba2's bf16Tensor test helper —

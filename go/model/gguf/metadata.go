@@ -6,7 +6,7 @@ import (
 	"encoding/binary"
 	"io"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Metadata returns a .gguf file's key/value metadata map without loading

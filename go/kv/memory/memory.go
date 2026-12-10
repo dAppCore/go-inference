@@ -13,10 +13,10 @@ package memory
 import (
 	"time"
 
-	"dappco.re/go/inference/engine/scheme"
-	"dappco.re/go/inference/eval/profile"
-	mp "dappco.re/go/inference/model/modelpack"
-	"dappco.re/go/inference/model/quant/jang"
+	"github.com/dappcore/go-inference/go/engine/scheme"
+	"github.com/dappcore/go-inference/go/eval/profile"
+	mp "github.com/dappcore/go-inference/go/model/modelpack"
+	"github.com/dappcore/go-inference/go/model/quant/jang"
 )
 
 // GiB is the number of bytes in a gibibyte.

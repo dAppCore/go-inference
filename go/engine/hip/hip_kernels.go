@@ -9,8 +9,8 @@ import (
 	"encoding/binary"
 	"iter"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 type hipKernelKind string

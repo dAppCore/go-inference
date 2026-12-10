@@ -4,7 +4,7 @@
 // Response and ResponseStreamEvent. Same W9-D shape as the chat-
 // completions encoders: single-buffer emission, no reflect, the
 // shared jsonenc.AppendStringField / jsonenc.AppendIntField
-// primitives from dappco.re/go/inference/jsonenc (W9-Z lift).
+// primitives from github.com/dappcore/go-inference/go/jsonenc (W9-Z lift).
 //
 // Responses is the OpenAI v1/responses endpoint — the per-token
 // stream event encoder fires per generated text delta on the
@@ -14,7 +14,7 @@
 
 package openai
 
-import "dappco.re/go/inference/jsonenc"
+import "github.com/dappcore/go-inference/go/jsonenc"
 
 // appendResponseOutputText walks one ResponseOutputText into buf.
 // Two ASCII string fields in canonical order.

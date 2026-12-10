@@ -8,11 +8,11 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/arch/mamba2"
-	state "dappco.re/go/inference/model/state"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/arch/mamba2"
+	state "github.com/dappcore/go-inference/go/model/state"
 )
 
 // mamba2_session_state_test.go proves composedEngineSession's multi-turn -state (#379): the recurrent

@@ -10,8 +10,8 @@ package train
 import (
 	"testing"
 
-	core "dappco.re/go"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // TestCapture_AppendRowsWritesJSONL asserts appendCaptureRows writes one

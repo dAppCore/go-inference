@@ -5,7 +5,7 @@
 
 package lora
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleNewRegistry shows the empty catalogue ready to accept Register.
 func ExampleNewRegistry() {

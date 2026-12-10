@@ -3,8 +3,8 @@
 package memory_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/kv/memory"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/kv/memory"
 )
 
 // Runnable examples for the public memory-planner API. Each invokes the real

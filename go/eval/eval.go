@@ -16,8 +16,8 @@ import (
 	"strconv"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/train/lora"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/train/lora"
 )
 
 const ReportVersion = 1

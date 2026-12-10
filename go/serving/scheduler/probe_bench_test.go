@@ -38,7 +38,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // fastProbeSink is a counter-only sink — every EmitProbe is a single

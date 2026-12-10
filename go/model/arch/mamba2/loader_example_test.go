@@ -3,8 +3,8 @@
 package mamba2
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // ExampleLoadMambaModel builds a minimal synthetic 1-layer Mamba-2 checkpoint (the standard HF

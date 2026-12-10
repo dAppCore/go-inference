@@ -9,11 +9,11 @@ import (
 	"slices"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/tokenizer"
-	"dappco.re/go/inference/kv"
-	g4 "dappco.re/go/inference/model/gemma4"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/kv"
+	g4 "github.com/dappcore/go-inference/go/model/gemma4"
 )
 
 // newKVContractTokenModel builds a hermetic bf16 NativeTokenModel with a tiny

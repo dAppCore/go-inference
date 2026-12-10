@@ -9,7 +9,7 @@ import (
 	"os"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // hostArchQuantReference is the independent float reference for the arch-driven quant decode

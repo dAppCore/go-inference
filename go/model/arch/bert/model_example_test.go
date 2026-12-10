@@ -6,9 +6,9 @@ import (
 	"context"
 	"os"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model/arch/bert"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model/arch/bert"
 )
 
 // exampleModel loads the same tiny synthetic on-disk snapshot model_test.go's triplets

@@ -7,7 +7,7 @@ package native
 import (
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestResolveArchICBOpLayout_Good: the full-feature fused stack (the gemma4-assistant

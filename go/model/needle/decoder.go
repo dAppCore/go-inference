@@ -2,7 +2,7 @@
 
 package needle
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // decode runs the full decoder over the current decoder token ids, cross-attending
 // to the encoder output. Each of the 8 layers is masked self-attention then

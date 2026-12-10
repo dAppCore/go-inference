@@ -20,7 +20,7 @@ package safetensors
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Sinks for the two-value countTensorsAndDims return — kept distinct from

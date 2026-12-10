@@ -5,8 +5,8 @@ package tui
 import (
 	"testing"
 
-	tea "dappco.re/go/render/display/tui"
-	"dappco.re/go/render/display/tui/key"
+	tea "github.com/dappcore/go-render/go/display/tui"
+	"github.com/dappcore/go-render/go/display/tui/key"
 )
 
 func TestKeyMap_Good(t *testing.T) {

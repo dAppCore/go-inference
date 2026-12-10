@@ -18,9 +18,9 @@
 package openai
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 
-	"dappco.re/go/inference/jsonenc"
+	"github.com/dappcore/go-inference/go/jsonenc"
 )
 
 // UnmarshalJSON walks the ChatCompletionRequest wire shape in a

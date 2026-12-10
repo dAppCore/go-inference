@@ -5,7 +5,7 @@ package model_test
 import (
 	"fmt"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // ExampleConcatQuantRows fuses a SwiGLU expert's separate gate and up projections (each [FF, D]

@@ -7,7 +7,7 @@ package hip
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func hipReferenceFP16Projection(input []float32, weights []uint16, rows, cols int, bias []float32) ([]float32, error) {

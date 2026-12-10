@@ -7,7 +7,7 @@ package native
 import (
 	"testing"
 
-	"dappco.re/go/inference/engine"
+	"github.com/dappcore/go-inference/go/engine"
 )
 
 // TestGenerationConfigStops_Good pins the array form gemma4 ships:

@@ -7,7 +7,7 @@ package native
 import (
 	"os"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleSDPA shows the single-query decode attention call shape: q (b,nHeads,1,headDim) attends

@@ -7,9 +7,9 @@ import (
 	"io"
 	"iter"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/serving/provider/openai"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 // WrapResolver decorates inner so every resolved model's OUTPUT passes the

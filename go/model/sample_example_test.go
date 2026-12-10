@@ -2,7 +2,7 @@
 
 package model
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleGreedy shows the deterministic token pick: argmax over vocab bf16 logits,
 // ties resolved to the lowest index. Greedy is the natural closer for a decode loop in

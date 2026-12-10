@@ -7,7 +7,7 @@ package native
 import (
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // BenchmarkVerifyBatchedVsSequential measures the MTP batched verify against the sequential path it

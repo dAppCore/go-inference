@@ -6,11 +6,11 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/internal/testenv"
-	"dappco.re/go/inference/model/state"
-	"dappco.re/go/inference/model/state/filestore"
-	"dappco.re/go/inference/model/state/ramspill"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/internal/testenv"
+	"github.com/dappcore/go-inference/go/model/state"
+	"github.com/dappcore/go-inference/go/model/state/filestore"
+	"github.com/dappcore/go-inference/go/model/state/ramspill"
 )
 
 // statSize returns path's byte size via core.Stat (os.FileInfo behind Result).

@@ -2,7 +2,7 @@
 
 # serving/provider/anthropic — Messages API native server
 
-**Package**: `dappco.re/go/inference/serving/provider/anthropic`
+**Package**: `github.com/dappcore/go-inference/go/serving/provider/anthropic`
 **Route**: `POST /v1/messages`
 
 ## What this is

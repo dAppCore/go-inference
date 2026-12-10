@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestRealMoE26BHostProfile decodes the real gemma-4-26B-A4B MoE checkpoint so a CPU profile can show where

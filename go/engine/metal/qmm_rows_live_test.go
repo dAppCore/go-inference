@@ -8,7 +8,7 @@ import (
 	"testing"
 	"unsafe"
 
-	"dappco.re/go/inference/internal/enginegate"
+	"github.com/dappcore/go-inference/go/internal/enginegate"
 )
 
 // TestRealQMMTProjectRowsMatchesQMV pins the quant batched projection (MLX qmm_t — ONE weight

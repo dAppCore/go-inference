@@ -6,7 +6,7 @@ import (
 	"sync"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // fixedClock is a deterministic clock: every Now advances by one second from a

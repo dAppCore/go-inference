@@ -8,7 +8,7 @@ import (
 	"os"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestBF16VsQ4PerLayer localises the bf16-decode bug WITHOUT a metal reference (the cross-engine

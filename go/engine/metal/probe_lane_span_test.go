@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // TestProbe26BLaneVsChainGPUSpan — TEMPORARY: on the real snapshot named by

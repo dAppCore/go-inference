@@ -3,8 +3,8 @@
 package mistral_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/arch/mistralai/mistral"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/arch/mistralai/mistral"
 )
 
 func ExampleConfig_Arch() {

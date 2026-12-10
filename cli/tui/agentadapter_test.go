@@ -10,16 +10,16 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/agent/gitserver"
-	"dappco.re/go/inference/agent/orchestrator"
-	"dappco.re/go/inference/agent/provider"
-	"dappco.re/go/inference/agent/queue"
-	"dappco.re/go/inference/agent/work"
-	"dappco.re/go/inference/agent/workspace"
-	coreio "dappco.re/go/io"
-	commandexec "dappco.re/go/process/exec"
-	tea "dappco.re/go/render/display/tui"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/agent/gitserver"
+	"github.com/dappcore/go-inference/go/agent/orchestrator"
+	"github.com/dappcore/go-inference/go/agent/provider"
+	"github.com/dappcore/go-inference/go/agent/queue"
+	"github.com/dappcore/go-inference/go/agent/work"
+	"github.com/dappcore/go-inference/go/agent/workspace"
+	coreio "github.com/dappcore/go-io/go"
+	commandexec "github.com/dappcore/go-process/go/exec"
+	tea "github.com/dappcore/go-render/go/display/tui"
 )
 
 func TestAgentAdapter_Capabilities_Good(t *testing.T) {

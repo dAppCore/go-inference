@@ -17,8 +17,8 @@ package serving
 import (
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // tuneDraftBlockLabel is the tuning-candidate label key that carries the proven

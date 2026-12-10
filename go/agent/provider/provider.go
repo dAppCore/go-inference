@@ -6,8 +6,8 @@ package provider
 import (
 	"context"
 
-	core "dappco.re/go"
-	coreprocess "dappco.re/go/process"
+	core "github.com/dappcore/go"
+	coreprocess "github.com/dappcore/go-process/go"
 )
 
 // Launch is the complete durable context passed to one native provider attempt.

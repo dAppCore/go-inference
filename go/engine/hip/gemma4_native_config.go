@@ -4,7 +4,7 @@
 
 package hip
 
-import modelgemma4 "dappco.re/go/inference/engine/hip/model/gemma4"
+import modelgemma4 "github.com/dappcore/go-inference/go/engine/hip/model/gemma4"
 
 type nativeGemma4TextConfig struct {
 	NumLayers               int

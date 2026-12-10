@@ -9,8 +9,8 @@ import (
 	"net/url"
 	"strconv"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/serving/provider/openai"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 // ---------------------------------------------------------------------------

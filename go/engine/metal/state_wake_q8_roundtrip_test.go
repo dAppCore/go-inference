@@ -9,7 +9,7 @@ import (
 	"context"
 	"testing"
 
-	"dappco.re/go/inference/kv"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 // TestStateWakeQ8SnapshotRoundTrip_StoreBytes pins the bit-exactness of the q8

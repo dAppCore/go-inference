@@ -4,7 +4,7 @@ import (
 	"maps"
 	"slices"
 
-	"dappco.re/go"
+	"github.com/dappcore/go"
 )
 
 // RunCompare reads two score files and prints a comparison table for each

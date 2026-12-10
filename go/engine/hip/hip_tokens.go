@@ -7,7 +7,7 @@ package hip
 import (
 	"encoding/binary"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 type hipDeviceTokenBuffer struct {

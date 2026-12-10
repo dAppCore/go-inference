@@ -5,11 +5,11 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/serving"
-	mlpkg "dappco.re/go/inference/serving/mlservice"
-	coremcp "dappco.re/go/mcp/pkg/mcp"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/serving"
+	mlpkg "github.com/dappcore/go-inference/go/serving/mlservice"
+	coremcp "github.com/dappcore/mcp/go/pkg/mcp"
 )
 
 func newCoreMCPService() *coremcp.Service {

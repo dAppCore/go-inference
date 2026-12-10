@@ -5,9 +5,9 @@ package merge
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 
-	"dappco.re/go/inference/model/modelmgmt"
+	"github.com/dappcore/go-inference/go/model/modelmgmt"
 )
 
 func requireResultOK(t testing.TB, r core.Result) {

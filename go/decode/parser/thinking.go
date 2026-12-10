@@ -5,7 +5,7 @@ package parser
 import (
 	"strings"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // result := parser.Filter(text, parser.Config{Mode: parser.Capture}, hint)

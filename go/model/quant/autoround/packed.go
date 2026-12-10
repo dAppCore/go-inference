@@ -2,7 +2,7 @@
 
 package autoround
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 type PackedWeights struct {
 	Scheme     Scheme       `json:"scheme,omitempty"`

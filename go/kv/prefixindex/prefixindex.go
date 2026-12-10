@@ -29,7 +29,7 @@ package prefixindex
 import (
 	"sync"
 
-	"dappco.re/go/inference/kv/radix"
+	"github.com/dappcore/go-inference/go/kv/radix"
 )
 
 // Entry locates a shared token prefix's KV: the durable state bundle that holds

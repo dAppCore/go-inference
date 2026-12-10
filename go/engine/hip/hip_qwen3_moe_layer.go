@@ -8,7 +8,7 @@ import (
 	"context"
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // hipQwen3MoEHiddenForward runs the qwen3_moe decode stack over T positions of one

@@ -6,7 +6,7 @@ import (
 	"slices"
 	"testing"
 
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 func TestFusedQKV_SplitContiguousGateUp_Good(t *testing.T) {

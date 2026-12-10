@@ -30,9 +30,9 @@ import (
 	"sync"
 	"time"
 
-	core "dappco.re/go"
-	coreprocess "dappco.re/go/process"
-	ratelimit "dappco.re/go/ratelimit"
+	core "github.com/dappcore/go"
+	coreprocess "github.com/dappcore/go-process/go"
+	ratelimit "github.com/dappcore/go-ratelimit/go"
 )
 
 // Driver runtimes — each a sibling binary of lthn-ai in the LEM Runtime split.

@@ -2,7 +2,7 @@
 
 package slurs
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // Benchmarks use placeholder tokens, never real slurs — same discipline as the
 // tests. The matcher carries a handful of placeholder terms so the inner term

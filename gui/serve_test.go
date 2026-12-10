@@ -7,8 +7,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/gui/internal/serve"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/gui/internal/serve"
 	"github.com/wailsapp/wails/v3/pkg/application"
 )
 

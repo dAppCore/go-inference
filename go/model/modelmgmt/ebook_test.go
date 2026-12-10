@@ -7,7 +7,7 @@ import (
 	"bytes"
 	"io"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // readZipEntry reads one named entry out of an EPUB zip, failing the test if

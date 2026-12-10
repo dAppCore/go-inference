@@ -2,7 +2,7 @@
 
 package welfare
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func TestFeedback_FalsePositive_Line_Good(t *core.T) {
 	// A real false flag: an anger trigger the model judged fine. The record

@@ -5,7 +5,7 @@ package capability
 import (
 	"testing"
 
-	"dappco.re/go"
+	"github.com/dappcore/go"
 )
 
 // StripThinkBlocks runs on every DeepSeek/R1 response before scoring —

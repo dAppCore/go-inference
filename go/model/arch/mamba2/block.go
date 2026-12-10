@@ -5,7 +5,7 @@ package mamba2
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // block.go assembles the full Mamba-2 block from the two core ops (SSDScanF32, CausalConv1dF32) plus the

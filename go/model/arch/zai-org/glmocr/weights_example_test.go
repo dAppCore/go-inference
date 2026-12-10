@@ -2,7 +2,7 @@
 
 package glmocr
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleLoadWeights() {
 	tensors, cfg := syntheticCheckpoint()

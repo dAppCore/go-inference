@@ -6,8 +6,8 @@ package api
 import (
 	"net/http"
 
-	coreapi "dappco.re/go/api"
-	coreprovider "dappco.re/go/api/pkg/provider"
+	coreapi "github.com/dappcore/api/go"
+	coreprovider "github.com/dappcore/api/go/pkg/provider"
 	"github.com/gin-gonic/gin"
 )
 

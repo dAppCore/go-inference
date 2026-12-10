@@ -11,13 +11,13 @@ import (
 	"time"
 	"unsafe"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/tokenizer"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/gguf"
-	"dappco.re/go/inference/model/mtp"
-	"dappco.re/go/inference/model/safetensors"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/gguf"
+	"github.com/dappcore/go-inference/go/model/mtp"
+	"github.com/dappcore/go-inference/go/model/safetensors"
+	coreio "github.com/dappcore/go-io/go"
 	"github.com/tmc/apple/metal"
 )
 

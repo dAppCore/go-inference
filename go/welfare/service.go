@@ -18,8 +18,8 @@
 package welfare
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/welfare/slurs"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/welfare/slurs"
 )
 
 // Config tunes the detector. Zero-value uses the RFC.welfare defaults; tunable

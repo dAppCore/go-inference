@@ -9,11 +9,11 @@ import (
 	"iter"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/cli/tui"
-	"dappco.re/go/inference/dataset"
-	"dappco.re/go/inference/serving"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/cli/tui"
+	"github.com/dappcore/go-inference/go/dataset"
+	"github.com/dappcore/go-inference/go/serving"
 )
 
 // capture.go wires the two `lem serve --capture <slug>` / `lem ssd --dataset

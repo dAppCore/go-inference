@@ -11,7 +11,7 @@ import (
 	"strconv"
 	"unsafe"
 
-	"dappco.re/go/inference/internal/enginegate"
+	"github.com/dappcore/go-inference/go/internal/enginegate"
 )
 
 // TestRealE2BVerifyStackKVDiff is the run-to-run determinism guard: generate

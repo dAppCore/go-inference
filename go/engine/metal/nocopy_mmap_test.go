@@ -11,7 +11,7 @@ import (
 	"testing"
 	"unsafe"
 
-	coreio "dappco.re/go/io"
+	coreio "github.com/dappcore/go-io/go"
 	"github.com/tmc/apple/kernel"
 	"github.com/tmc/apple/metal"
 )

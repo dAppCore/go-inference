@@ -5,7 +5,7 @@ package model
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // echoBackend is a minimal Backend fake: it returns each input unchanged (identity

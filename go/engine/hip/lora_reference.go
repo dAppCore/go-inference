@@ -4,7 +4,7 @@
 
 package hip
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func rocmReferenceLoRAProjection(input, baseWeights, loraA, loraB []float32, rows, cols, rank int, alpha float32, bias []float32) ([]float32, error) {
 	if rank <= 0 {

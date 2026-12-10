@@ -2,7 +2,7 @@
 
 package model
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleMatNT shows the shared reference matmul: out = in · wᵀ for row-major in [M×K] and
 // w [N×K] (weight stored transposed), the pure-Go path the arch packages use for CPU-side

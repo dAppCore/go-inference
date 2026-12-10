@@ -7,10 +7,10 @@ import (
 	"errors"
 	"testing"
 
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/kv/memory"
-	pkgbundle "dappco.re/go/inference/model/bundle"
-	state "dappco.re/go/inference/model/state"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/kv/memory"
+	pkgbundle "github.com/dappcore/go-inference/go/model/bundle"
+	state "github.com/dappcore/go-inference/go/model/state"
 )
 
 // wakeSleepTestBundle saves the shared 4-token synthetic snapshot into an

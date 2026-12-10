@@ -3,7 +3,7 @@ package mlservice
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func BenchmarkHelpers_fprintf(b *testing.B) {

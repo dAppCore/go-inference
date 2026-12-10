@@ -5,10 +5,10 @@ package gemma4
 import (
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval/profile"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/profile"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // audio_assemble.go is the pure-Go sibling of pkg/metal/model/gemma4/audio_encoder_load.go. It

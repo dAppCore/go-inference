@@ -2,7 +2,7 @@
 
 package tools
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ToolCall is one tool invocation the model emitted (§6.4): an ID the result is
 // correlated back by, the Name of the tool to run, and its Arguments as a raw

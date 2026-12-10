@@ -3,8 +3,8 @@
 package bert
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // bindWeights pulls the named BertModel tensors out of a decoded safetensors map

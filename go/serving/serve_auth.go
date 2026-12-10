@@ -9,7 +9,7 @@ import (
 	"io"
 	"net/http"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // adminTokenPrefix marks the token as a Lethean serve admin secret so secret

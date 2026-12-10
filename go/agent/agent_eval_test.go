@@ -6,13 +6,13 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/engine/capability"
-	"dappco.re/go/inference/eval/datapipe"
-	"dappco.re/go/inference/eval/score"
-	"dappco.re/go/inference/model/modelmgmt"
-	"dappco.re/go/inference/serving"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/engine/capability"
+	"github.com/dappcore/go-inference/go/eval/datapipe"
+	"github.com/dappcore/go-inference/go/eval/score"
+	"github.com/dappcore/go-inference/go/model/modelmgmt"
+	"github.com/dappcore/go-inference/go/serving"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // fileWritingTransport writes canned safetensors/config bytes to whatever

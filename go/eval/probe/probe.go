@@ -15,7 +15,7 @@ import (
 	"sync"
 	"sync/atomic"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Kind names the typed payload carried by a probe event.

@@ -8,9 +8,9 @@ import (
 	"strings"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	openaicompat "dappco.re/go/inference/serving/provider/openai"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	openaicompat "github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 // NewOpenAIResolver returns a resolver that lazily loads modelPath through the

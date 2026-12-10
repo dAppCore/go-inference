@@ -5,7 +5,7 @@ package serving
 import (
 	"net/http"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Browser CORS for the serve — OFF by default (byte-identical responses when

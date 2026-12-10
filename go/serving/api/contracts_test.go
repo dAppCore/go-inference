@@ -5,7 +5,7 @@ package api
 import (
 	"testing"
 
-	"dappco.re/go/inference/eval/score/lek"
+	"github.com/dappcore/go-inference/go/eval/score/lek"
 )
 
 // TestBehaviouralVector_Ordering pins the fixed field order of the behavioural

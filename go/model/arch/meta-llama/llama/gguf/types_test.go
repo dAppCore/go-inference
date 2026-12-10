@@ -5,7 +5,7 @@ package gguf
 import (
 	"testing"
 
-	basegguf "dappco.re/go/inference/model/gguf"
+	basegguf "github.com/dappcore/go-inference/go/model/gguf"
 )
 
 func TestTypes_llamaTensorType_Q8_0(t *testing.T) {

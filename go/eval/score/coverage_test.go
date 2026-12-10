@@ -1,8 +1,8 @@
 package score
 
 import (
-	"dappco.re/go"
-	"dappco.re/go/store"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-store/go"
 )
 
 func seedCoverageDB(t *core.T) *store.DuckDB {

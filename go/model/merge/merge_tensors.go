@@ -7,9 +7,9 @@ import (
 	"math"
 	"slices"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // sourceIndex is one merge source's tensor set, resolved to shard locations

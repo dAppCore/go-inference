@@ -9,7 +9,7 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/kv"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 func seededKVBytes(n int, seed uint32) []byte {

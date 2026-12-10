@@ -5,7 +5,7 @@ package needle
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Model is a loaded Needle checkpoint: its config, f32 weights and SentencePiece

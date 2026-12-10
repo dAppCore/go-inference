@@ -1,6 +1,6 @@
 package datapipe
 
-import "dappco.re/go"
+import "github.com/dappcore/go"
 
 func seedMLDB(t *core.T) *DB {
 	t.Helper()

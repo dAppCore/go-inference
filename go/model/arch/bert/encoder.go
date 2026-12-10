@@ -5,7 +5,7 @@ package bert
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Device-hook design note (item C of #50 — measured baseline, no kernel built

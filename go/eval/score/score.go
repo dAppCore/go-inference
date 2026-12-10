@@ -6,7 +6,7 @@ import (
 	"slices"
 	"sync"
 
-	"dappco.re/go"
+	"github.com/dappcore/go"
 )
 
 // Engine orchestrates concurrent scoring across multiple suites.

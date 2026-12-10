@@ -4,10 +4,10 @@ import (
 	"bufio"
 	"math/rand"
 
-	"dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/eval/score"
-	coreio "dappco.re/go/io"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/eval/score"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // TrainingExample is a single training example in chat JSONL format. Messages

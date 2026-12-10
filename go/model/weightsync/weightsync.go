@@ -25,7 +25,7 @@ import (
 	"sync"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Sentinel errors. Callers match them with core.Is so the failure reason is

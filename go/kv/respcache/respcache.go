@@ -25,7 +25,7 @@ import (
 	"sync"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Message is one canonicalised chat message. Only the fields that affect the

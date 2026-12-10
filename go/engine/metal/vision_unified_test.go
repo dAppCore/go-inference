@@ -10,8 +10,8 @@ import (
 	"os"
 	"testing"
 
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/vision"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/vision"
 )
 
 // vision_unified_test.go gates the encoder-free (gemma4_unified) vision

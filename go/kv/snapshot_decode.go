@@ -7,7 +7,7 @@ import (
 	"math"
 	"unsafe"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // UnmarshalBinary replaces the snapshot with data loaded from the stable binary format.

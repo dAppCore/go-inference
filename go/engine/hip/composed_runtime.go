@@ -7,11 +7,11 @@ package hip
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine"
-	"dappco.re/go/inference/kv"
-	sharedmodel "dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine"
+	"github.com/dappcore/go-inference/go/kv"
+	sharedmodel "github.com/dappcore/go-inference/go/model"
 )
 
 // rocmRetiredComposedArchDecline reports whether a model_type is one the retired composed engine's

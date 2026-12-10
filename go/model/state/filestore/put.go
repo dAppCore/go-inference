@@ -7,8 +7,8 @@ import (
 	"context"
 	stdio "io"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/state"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/state"
 )
 
 func (s *Store) Put(ctx context.Context, text string, opts state.PutOptions) (state.ChunkRef, error) {

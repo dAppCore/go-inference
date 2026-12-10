@@ -2,7 +2,7 @@
 
 # options.go — GenerateOption + LoadOption
 
-**Package**: `dappco.re/go/inference`
+**Package**: `github.com/dappcore/go-inference/go`
 **File**: `go/options.go`
 
 ## What this is

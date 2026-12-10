@@ -10,11 +10,11 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/serving/compat"
-	openai "dappco.re/go/inference/serving/provider/openai"
-	"dappco.re/go/inference/serving/scheduler"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/serving/compat"
+	openai "github.com/dappcore/go-inference/go/serving/provider/openai"
+	"github.com/dappcore/go-inference/go/serving/scheduler"
 )
 
 // fakeChatModel is a minimal inference.TextModel whose Generate/Chat yield a

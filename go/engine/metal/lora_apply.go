@@ -5,9 +5,9 @@
 package native
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // lora_apply.go is the load-time half of the train→save→serve round trip: it HONOURS AdapterPath so a

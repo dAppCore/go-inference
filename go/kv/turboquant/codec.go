@@ -2,7 +2,7 @@
 
 package turboquant
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // Codec is the uniform interface MeasureCodecs drives across every KV
 // quantisation scheme under test — TurboQuant's two variants, the mixed-bit

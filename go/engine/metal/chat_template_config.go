@@ -5,8 +5,8 @@
 package native
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/engine"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/engine"
 )
 
 // loadChatTemplateDefaultSystem reads the checkpoint's chat template and returns

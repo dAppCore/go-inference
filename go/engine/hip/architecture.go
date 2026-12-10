@@ -5,8 +5,8 @@
 package hip
 
 import (
-	core "dappco.re/go"
-	rocmprofile "dappco.re/go/inference/engine/hip/profile"
+	core "github.com/dappcore/go"
+	rocmprofile "github.com/dappcore/go-inference/go/engine/hip/profile"
 )
 
 func normalizeROCmArchitecture(architecture string) string {

@@ -2,7 +2,7 @@
 
 # state/store.go — chunk-addressable storage interfaces
 
-**Package**: `dappco.re/go/inference/model/state`
+**Package**: `github.com/dappcore/go-inference/go/model/state`
 **File**: `go/model/state/store.go`
 
 ## What this is

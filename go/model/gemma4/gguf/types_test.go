@@ -5,8 +5,8 @@ package gguf
 import (
 	"testing"
 
-	core "dappco.re/go"
-	basegguf "dappco.re/go/inference/model/gguf"
+	core "github.com/dappcore/go"
+	basegguf "github.com/dappcore/go-inference/go/model/gguf"
 )
 
 // TestGemma4Types_gemma4UseMoreBits_Gemma4E2B checks the selector reproduces the

@@ -3,11 +3,11 @@ package modelmgmt
 import (
 	"context"
 
-	"dappco.re/go"
-	"dappco.re/go/inference/eval/datapipe"
-	"dappco.re/go/inference/eval/score"
-	"dappco.re/go/inference/serving"
-	coreio "dappco.re/go/io"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/datapipe"
+	"github.com/dappcore/go-inference/go/eval/score"
+	"github.com/dappcore/go-inference/go/serving"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 func TestExpand_GetCompletedIDs_Good(t *core.T) {

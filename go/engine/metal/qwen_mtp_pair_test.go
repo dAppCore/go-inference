@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	core "dappco.re/go"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // qwen_mtp_pair_test.go covers the reworded LoadSpeculativePair hybrid-target decline (#59 item 2 —

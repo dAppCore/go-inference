@@ -2,7 +2,7 @@
 
 package model
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // SequenceMixerConfigInput is the model-owned subset of config.json metadata
 // needed to plan go-mlx-style config-composed and hybrid mixer stacks.

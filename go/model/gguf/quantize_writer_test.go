@@ -5,7 +5,7 @@ package gguf
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestQuantizeWriter_ggufQuantizeMetadata_Good(t *testing.T) {

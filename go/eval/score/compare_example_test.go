@@ -1,6 +1,6 @@
 package score
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleRunCompare() {
 	core.Println("ok")

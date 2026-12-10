@@ -4,8 +4,8 @@ import (
 	"net/http"
 	"time"
 
-	"dappco.re/go"
-	coreio "dappco.re/go/io"
+	"github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // InfluxClient talks to an InfluxDB v3 instance.

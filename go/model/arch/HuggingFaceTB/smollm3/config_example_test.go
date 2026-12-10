@@ -2,7 +2,7 @@
 
 package smollm3
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleConfig_Arch() {
 	a, _ := (&Config{ModelType: "smollm3", HiddenSize: 8, IntermediateSize: 16, NumHiddenLayers: 4, NumAttentionHeads: 2, NumKeyValueHeads: 1, VocabSize: 16, NoRopeLayerInterval: 4}).Arch()

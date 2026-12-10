@@ -1,8 +1,8 @@
 package datapipe
 
 import (
-	"dappco.re/go"
-	coreio "dappco.re/go/io"
+	"github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 func writeParquetJSONL(t *core.T, file string) {

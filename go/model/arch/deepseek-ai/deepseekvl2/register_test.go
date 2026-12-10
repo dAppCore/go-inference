@@ -5,8 +5,8 @@ package deepseekvl2
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // testConfigJSON mirrors the field names/values confirmed live from

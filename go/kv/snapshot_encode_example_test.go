@@ -3,7 +3,7 @@
 package kv
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleSnapshot_MarshalBinary round-trips a snapshot through the

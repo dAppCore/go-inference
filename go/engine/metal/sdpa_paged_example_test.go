@@ -7,7 +7,7 @@ package native
 import (
 	"os"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleSDPAPagedBF16 shows the paged-KV-cache attention call shape: keyPages/valuePages are

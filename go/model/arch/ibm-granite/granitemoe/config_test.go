@@ -5,8 +5,8 @@ package granitemoe
 import (
 	"testing"
 
-	core "dappco.re/go"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // Fixture source: https://huggingface.co/ibm-granite/granite-3.1-1b-a400m-base/blob/main/config.json

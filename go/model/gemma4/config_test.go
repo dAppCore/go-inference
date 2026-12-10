@@ -7,8 +7,8 @@ import (
 	"reflect"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestConfigArchDense fills an Arch from a dense (non-MoE) config and checks every

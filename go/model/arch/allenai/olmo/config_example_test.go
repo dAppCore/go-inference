@@ -2,7 +2,7 @@
 
 package olmo
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleConfig() {
 	cfg := Config{ModelType: "olmo2", HiddenSize: 8, NumAttentionHeads: 2}

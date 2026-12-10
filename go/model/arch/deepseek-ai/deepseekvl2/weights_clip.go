@@ -2,7 +2,7 @@
 
 package deepseekvl2
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // weights_clip.go reads the CLIP-L tower (deepencoder.py's VitModel, built by build_clip_l() with
 // the hardcoded vit_model_cfg — again NOT config.json-derived, see VisionConfig's doc comment).

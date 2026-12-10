@@ -5,7 +5,7 @@ package deepseekvl2
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // vision_clip.go is deepencoder.VitModel ported host-side: CLIPVisionEmbeddings (prepend the

@@ -7,7 +7,7 @@ package hip
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func rocmReferenceCrossEntropyLoss(logits [][]float32, targets []int) (float64, float64, error) {

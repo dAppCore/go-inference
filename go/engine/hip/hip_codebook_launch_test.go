@@ -10,7 +10,7 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestHIPCodebookLookupLaunchArgs_Good(t *testing.T) {

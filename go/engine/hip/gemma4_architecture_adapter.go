@@ -5,12 +5,12 @@
 package hip
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine/hip/internal/gguf"
-	rocmprofile "dappco.re/go/inference/engine/hip/profile"
-	"dappco.re/go/inference/model"
-	sharedgemma4 "dappco.re/go/inference/model/gemma4"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine/hip/internal/gguf"
+	rocmprofile "github.com/dappcore/go-inference/go/engine/hip/profile"
+	"github.com/dappcore/go-inference/go/model"
+	sharedgemma4 "github.com/dappcore/go-inference/go/model/gemma4"
 )
 
 const Gemma4ArchitectureDeclarationContract = "rocm-gemma4-architecture-declaration-v1"

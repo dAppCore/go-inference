@@ -5,11 +5,11 @@ package main
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/cli/tui"
-	"dappco.re/go/inference/dataset"
-	"dappco.re/go/inference/serving/provider/openai"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/cli/tui"
+	"github.com/dappcore/go-inference/go/dataset"
+	"github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 // judgeDefaultMaxTokens bounds a judge verdict generation: the contract's

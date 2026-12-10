@@ -14,14 +14,14 @@ import (
 	"strconv"
 	"strings"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine/hip/internal/gguf"
-	rocmmodel "dappco.re/go/inference/engine/hip/model"
-	modelgemma4 "dappco.re/go/inference/engine/hip/model/gemma4"
-	evalprofile "dappco.re/go/inference/eval/profile"
-	"dappco.re/go/inference/model/quant/codebook"
-	"dappco.re/go/inference/model/quant/jang"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine/hip/internal/gguf"
+	rocmmodel "github.com/dappcore/go-inference/go/engine/hip/model"
+	modelgemma4 "github.com/dappcore/go-inference/go/engine/hip/model/gemma4"
+	evalprofile "github.com/dappcore/go-inference/go/eval/profile"
+	"github.com/dappcore/go-inference/go/model/quant/codebook"
+	"github.com/dappcore/go-inference/go/model/quant/jang"
 )
 
 const maxSafetensorsHeaderBytes = 64 << 20

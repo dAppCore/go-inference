@@ -10,9 +10,9 @@
 package dotsocr
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // VisionConfig is the DOTS-OCR ViT tower shape (nested vision_config), field-complete against

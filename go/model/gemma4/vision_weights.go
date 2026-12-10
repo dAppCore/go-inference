@@ -3,10 +3,10 @@
 package gemma4
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval/profile"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/profile"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // vision_weights.go is the neutral front of the gemma4 vision-tower loader: it canonicalises the vision

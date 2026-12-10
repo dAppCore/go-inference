@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"strings"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/train/dataset"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/train/dataset"
 )
 
 // ExampleLoadJSONL ingests a small multi-shape JSONL corpus and reports the

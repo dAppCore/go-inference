@@ -17,8 +17,8 @@ package native
 import (
 	"testing"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine/enginetest"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine/enginetest"
 )
 
 // TestMetalEngineConformanceSessionHandle runs the enginetest.SessionHandle

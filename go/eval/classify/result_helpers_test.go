@@ -3,8 +3,8 @@ package classify
 import (
 	"testing"
 
-	"dappco.re/go"
-	"dappco.re/go/i18n"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-i18n/go"
 )
 
 func valueFromResult[T any](r core.Result) (T, error) {

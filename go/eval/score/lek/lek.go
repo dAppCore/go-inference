@@ -19,7 +19,7 @@ import (
 	"math"
 	"regexp"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // LEKScores holds the heuristic axis-set. Counts are raw pattern hits (capped

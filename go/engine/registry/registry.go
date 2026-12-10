@@ -7,7 +7,7 @@ import (
 	"slices"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Registry is the model catalogue. It wraps a Store with an alias index and the

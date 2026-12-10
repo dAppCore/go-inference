@@ -7,7 +7,7 @@ import (
 	"math"
 	"testing"
 
-	basegguf "dappco.re/go/inference/model/gguf"
+	basegguf "github.com/dappcore/go-inference/go/model/gguf"
 )
 
 func gemma4DecodeF32(b []byte) []float32 {

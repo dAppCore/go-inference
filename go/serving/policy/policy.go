@@ -46,7 +46,7 @@ import (
 	"regexp"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // MatchKind selects how a rule's value is interpreted against the output stream.

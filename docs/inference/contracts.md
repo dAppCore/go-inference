@@ -2,7 +2,7 @@
 
 # contracts.go — extension interfaces
 
-**Package**: `dappco.re/go/inference`
+**Package**: `github.com/dappcore/go-inference/go`
 **File**: `go/contracts.go`
 
 ## What this is
@@ -57,7 +57,7 @@ type AgentMemorySession      = state.Session
 type AgentMemoryForker       = state.Forker
 ```
 
-Importing `dappco.re/go/inference` gives you the memory lifecycle
+Importing `github.com/dappcore/go-inference/go` gives you the memory lifecycle
 shape without needing a separate `inference/model/state` import. The
 state package owns the real types; this file just re-exports them.
 

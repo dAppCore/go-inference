@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // bf16NaNScan counts bf16 NaNs in raw bytes and reports the first NaN's element index.

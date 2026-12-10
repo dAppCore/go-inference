@@ -35,7 +35,7 @@ import (
 	"context"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Model is the minimal contract fusion needs from a routed model: run a prompt,

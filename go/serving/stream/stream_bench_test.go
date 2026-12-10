@@ -13,9 +13,9 @@ package stream_test
 import (
 	"testing"
 
-	stream "dappco.re/go/inference/serving/stream"
+	stream "github.com/dappcore/go-inference/go/serving/stream"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Sinks defeat compiler DCE.

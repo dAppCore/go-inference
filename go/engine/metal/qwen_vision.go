@@ -7,10 +7,10 @@ package native
 import (
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/arch/Qwen/qwen35"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/arch/Qwen/qwen35"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // qwen_vision.go is the serve glue between the qwen35 factory vision tower (payload assembled by

@@ -7,8 +7,8 @@ package hip
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // RunNativeSFTLossPass runs the supervised loss half of SFT over a dataset. It

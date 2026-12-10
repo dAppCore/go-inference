@@ -5,7 +5,7 @@
 package native
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // audio_attention.go ports the gemma4 Conformer chunked relative-position attention to the no-cgo

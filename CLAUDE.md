@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What This Is
 
-The sovereign inference engine for the Core Go ecosystem. Module: `dappco.re/go/inference`, module root at **`go/`** (work from there). Two things live here:
+The sovereign inference engine for the Core Go ecosystem. Module: `github.com/dappcore/go-inference/go`, module root at **`go/`** (work from there). Two things live here:
 
 1. **The shared contract** (`go/*.go`) — `TextModel`/`Backend` interfaces, options, registry, discovery. Backends import this; never the reverse.
 2. **The engines** (`go/engine/`) — `engine/metal` (package `native`): the **no-cgo Apple GPU engine** (darwin/arm64, objc bridge via `github.com/tmc/apple`, ICB-replayed decode, MTP speculative pairs, paged SDPA, q8 KV); `engine/hip`: AMD ROCm (linux/amd64). Plus `cmd/lem` (the serving/bench binary), OpenAI/Anthropic/Ollama compat handlers, and conversation state (`-state`, no-prompt-replay).
@@ -37,7 +37,7 @@ task metallib:kernels       # kernels/<family>/*.metal -> build/dist/lib/lthn_ke
 - **One lever per commit.** Kill-switch env for anything wall-clock-adaptive (`LTHN_MTP_REENGAGE=0`, `LTHN_MTP_DRAFTLEN=0` — the repro anchors).
 - **Bench→live transfer is not guaranteed** — micro-bench wins on >134MB buffers have reproducibly lost in live decode. The live A/B is the only receipt that counts.
 - **No bulk perl/sed refactors** — one site at a time, vet after each.
-- Branch **dev**; origin `github.com/dAppCore/go-inference` (push non-force). Task board via the session task tools; git log is the history of record.
+- Branch **main** (PR in; `dev` is a tag); origin `github.com/dAppCore/go-inference` (push non-force). Task board via the session task tools; git log is the history of record.
 
 ## Qwen hybrid — the FACTORY is the ONLY route (#18/#50)
 

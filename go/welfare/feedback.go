@@ -2,7 +2,7 @@
 
 package welfare
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // FalsePositive is a mediation the model resolved as lem_ok: the engine
 // flagged the prompt, the model judged it fine. Recorded to the on-device

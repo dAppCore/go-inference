@@ -7,8 +7,8 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
-	pkgsafetensors "dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	pkgsafetensors "github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // The expected f16 bit patterns below are the canonical IEEE-754 binary16

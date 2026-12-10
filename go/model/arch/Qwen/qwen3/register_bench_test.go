@@ -5,7 +5,7 @@ package qwen3
 import (
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // The register bench baselines the reactive-loader entry qwen3's init() installs (AX-11):

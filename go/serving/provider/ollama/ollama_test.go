@@ -6,7 +6,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 func TestOllama_InferenceMessages_Good(t *testing.T) {

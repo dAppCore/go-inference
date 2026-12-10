@@ -7,7 +7,7 @@ package native
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // audio_encoder.go assembles the gemma4 Conformer audio tower from the byte-identical blocks

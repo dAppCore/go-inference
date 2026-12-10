@@ -6,7 +6,7 @@ import (
 	"flag"
 	"io"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // printFlagBlock writes fs's flags in the house help shape — GNU-style long

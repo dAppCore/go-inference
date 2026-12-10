@@ -9,9 +9,9 @@ import (
 	"strings"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	openaicompat "dappco.re/go/inference/serving/provider/openai"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	openaicompat "github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 // fakeCacheLister is a fakeTextModel that additionally implements

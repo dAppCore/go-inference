@@ -5,7 +5,7 @@ package whisper
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestLoad_Bad proves a directory with no config.json at all is refused (Load's real-checkpoint Good

@@ -1,6 +1,6 @@
 package mcp
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleNewMLSubsystem() {
 	core.Println("ok")

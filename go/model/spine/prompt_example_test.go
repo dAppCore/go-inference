@@ -5,7 +5,7 @@ package spine_test
 import (
 	"fmt"
 
-	"dappco.re/go/inference/model/spine"
+	"github.com/dappcore/go-inference/go/model/spine"
 )
 
 func ExamplePromptChunksToString() {

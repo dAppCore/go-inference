@@ -5,7 +5,7 @@ package dotsocr
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // decoder.go is Qwen2ForCausalLM ported host-side — DOTS-OCR's text decoder is an UNMODIFIED

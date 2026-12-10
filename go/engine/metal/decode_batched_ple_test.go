@@ -7,10 +7,10 @@ package native
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	g4 "dappco.re/go/inference/model/gemma4"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	g4 "github.com/dappcore/go-inference/go/model/gemma4"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // addPLETensorsBF16 mints a DENSE (bf16) per-layer-input tower for a synthetic

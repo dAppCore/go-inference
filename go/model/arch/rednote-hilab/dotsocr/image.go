@@ -9,7 +9,7 @@ import (
 	_ "image/png"  // registers the PNG decoder with image.Decode
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // image.go turns raw image bytes into the [nPatches, patchDim] pixel_values + grid_thw EncodeImage

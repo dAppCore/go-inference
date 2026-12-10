@@ -5,13 +5,13 @@ package tui
 import (
 	_ "embed"
 
-	tea "dappco.re/go/render/display/tui"
-	"dappco.re/go/render/display/tui/textarea"
-	"dappco.re/go/render/display/tui/textinput"
-	"dappco.re/go/render/display/tui/viewport"
+	tea "github.com/dappcore/go-render/go/display/tui"
+	"github.com/dappcore/go-render/go/display/tui/textarea"
+	"github.com/dappcore/go-render/go/display/tui/textinput"
+	"github.com/dappcore/go-render/go/display/tui/viewport"
 
-	core "dappco.re/go"
-	"dappco.re/go/render/engine/ctml"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-render/go/engine/ctml"
 )
 
 // workEditor keeps Work creation and editing local to the TUI. It deliberately

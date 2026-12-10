@@ -17,10 +17,10 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	rocmmodel "dappco.re/go/inference/engine/hip/model"
-	"dappco.re/go/inference/serving/provider/openai"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	rocmmodel "github.com/dappcore/go-inference/go/engine/hip/model"
+	"github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 func TestNativeContract_RocmBackendImplementsSharedPlanner_Good(t *testing.T) {

@@ -10,8 +10,8 @@ import (
 	"encoding/hex"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // CaptureState implements the shared StatefulModel metadata bundle surface.

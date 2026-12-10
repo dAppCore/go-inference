@@ -2,7 +2,7 @@
 
 package model
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleBackend shows the backend-agnostic decode contract: T input token embeddings
 // (bf16 bytes) in, T output hidden states out — the seam the reactive engine drives

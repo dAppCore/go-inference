@@ -25,9 +25,9 @@ package blockcache
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	state "dappco.re/go/inference/model/state"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	state "github.com/dappcore/go-inference/go/model/state"
 )
 
 // ExampleNew shows the zero-config constructor: an unset BlockSize falls

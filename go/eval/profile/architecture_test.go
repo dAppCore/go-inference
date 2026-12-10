@@ -5,7 +5,7 @@ package profile_test
 import (
 	"testing"
 
-	prof "dappco.re/go/inference/eval/profile"
+	prof "github.com/dappcore/go-inference/go/eval/profile"
 )
 
 func requireExactLoRATargets(t *testing.T, got, want []string) {

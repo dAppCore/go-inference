@@ -5,7 +5,7 @@ import (
 	"sync"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 	"github.com/wailsapp/wails/v3/pkg/application"
 	execabs "golang.org/x/sys/execabs"
 )

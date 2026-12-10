@@ -5,7 +5,7 @@
 package hip
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // resultValue unwraps a core.Result back into the (value, error) shape the

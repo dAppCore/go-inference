@@ -5,7 +5,7 @@ package deepseekvl2
 import (
 	"testing"
 
-	"dappco.re/go/inference/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
 )
 
 // tokens_test.go covers BuildPromptEmbeds/GreedyDecode's GUARDS hermetically (a zero-value

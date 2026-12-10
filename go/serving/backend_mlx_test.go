@@ -6,9 +6,9 @@ package serving
 
 import (
 	"context"
-	"dappco.re/go"
+	"github.com/dappcore/go"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // ---------------------------------------------------------------------------

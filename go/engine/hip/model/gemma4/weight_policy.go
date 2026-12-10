@@ -2,7 +2,7 @@
 
 package gemma4
 
-import rocmprofile "dappco.re/go/inference/engine/hip/profile"
+import rocmprofile "github.com/dappcore/go-inference/go/engine/hip/profile"
 
 // CanonicalWeightName applies the Gemma-4 architecture registry's checkpoint
 // weight-name rules. Unknown architectures pass through unchanged.

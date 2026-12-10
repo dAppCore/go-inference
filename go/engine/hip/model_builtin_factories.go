@@ -3,5 +3,5 @@
 package hip
 
 import (
-	_ "dappco.re/go/inference/engine/hip/model/builtin" // registers built-in model-profile factories
+	_ "github.com/dappcore/go-inference/go/engine/hip/model/builtin" // registers built-in model-profile factories
 )

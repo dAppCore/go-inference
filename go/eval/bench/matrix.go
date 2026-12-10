@@ -7,8 +7,8 @@ import (
 	"io"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/internal/pathx"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/internal/pathx"
 )
 
 // matrix.go is the multi-model layer over the single-model harness: a bench MATRIX is a list of

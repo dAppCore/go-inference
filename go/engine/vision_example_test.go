@@ -3,7 +3,7 @@
 package engine
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func ExampleTextModel_AcceptsImages() {

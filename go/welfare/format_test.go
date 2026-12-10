@@ -3,7 +3,7 @@
 package welfare
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestFormat_FormatMediated_Good(t *core.T) {

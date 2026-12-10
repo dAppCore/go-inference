@@ -2,7 +2,7 @@
 
 # tuning.go — local discovery and autotune contracts
 
-**Package**: `dappco.re/go/inference`
+**Package**: `github.com/dappcore/go-inference/go`
 **File**: `go/tuning.go`
 
 ## What this is

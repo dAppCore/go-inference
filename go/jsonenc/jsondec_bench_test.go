@@ -5,7 +5,7 @@ package jsonenc_test
 import (
 	"testing"
 
-	"dappco.re/go/inference/jsonenc"
+	"github.com/dappcore/go-inference/go/jsonenc"
 )
 
 // AX-11 baseline benchmarks for the jsonenc DECODER surface

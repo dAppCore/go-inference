@@ -5,12 +5,12 @@ package workspace
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/agent/gitserver"
-	"dappco.re/go/inference/agent/queue"
-	"dappco.re/go/inference/agent/work"
-	"dappco.re/go/inference/internal/pathx"
-	commandexec "dappco.re/go/process/exec"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/agent/gitserver"
+	"github.com/dappcore/go-inference/go/agent/queue"
+	"github.com/dappcore/go-inference/go/agent/work"
+	"github.com/dappcore/go-inference/go/internal/pathx"
+	commandexec "github.com/dappcore/go-process/go/exec"
 )
 
 // ChangeReview is the immutable receipt for one disposable integration attempt.

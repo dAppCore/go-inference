@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestRunTranscribeCommand_Rejects covers the flag/argument guards that return before whisper.Load is

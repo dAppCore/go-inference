@@ -2,7 +2,7 @@
 
 package bloom
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleConfig_Arch() {
 	cfg := Config{HiddenSize: 1024, NumHiddenLayers: 1, NumAttentionHeads: 16, VocabSize: 8}

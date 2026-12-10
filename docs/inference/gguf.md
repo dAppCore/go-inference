@@ -2,12 +2,12 @@
 
 # gguf.go — GGUF metadata reader
 
-**Package**: `dappco.re/go/inference`
+**Package**: `github.com/dappcore/go-inference/go`
 **File**: `go/gguf.go`
 
 ## What this is
 
-The discovery-side GGUF (llama.cpp model format) metadata mapping. `ReadGGUFInfo` reads the header + a *subset* of the key-value section without loading tensors — same intent as the safetensors path in `discover.go`. The wire parsing itself is delegated to the sibling `dappco.re/go/inference/model/gguf` package (`gguf.ResolveFile`, `gguf.MetadataSubset`); this file owns only the narrow `GGUFInfo` field mapping and the fixed `general.file_type` → quantisation table.
+The discovery-side GGUF (llama.cpp model format) metadata mapping. `ReadGGUFInfo` reads the header + a *subset* of the key-value section without loading tensors — same intent as the safetensors path in `discover.go`. The wire parsing itself is delegated to the sibling `github.com/dappcore/go-inference/go/model/gguf` package (`gguf.ResolveFile`, `gguf.MetadataSubset`); this file owns only the narrow `GGUFInfo` field mapping and the fixed `general.file_type` → quantisation table.
 
 ## GGUFInfo
 

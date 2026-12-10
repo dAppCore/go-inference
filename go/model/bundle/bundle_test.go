@@ -6,10 +6,10 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/kv"
-	state "dappco.re/go/inference/model/state"
-	"dappco.re/go/inference/train/lora"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/kv"
+	state "github.com/dappcore/go-inference/go/model/state"
+	"github.com/dappcore/go-inference/go/train/lora"
 )
 
 func bundleTestSnapshot() *kv.Snapshot {

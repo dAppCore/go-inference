@@ -5,7 +5,7 @@ package dataset_test
 import (
 	"fmt"
 
-	"dappco.re/go/inference/train/dataset"
+	"github.com/dappcore/go-inference/go/train/dataset"
 )
 
 // ExampleBatchConfig shows the generic batch shape a driver's tokenizer

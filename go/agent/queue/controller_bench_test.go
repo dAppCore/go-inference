@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/agent/work"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/agent/work"
 )
 
 var controllerDecisionBenchmarkSink core.Result

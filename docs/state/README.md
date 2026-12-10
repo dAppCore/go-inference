@@ -2,7 +2,7 @@
 
 # state/ — durable model-state contracts
 
-**Package**: `dappco.re/go/inference/model/state`
+**Package**: `github.com/dappcore/go-inference/go/model/state`
 
 ## What this package owns
 
@@ -14,7 +14,7 @@ and DTOs; no runtime code. The in-repo engines (`engine/metal`,
 `serving/` and `cli/` use them. (go-mlx / go-rocm are retired; their
 proven state code lives here now.)
 
-This package was hoisted out of the root `dappco.re/go/inference` package
+This package was hoisted out of the root `github.com/dappcore/go-inference/go` package
 so the wire shapes for state — `Bundle`, `Ref`, `Wake/Sleep/Fork` — could
 be imported without dragging in the full backend-registry surface. The
 parent `inference` package re-exports the most common types as aliases
@@ -101,7 +101,7 @@ Three forces pushed it out of `inference`:
 2. **Cross-package re-use.** `serving/` wants to serialise bundles
    over HTTP without importing the full backend surface. A UI wants to
    display bundle indexes without linking a GPU engine. Both can now
-   `import "dappco.re/go/inference/model/state"` and get just the
+   `import "github.com/dappcore/go-inference/go/model/state"` and get just the
    shapes.
 
 3. **Lifecycle clarity.** Wake/Sleep/Fork are a small focused

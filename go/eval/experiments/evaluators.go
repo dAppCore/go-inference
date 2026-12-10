@@ -2,7 +2,7 @@
 
 package experiments
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // defaultReferenceField is the example reference key the heuristic evaluators
 // read when no other field is named at construction — the same "answer" slot the

@@ -9,7 +9,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // fakeModel is a deterministic stand-in for a routed model (RFC §6.9: the panel

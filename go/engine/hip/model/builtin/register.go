@@ -5,9 +5,9 @@
 package builtin
 
 import (
-	"dappco.re/go/inference/engine/hip/model"
-	"dappco.re/go/inference/engine/hip/model/architecture"
-	_ "dappco.re/go/inference/engine/hip/model/gemma4" // registers Gemma-4 before the generic fallback
+	"github.com/dappcore/go-inference/go/engine/hip/model"
+	"github.com/dappcore/go-inference/go/engine/hip/model/architecture"
+	_ "github.com/dappcore/go-inference/go/engine/hip/model/gemma4" // registers Gemma-4 before the generic fallback
 )
 
 func init() {

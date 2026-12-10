@@ -7,15 +7,15 @@ import (
 	"flag"
 	"io"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/train/tune"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/train/tune"
 )
 
 // runTuneCommand parses the tune flags and hands them to tune.RunTune. Thin:
 // flag parsing + one library call + exit mapping. The tune business logic
 // (drafter detection, block sweep, profile persistence) lives in
-// dappco.re/go/inference/train/tune — the MTP block sweep runs when the
+// github.com/dappcore/go-inference/go/train/tune — the MTP block sweep runs when the
 // registered engine backend exposes inference.SpeculativePairBackend (the
 // metal engine does, by delegating to its existing pair-loading machinery);
 // a build with no such backend registered reports that honestly rather than

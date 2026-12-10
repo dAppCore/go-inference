@@ -3,8 +3,8 @@
 package autoround_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/quant/autoround"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/quant/autoround"
 )
 
 // ExampleCalibrationConfigFromProfile expands a profile into the calibration

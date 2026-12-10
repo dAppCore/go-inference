@@ -5,7 +5,7 @@ package dflash
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // zlab.go is the host-f32 reference forward for the z-lab-native DFlash drafter

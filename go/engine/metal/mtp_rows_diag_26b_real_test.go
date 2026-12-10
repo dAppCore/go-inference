@@ -7,7 +7,7 @@ package native
 import (
 	"testing"
 
-	"dappco.re/go/inference/internal/enginegate"
+	"github.com/dappcore/go-inference/go/internal/enginegate"
 )
 
 // mtp_rows_diag_26b_real_test.go — the #53 receipt this diagnostic exists to produce. Two live

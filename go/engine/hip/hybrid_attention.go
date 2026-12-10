@@ -4,7 +4,7 @@
 
 package hip
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 const (
 	// HybridAttentionLinear identifies cacheless linear-attention layers.

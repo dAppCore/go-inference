@@ -9,10 +9,10 @@ import (
 	"sync"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval/datapipe"
-	"dappco.re/go/inference/serving"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/datapipe"
+	"github.com/dappcore/go-inference/go/serving"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 func requireResultOK(t testing.TB, r core.Result) {

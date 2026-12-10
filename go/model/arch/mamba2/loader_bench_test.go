@@ -5,7 +5,7 @@ package mamba2
 import (
 	"testing"
 
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // The tensorF32 bench baselines the per-weight widening at load (AX-11): each bf16 checkpoint

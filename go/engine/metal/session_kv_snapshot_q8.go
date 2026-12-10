@@ -9,8 +9,8 @@ import (
 	"math"
 	"unsafe"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/kv"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/kv"
 	"github.com/tmc/apple/metal"
 )
 

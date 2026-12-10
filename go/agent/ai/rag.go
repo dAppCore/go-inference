@@ -10,7 +10,7 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"dappco.re/go"
+	"github.com/dappcore/go"
 	rag "dappco.re/go/rag"
 )
 

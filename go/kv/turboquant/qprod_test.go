@@ -7,7 +7,7 @@ import (
 	"math/rand/v2"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestEncodeQProd_Good round-trips a simple row and checks the

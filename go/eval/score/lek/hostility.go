@@ -14,7 +14,7 @@ package lek
 //	h := lek.Hostility("you absolute MORON, shut up!!!")
 //	if h.Score > 0.7 { /* sustained-hostility gate territory */ }
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // HostilityInfo is the directed-anger read for a single text.
 type HostilityInfo struct {

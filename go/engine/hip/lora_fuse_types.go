@@ -2,7 +2,7 @@
 
 package hip
 
-import "dappco.re/go/inference"
+import "github.com/dappcore/go-inference/go"
 
 const LoRAFuseProvenanceFile = "adapter_provenance.json"
 

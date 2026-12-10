@@ -5,7 +5,7 @@ package hip
 import (
 	"context"
 
-	rocmmodel "dappco.re/go/inference/engine/hip/model"
+	rocmmodel "github.com/dappcore/go-inference/go/engine/hip/model"
 )
 
 // ROCmCacheProfileReporter exposes the live runtime cache profile used by

@@ -2,7 +2,7 @@
 
 package lek
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // DetectSycophancy scans text for sycophancy patterns across four tiers.
 //

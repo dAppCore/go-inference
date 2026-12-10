@@ -2,7 +2,7 @@
 
 package whisper
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleEncodeAudio() {
 	tensors, cfg := tinyWhisperTensors()

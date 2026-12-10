@@ -7,8 +7,8 @@ import (
 	"context"
 	"time"
 
-	core "dappco.re/go"
-	processapi "dappco.re/go/process/pkg/api"
+	core "github.com/dappcore/go"
+	processapi "github.com/dappcore/go-process/go/pkg/api"
 )
 
 // Options configures the private Soft Serve data and listener boundary.
