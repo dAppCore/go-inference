@@ -9,7 +9,7 @@ import (
 	"testing"
 	"unsafe"
 
-	coreio "dappco.re/go/io"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // TestSafetensorsMmap_LoadMmap_Good round-trips a synthetic checkpoint through Encode → file →

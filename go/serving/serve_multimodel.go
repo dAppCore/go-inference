@@ -36,10 +36,10 @@ import (
 	"sync"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	openai "dappco.re/go/inference/serving/provider/openai"
-	"dappco.re/go/inference/serving/scheduler"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	openai "github.com/dappcore/go-inference/go/serving/provider/openai"
+	"github.com/dappcore/go-inference/go/serving/scheduler"
 )
 
 // ModelSpec declares one model in the multi-model registry.

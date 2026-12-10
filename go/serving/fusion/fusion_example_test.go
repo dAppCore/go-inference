@@ -5,7 +5,7 @@ package fusion
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleRun demonstrates a fusion deliberation (RFC.md §6.9): a panel of

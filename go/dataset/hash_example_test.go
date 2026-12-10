@@ -3,8 +3,8 @@
 package dataset_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/dataset"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/dataset"
 )
 
 // ExampleContentHash computes the canonicalised content hash used for

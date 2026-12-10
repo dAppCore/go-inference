@@ -5,7 +5,7 @@ package gemma4
 import (
 	"testing"
 
-	"dappco.re/go/inference/model/mtp"
+	"github.com/dappcore/go-inference/go/model/mtp"
 )
 
 // realisticAssistantTextConfigJSON is a small but shape-faithful drafter text_config: a

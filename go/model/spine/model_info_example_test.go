@@ -5,8 +5,8 @@ package spine_test
 import (
 	"fmt"
 
-	"dappco.re/go/inference/model/spine"
-	"dappco.re/go/inference/train/lora"
+	"github.com/dappcore/go-inference/go/model/spine"
+	"github.com/dappcore/go-inference/go/train/lora"
 )
 
 func ExampleModelInfoToBundle() {

@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // mixedCorpus is a realistic training JSONL blend across the six shapes LoadJSONL

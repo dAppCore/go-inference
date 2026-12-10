@@ -6,7 +6,7 @@ import (
 	"bytes"
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleRunTune demonstrates the tune plan for a target with an active MTP

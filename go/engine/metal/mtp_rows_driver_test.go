@@ -9,10 +9,10 @@ import (
 	"testing"
 	"unsafe"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	g4 "dappco.re/go/inference/model/gemma4"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	g4 "github.com/dappcore/go-inference/go/model/gemma4"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // mtp_rows_driver_test.go — the #53 WIRING acceptance pin: verifyAssistantDraftHiddens (the

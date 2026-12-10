@@ -11,10 +11,10 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/serving/compat"
-	openai "dappco.re/go/inference/serving/provider/openai"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/serving/compat"
+	openai "github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 // freeListenAddr returns a "127.0.0.1:port" address that is free at the

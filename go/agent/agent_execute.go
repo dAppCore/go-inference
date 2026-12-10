@@ -8,9 +8,9 @@ import (
 	"strconv"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval/datapipe"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/datapipe"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // checkpointNumRe extracts the numeric component of a checkpoint dir/file

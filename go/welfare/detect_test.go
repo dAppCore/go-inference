@@ -3,8 +3,8 @@
 package welfare
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/welfare/slurs"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/welfare/slurs"
 )
 
 // fakeHostility stands in for the engine's /v1/score in tests: any text

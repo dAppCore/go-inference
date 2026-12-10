@@ -7,10 +7,10 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/serving/provider/openai"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 // newTestServer creates an httptest.Server that responds with the given content.

@@ -7,7 +7,7 @@ import (
 	"slices"
 	"sync"
 
-	rocmmodel "dappco.re/go/inference/engine/hip/model"
+	rocmmodel "github.com/dappcore/go-inference/go/engine/hip/model"
 )
 
 // ROCmRuntimeGateID names a live ROCm runtime fast-path gate. The identifiers

@@ -7,8 +7,8 @@ package native
 import (
 	"math"
 
-	core "dappco.re/go"
-	zlabdflash "dappco.re/go/inference/model/arch/z-lab/dflash"
+	core "github.com/dappcore/go"
+	zlabdflash "github.com/dappcore/go-inference/go/model/arch/z-lab/dflash"
 )
 
 // dflash_zlab.go is the engine's block forward for the REAL z-lab DFlash

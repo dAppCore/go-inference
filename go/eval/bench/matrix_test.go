@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // matrix_test.go proves the matrix layer without any engine: config parse + validation, model-ref

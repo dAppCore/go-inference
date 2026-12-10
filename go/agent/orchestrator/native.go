@@ -7,9 +7,9 @@ import (
 	"sync"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/agent/provider"
-	coreprocess "dappco.re/go/process"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/agent/provider"
+	coreprocess "github.com/dappcore/go-process/go"
 )
 
 // Process is one owned native provider process group.

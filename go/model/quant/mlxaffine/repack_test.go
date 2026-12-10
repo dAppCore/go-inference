@@ -5,7 +5,7 @@ package mlxaffine_test
 import (
 	"testing"
 
-	"dappco.re/go/inference/model/quant/mlxaffine"
+	"github.com/dappcore/go-inference/go/model/quant/mlxaffine"
 )
 
 // b1HostDequant is the reference the repack is gated against: the b1 pack read straight

@@ -14,8 +14,8 @@
 package openai
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/jsonenc"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/jsonenc"
 )
 
 // parseJSONStringList walks data as either a JSON string (e.g.

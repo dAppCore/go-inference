@@ -1,6 +1,6 @@
 package gguf
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleFileTypeName() { core.Println(FileTypeName(15)) /* Output: Q4_K_M */ }
 func ExampleReadMetadata() {

@@ -14,7 +14,7 @@
 //	usage := modality.Counts(msg.Parts)              // tally for §6.6
 package modality
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // Modality is one selectable output type from the request's modalities field
 // (§6.12). The wire form is the lower-case string; use ParseModality to read

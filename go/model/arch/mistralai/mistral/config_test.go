@@ -5,9 +5,9 @@ package mistral_test
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/arch/mistralai/mistral"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/arch/mistralai/mistral"
 )
 
 // the real Ministral-3-3B-Base-2512 config shape: the multimodal wrapper (text arch nested

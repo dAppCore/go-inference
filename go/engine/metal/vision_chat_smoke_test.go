@@ -14,8 +14,8 @@ import (
 	"strings"
 	"testing"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/tokenizer"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
 )
 
 // vision_chat_smoke_test.go is THE receipt for the engine vision bridge (#274): a

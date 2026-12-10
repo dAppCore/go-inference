@@ -12,8 +12,8 @@ import (
 	"testing"
 	"unsafe"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestGemma4CrossEngineLayerDump writes the Metal half of the #52 cross-engine

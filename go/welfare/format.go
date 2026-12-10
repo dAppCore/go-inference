@@ -3,7 +3,7 @@
 package welfare
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // format.go — the mediator-output formatting pass (#376 follow-up). The

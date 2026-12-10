@@ -6,9 +6,9 @@ import (
 	"context"
 	"fmt"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/train"
-	"dappco.re/go/inference/train/dataset"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/train"
+	"github.com/dappcore/go-inference/go/train/dataset"
 )
 
 // ExampleRunSSD shows the native SSD sampling loop: sample every prompt from

@@ -5,8 +5,8 @@
 package openai
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/jsonenc"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/jsonenc"
 )
 
 const DefaultChatCompletionsPath = "/v1/chat/completions"

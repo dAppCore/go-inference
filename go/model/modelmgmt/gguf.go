@@ -7,11 +7,11 @@ import (
 	"slices"
 	"strconv"
 
-	"dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/eval/profile"
-	"dappco.re/go/inference/model/gguf"
-	coreio "dappco.re/go/io"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/eval/profile"
+	"github.com/dappcore/go-inference/go/model/gguf"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // GGUFInfo re-exports inference.GGUFInfo so ml consumers can inspect GGUF

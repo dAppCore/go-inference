@@ -6,15 +6,15 @@ import (
 	"context"
 	"iter"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/parser"
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/kv/blockcache"
-	"dappco.re/go/inference/model/bundle"
-	"dappco.re/go/inference/model/spine"
-	state "dappco.re/go/inference/model/state"
-	"dappco.re/go/inference/model/state/agent"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/parser"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/kv/blockcache"
+	"github.com/dappcore/go-inference/go/model/bundle"
+	"github.com/dappcore/go-inference/go/model/spine"
+	state "github.com/dappcore/go-inference/go/model/state"
+	"github.com/dappcore/go-inference/go/model/state/agent"
 )
 
 // Constant validation errors hoisted to package vars — each previously

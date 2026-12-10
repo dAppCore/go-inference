@@ -5,8 +5,8 @@
 package hip
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 func hipGemma4Q4ResolveGenerateContext(model *hipLoadedModel, promptTokens []int32, generate inference.GenerateConfig) (inference.GenerateConfig, error) {

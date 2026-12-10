@@ -8,8 +8,8 @@ import (
 	"context"
 	"strconv"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // RunNativeDistillationLossPass runs the teacher/student KL-loss half of

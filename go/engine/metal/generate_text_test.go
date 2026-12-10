@@ -8,9 +8,9 @@ import (
 	"os"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/tokenizer"
-	g4 "dappco.re/go/inference/model/gemma4"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	g4 "github.com/dappcore/go-inference/go/model/gemma4"
 )
 
 // a tiny BPE tokenizer (max id 101 via the specials) — Encode/Decode work, no model load.

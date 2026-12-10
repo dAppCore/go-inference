@@ -9,9 +9,9 @@ import (
 	"strconv"
 	"strings"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	rocmmodel "dappco.re/go/inference/engine/hip/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	rocmmodel "github.com/dappcore/go-inference/go/engine/hip/model"
 )
 
 // ROCmPromptCacheEntry is ROCm's portable runtime-author prompt-cache entry.

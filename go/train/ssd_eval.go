@@ -6,8 +6,8 @@ import (
 	"context"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // ssd_eval.go: the native SSD code-benchmark harness (sample candidate

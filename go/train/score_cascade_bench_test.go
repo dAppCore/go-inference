@@ -9,7 +9,7 @@ package train
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // benchScoreRecords is a real-shaped scored eval pass: eight probe generations

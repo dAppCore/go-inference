@@ -2,7 +2,7 @@
 
 package whisper
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleDecodeWAV16Mono() {
 	raw := buildWAV(1, 16000, 16, int16LEBytes([]int16{0, 16384, -16384}))

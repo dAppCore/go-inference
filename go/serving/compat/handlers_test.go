@@ -10,10 +10,10 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	ollamacompat "dappco.re/go/inference/serving/provider/ollama"
-	openaicompat "dappco.re/go/inference/serving/provider/openai"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	ollamacompat "github.com/dappcore/go-inference/go/serving/provider/ollama"
+	openaicompat "github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 // fakeTextModel is a deterministic inference.TextModel stand-in for driving the

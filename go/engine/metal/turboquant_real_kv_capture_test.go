@@ -7,11 +7,11 @@ package native
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/tokenizer"
-	"dappco.re/go/inference/internal/enginegate"
-	"dappco.re/go/inference/kv/turboquant"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/internal/enginegate"
+	"github.com/dappcore/go-inference/go/kv/turboquant"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // turboquant_real_kv_capture_test.go is RFC #41 slice S3's live capture

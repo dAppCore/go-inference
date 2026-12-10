@@ -10,10 +10,10 @@ import (
 	"sync/atomic"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/kv/budget"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/kv/budget"
+	"github.com/dappcore/go-inference/go/model"
 	"github.com/tmc/apple/metal"
 )
 

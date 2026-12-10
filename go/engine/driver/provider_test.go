@@ -9,9 +9,9 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	coreprovider "dappco.re/go/api/pkg/provider"
-	"dappco.re/go/inference/internal/testenv"
+	core "github.com/dappcore/go"
+	coreprovider "github.com/dappcore/api/go/pkg/provider"
+	"github.com/dappcore/go-inference/go/internal/testenv"
 	"github.com/gin-gonic/gin"
 )
 

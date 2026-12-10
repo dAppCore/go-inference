@@ -5,7 +5,7 @@ package api_test
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func mustJSONUnmarshalBytes(t testing.TB, data []byte, out any) {

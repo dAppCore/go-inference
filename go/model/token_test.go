@@ -6,7 +6,7 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // f32ToBF16Bytes writes v as the two bf16 bytes the seam uses (the high 16 bits

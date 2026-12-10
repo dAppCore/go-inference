@@ -11,11 +11,11 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/tokenizer"
-	"dappco.re/go/inference/engine"
-	"dappco.re/go/inference/model/mtp"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/engine"
+	"github.com/dappcore/go-inference/go/model/mtp"
 )
 
 func speculativeTestTokenizer(t *testing.T) *tokenizer.Tokenizer {

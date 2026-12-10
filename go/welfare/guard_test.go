@@ -5,8 +5,8 @@ package welfare
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/welfare/slurs"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/welfare/slurs"
 )
 
 func TestGuard_Service_Guard_Good(t *core.T) {

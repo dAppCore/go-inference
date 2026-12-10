@@ -9,7 +9,7 @@ import (
 	_ "image/png"  // register the PNG decoder with image.Decode
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // vision.go is the qwen35 family's vision-tower PAYLOAD: the loaded weight set + derived geometry a

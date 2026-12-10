@@ -3,7 +3,7 @@
 package structured
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleParse demonstrates coercing a model's raw JSON response into a

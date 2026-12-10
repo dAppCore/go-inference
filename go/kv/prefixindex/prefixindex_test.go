@@ -6,7 +6,7 @@ import (
 	"sync"
 	"testing"
 
-	"dappco.re/go/inference/kv/prefixindex"
+	"github.com/dappcore/go-inference/go/kv/prefixindex"
 )
 
 // sysPrefix is a synthetic shared system-prompt token run; userA/userB are the

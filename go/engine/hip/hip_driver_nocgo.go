@@ -8,7 +8,7 @@ import (
 	"runtime"
 	"unsafe"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 type unavailableHIPDriver struct{}

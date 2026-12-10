@@ -6,8 +6,8 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // TestGemma3_Config_Arch_Good verifies the gemma3 config→Arch derivation against the specifics confirmed

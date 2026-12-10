@@ -22,13 +22,13 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/generate"
-	"dappco.re/go/inference/internal/enginegate"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/generate"
+	"github.com/dappcore/go-inference/go/internal/enginegate"
 
-	_ "dappco.re/go/inference/engine/metal"  // registers the "metal" backend via init()
-	_ "dappco.re/go/inference/model/builtin" // registers the built-in arches
+	_ "github.com/dappcore/go-inference/go/engine/metal"  // registers the "metal" backend via init()
+	_ "github.com/dappcore/go-inference/go/model/builtin" // registers the built-in arches
 )
 
 // requireMetalReady skips unless the metal backend is registered AND available —

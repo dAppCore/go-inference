@@ -6,7 +6,7 @@ import (
 	"regexp"
 	"strings"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // ChatTemplate is the chat dialect a loaded checkpoint was tuned on, described

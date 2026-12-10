@@ -4,8 +4,8 @@ import (
 	"io"
 	"time"
 
-	"dappco.re/go"
-	"dappco.re/go/store"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-store/go"
 )
 
 // PushMetrics queries golden_set stats from DuckDB and writes them to InfluxDB

@@ -5,8 +5,8 @@ package dflash_test
 import (
 	"fmt"
 
-	"dappco.re/go/inference/decode/dflash"
-	"dappco.re/go/inference/decode/specctl"
+	"github.com/dappcore/go-inference/go/decode/dflash"
+	"github.com/dappcore/go-inference/go/decode/specctl"
 )
 
 // ExampleParseConfig recognises a real DFlash speculator checkpoint by its

@@ -8,8 +8,8 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
-	state "dappco.re/go/inference/model/state"
+	core "github.com/dappcore/go"
+	state "github.com/dappcore/go-inference/go/model/state"
 )
 
 // TestSnapshotEncode_Snapshot_Save_Good writes a snapshot to a path with the

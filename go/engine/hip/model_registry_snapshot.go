@@ -6,9 +6,9 @@ import (
 	"strconv"
 	"strings"
 
-	core "dappco.re/go"
-	rocmmodel "dappco.re/go/inference/engine/hip/model"
-	rocmscheme "dappco.re/go/inference/engine/hip/scheme"
+	core "github.com/dappcore/go"
+	rocmmodel "github.com/dappcore/go-inference/go/engine/hip/model"
+	rocmscheme "github.com/dappcore/go-inference/go/engine/hip/scheme"
 )
 
 // ROCmModelRegistrySnapshot is the public, copy-safe registry view exposed to

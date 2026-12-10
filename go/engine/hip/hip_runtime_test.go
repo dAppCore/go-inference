@@ -12,8 +12,8 @@ import (
 	"testing"
 	"unsafe"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 func TestHIPRuntime_ApplyChatTemplateUsesQwenChatML_Good(t *testing.T) {

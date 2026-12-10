@@ -24,8 +24,8 @@ import (
 	"iter"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // errBaseModel reports a persistent error via Err(). Used to bench

@@ -6,7 +6,7 @@ import (
 	"encoding/binary"
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // hipDecodeWAVMono16k converts 16-bit PCM RIFF/WAVE input to the mono 16 kHz

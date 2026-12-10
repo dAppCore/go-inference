@@ -10,7 +10,7 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestHIPDiffusionSampleLaunchArgs_Binary_Good(t *testing.T) {

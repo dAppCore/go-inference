@@ -5,7 +5,7 @@ package gguf
 import (
 	"fmt"
 
-	basegguf "dappco.re/go/inference/model/gguf"
+	basegguf "github.com/dappcore/go-inference/go/model/gguf"
 )
 
 // Example shows the q4_k_m policy bumping ffn_down to Q6_K on a use_more_bits

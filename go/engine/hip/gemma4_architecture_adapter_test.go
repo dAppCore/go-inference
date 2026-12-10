@@ -7,10 +7,10 @@ package hip
 import (
 	"testing"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine/hip/internal/gguf"
-	"dappco.re/go/inference/model"
-	_ "dappco.re/go/inference/model/gemma4"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine/hip/internal/gguf"
+	"github.com/dappcore/go-inference/go/model"
+	_ "github.com/dappcore/go-inference/go/model/gemma4"
 )
 
 func TestResolveGemma4ArchitectureDeclaration_Good(t *testing.T) {

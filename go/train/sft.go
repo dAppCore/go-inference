@@ -25,11 +25,11 @@ import (
 	"context"
 	"strings"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine"
-	"dappco.re/go/inference/eval"
-	"dappco.re/go/inference/train/dataset"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine"
+	"github.com/dappcore/go-inference/go/eval"
+	"github.com/dappcore/go-inference/go/train/dataset"
 )
 
 // SFTConfig configures native supervised LoRA fine-tuning. It embeds the shared

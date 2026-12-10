@@ -17,11 +17,11 @@ import (
 	"strings"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	inferdecode "dappco.re/go/inference/decode"
-	"dappco.re/go/inference/engine/hip/internal/gguf"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	inferdecode "github.com/dappcore/go-inference/go/decode"
+	"github.com/dappcore/go-inference/go/engine/hip/internal/gguf"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 func TestHIPHardwareAvailabilitySmoke_Good(t *testing.T) {

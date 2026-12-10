@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // train_trainer_mask_test.go gates the LossMask half of the engine.Trainer contract (#39): the metal

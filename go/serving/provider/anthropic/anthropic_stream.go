@@ -3,7 +3,7 @@
 package anthropic
 
 import (
-	"dappco.re/go/inference/jsonenc"
+	"github.com/dappcore/go-inference/go/jsonenc"
 )
 
 // Anthropic Messages streaming events — the SSE `data:` payloads a streaming

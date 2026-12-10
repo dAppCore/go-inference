@@ -5,8 +5,8 @@ package gemma4
 import (
 	"maps"
 
-	"dappco.re/go/inference/eval/profile"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/eval/profile"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 func canonicalTextWeights(architecture string, raw map[string]safetensors.Tensor) map[string]safetensors.Tensor {

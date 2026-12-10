@@ -7,7 +7,7 @@ import (
 	"context"
 	stdio "io"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 var ErrChunkNotFound = core.NewError("state chunk not found")

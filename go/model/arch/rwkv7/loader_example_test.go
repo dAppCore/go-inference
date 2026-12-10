@@ -2,7 +2,7 @@
 
 package rwkv7
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleLoadRWKV7Model() {
 	ts := mkCheckpoint(2, 4, 3, 8, 16, 2, 2, 2, 2, 32, 2)

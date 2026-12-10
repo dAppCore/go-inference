@@ -3,8 +3,8 @@
 package probe_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval/probe"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/probe"
 )
 
 // ExampleNewBus builds a fanout bus over a recorder and emits one event,

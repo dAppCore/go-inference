@@ -4,7 +4,7 @@
 
 package gguf
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func mmapGGUFFile(path string) ([]byte, func() error, error) {
 	read := core.ReadFile(path)

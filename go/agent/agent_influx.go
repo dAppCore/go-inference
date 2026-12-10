@@ -6,11 +6,11 @@ import (
 	"slices"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval/datapipe"
-	"dappco.re/go/inference/eval/score"
-	coreio "dappco.re/go/io"
-	"dappco.re/go/store"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/datapipe"
+	"github.com/dappcore/go-inference/go/eval/score"
+	coreio "github.com/dappcore/go-io/go"
+	"github.com/dappcore/go-store/go"
 )
 
 // bufferEntry is a JSONL-buffered result for when InfluxDB is down.

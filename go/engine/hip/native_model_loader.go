@@ -4,7 +4,7 @@
 
 package hip
 
-import "dappco.re/go/inference/engine/hip/internal/registry"
+import "github.com/dappcore/go-inference/go/engine/hip/internal/registry"
 
 type rocmNativeModelLoadFunc func(*hipRuntime, string, nativeLoadConfig) (nativeModel, error)
 

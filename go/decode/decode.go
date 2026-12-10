@@ -22,7 +22,7 @@ import (
 	"context"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Token is one element of a generation sequence — ID plus an optional

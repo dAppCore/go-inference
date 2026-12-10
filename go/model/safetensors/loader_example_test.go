@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // ExampleParse decodes an in-memory safetensors blob (the 8-byte little-endian

@@ -8,8 +8,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	core "dappco.re/go"
-	coreprocess "dappco.re/go/process"
+	core "github.com/dappcore/go"
+	coreprocess "github.com/dappcore/go-process/go"
 	"github.com/gin-gonic/gin"
 )
 

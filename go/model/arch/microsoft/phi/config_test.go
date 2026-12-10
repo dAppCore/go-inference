@@ -5,7 +5,7 @@ package phi
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Fixtures are verbatim configs from:

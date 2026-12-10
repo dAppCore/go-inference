@@ -20,7 +20,7 @@
 //	events := stream.FromTokens(tokens, usage)
 package stream
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // Kind names an event in the streaming taxonomy (§6.5). The string values are
 // the stable wire keys — a remote SSE stream emits them and the assembler keys

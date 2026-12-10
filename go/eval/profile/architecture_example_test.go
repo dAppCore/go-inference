@@ -14,7 +14,7 @@ package profile_test
 import (
 	"fmt"
 
-	prof "dappco.re/go/inference/eval/profile"
+	prof "github.com/dappcore/go-inference/go/eval/profile"
 )
 
 // NormalizeArchitecture canonicalises a model_type identifier to the stable id

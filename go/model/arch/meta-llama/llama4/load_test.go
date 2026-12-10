@@ -6,11 +6,11 @@ import (
 	"bytes"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/arch/meta-llama/llama4"
-	"dappco.re/go/inference/model/safetensors"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/arch/meta-llama/llama4"
+	"github.com/dappcore/go-inference/go/model/safetensors"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // tinyLlama4Config mirrors TestTinyLlama4TextForwardAndGenerate_Good's inline config

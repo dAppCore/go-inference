@@ -15,10 +15,10 @@
 // shape the CLI plugs into, exactly as go/agent/orchestrator does for the
 // agent orchestration store.
 //
-// Reused seams (never rebuilt here): [dappco.re/go/inference/eval/score/lek]
-// for heuristic scoring (ScorePair), [dappco.re/go/inference/welfare] for
+// Reused seams (never rebuilt here): [github.com/dappcore/go-inference/go/eval/score/lek]
+// for heuristic scoring (ScorePair), [github.com/dappcore/go-inference/go/welfare] for
 // the ingest-door hostility/slur screen, and the CaptureRow JSONL wire
-// shape from dappco.re/go/inference/train (mirrored by field name here,
+// shape from github.com/dappcore/go-inference/go/train (mirrored by field name here,
 // not imported, so this package never pulls in train's engine
 // dependencies).
 //

@@ -5,8 +5,8 @@
 package native
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/engine"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/engine"
 )
 
 // generation_config.go reads the checkpoint's declared generation defaults —

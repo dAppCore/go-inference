@@ -2,7 +2,7 @@
 
 package model
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleTransformerConfig shows the neutral transformer core every architecture's config
 // embeds: its JSON tags parse the shared HF config.json fields once, so every arch's

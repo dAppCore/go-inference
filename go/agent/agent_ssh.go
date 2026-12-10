@@ -5,9 +5,9 @@ import (
 	"strconv"
 	"time"
 
-	core "dappco.re/go"
-	coreio "dappco.re/go/io"
-	goexec "dappco.re/go/process/exec"
+	core "github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
+	goexec "github.com/dappcore/go-process/go/exec"
 )
 
 // RemoteTransport abstracts remote command execution and file transfer.

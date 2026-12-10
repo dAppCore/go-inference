@@ -10,7 +10,7 @@ import (
 	"net/http"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ChatMessage is a single message in a conversation.

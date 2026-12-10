@@ -17,11 +17,11 @@ import (
 	"io"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model/arch/openai/whisper"
-	adminpkg "dappco.re/go/inference/serving/admin"
-	"dappco.re/go/inference/serving/policy"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model/arch/openai/whisper"
+	adminpkg "github.com/dappcore/go-inference/go/serving/admin"
+	"github.com/dappcore/go-inference/go/serving/policy"
 )
 
 // detectAndLoadWhisper reports whether modelPath is a Whisper checkpoint and, when it is, loads it fully

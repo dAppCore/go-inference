@@ -5,8 +5,8 @@ package kv_test
 import (
 	"fmt"
 
-	"dappco.re/go/inference/engine/scheme"
-	"dappco.re/go/inference/kv"
+	"github.com/dappcore/go-inference/go/engine/scheme"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 // A KV data format plugs in through the scheme registry: resolve the layer's

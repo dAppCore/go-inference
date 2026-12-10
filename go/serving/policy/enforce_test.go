@@ -7,7 +7,7 @@ import (
 	"math/rand"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // runChunksMediated drives a mediating Enforcer (grade G2) over chunks and

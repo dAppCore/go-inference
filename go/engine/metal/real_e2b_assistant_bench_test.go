@@ -8,9 +8,9 @@ import (
 	"runtime/debug"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/tokenizer"
-	"dappco.re/go/inference/internal/enginegate"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/internal/enginegate"
 )
 
 const (

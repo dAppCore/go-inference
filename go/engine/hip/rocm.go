@@ -16,8 +16,8 @@
 // # Quick Start
 //
 //	import (
-//	    "dappco.re/go/inference"
-//	    _ "dappco.re/go/inference/engine/hip" // auto-registers ROCm backend
+//	    "github.com/dappcore/go-inference/go"
+//	    _ "github.com/dappcore/go-inference/go/engine/hip" // auto-registers ROCm backend
 //	)
 //
 //	m, err := inference.LoadModel("/path/to/model.gguf")
@@ -34,7 +34,7 @@
 package hip
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // VRAMInfo reports GPU video memory usage in bytes.

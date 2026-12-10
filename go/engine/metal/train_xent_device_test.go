@@ -8,7 +8,7 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestCrossEntropyBackwardF32Device is the #390 correctness receipt: the fused GPU softmax-xent

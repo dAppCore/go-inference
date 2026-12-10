@@ -3,8 +3,8 @@
 package kv
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/engine/scheme"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/engine/scheme"
 )
 
 // KV data providers — the scheme-registry wiring for per-layer cache formats

@@ -5,7 +5,7 @@ package model
 import (
 	"testing"
 
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // TestInfer_WeightAny_Good covers the ordinary case: the first present name in the list

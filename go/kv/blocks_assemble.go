@@ -2,7 +2,7 @@
 
 package kv
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // AssembleBlocks reassembles contiguous blocks produced by SplitBlocks.
 func AssembleBlocks(blocks []Block) (*Snapshot, error) {

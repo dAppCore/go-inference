@@ -6,8 +6,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/internal/testenv"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/internal/testenv"
 )
 
 // hubSnapshot builds a fake Hugging Face hub entry

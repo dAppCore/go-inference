@@ -32,9 +32,9 @@ import (
 	"context"
 	"sync"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/train/dataset"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/train/dataset"
 )
 
 // Sentinel errors hoisted to package vars — each previously allocated a

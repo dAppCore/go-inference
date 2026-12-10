@@ -7,7 +7,7 @@ package native
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // train_backward.go opens native training (12-14): the no-cgo path has only a forward, so unlike

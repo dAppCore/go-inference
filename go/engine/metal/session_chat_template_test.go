@@ -8,7 +8,7 @@ import (
 	"reflect"
 	"testing"
 
-	"dappco.re/go/inference/engine"
+	"github.com/dappcore/go-inference/go/engine"
 )
 
 // TestSessionTextModel_DeclaredChatTemplate_ChatML proves the real serve wrap

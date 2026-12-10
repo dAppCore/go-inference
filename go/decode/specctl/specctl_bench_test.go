@@ -11,7 +11,7 @@ package specctl_test
 import (
 	"testing"
 
-	"dappco.re/go/inference/decode/specctl"
+	"github.com/dappcore/go-inference/go/decode/specctl"
 )
 
 // Package sinks defeat dead-code elimination.

@@ -26,15 +26,15 @@ import (
 	"sync"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/kv/prefixindex"
-	"dappco.re/go/inference/model/bundle"
-	"dappco.re/go/inference/model/spine"
-	state "dappco.re/go/inference/model/state"
-	"dappco.re/go/inference/model/state/agent"
-	"dappco.re/go/inference/model/state/session"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/kv/prefixindex"
+	"github.com/dappcore/go-inference/go/model/bundle"
+	"github.com/dappcore/go-inference/go/model/spine"
+	state "github.com/dappcore/go-inference/go/model/state"
+	"github.com/dappcore/go-inference/go/model/state/agent"
+	"github.com/dappcore/go-inference/go/model/state/session"
 )
 
 // entryPrefix namespaces conversation state entry URIs in the store.

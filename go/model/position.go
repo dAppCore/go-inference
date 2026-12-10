@@ -2,7 +2,7 @@
 
 package model
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // AddLearnedPositions adds rows from a learned absolute-position table to token embeddings.
 func AddLearnedPositions(hidden, table []float32, tokens, width, position int) error {

@@ -31,8 +31,8 @@ import (
 	"encoding/binary"
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/kv"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 // hipKVSnapshotArchitecture tags the Gemma4 text cache independently of weight

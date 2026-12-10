@@ -6,7 +6,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // contentBlockStartPayload decodes a content_block_start event body —

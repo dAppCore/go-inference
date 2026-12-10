@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // TestProbeTrainForwardWallSplit (LTHN_PROBE_MODEL-gated; needs a bf16 snapshot) measures

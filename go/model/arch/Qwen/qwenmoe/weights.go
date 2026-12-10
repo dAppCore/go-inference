@@ -5,9 +5,9 @@ package qwenmoe
 import (
 	"maps"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // packedExpertsPrefix names the synthetic per-layer tensor packExperts writes — see mixtral.packExperts'

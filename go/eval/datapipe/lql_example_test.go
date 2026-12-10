@@ -2,7 +2,7 @@
 
 package datapipe
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleParseLQL() {
 	stmt, err := ParseLQL(`DIFF "base/gemma4" WITH "fine-tunes/project-gemma4" LIMIT 8`)

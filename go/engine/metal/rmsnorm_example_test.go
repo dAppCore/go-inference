@@ -7,7 +7,7 @@ package native
 import (
 	"os"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleRMSNorm shows the row-normalise call shape: a row-major [rows,axis]

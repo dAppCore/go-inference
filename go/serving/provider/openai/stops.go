@@ -3,7 +3,7 @@
 // Stop-sequence truncation for generated chat content.
 package openai
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // TruncateAtStopSequence removes the first matching stop sequence and anything
 // after it.

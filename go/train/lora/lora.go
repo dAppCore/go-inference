@@ -32,7 +32,7 @@
 // a zero ref-count (and not pinned) are eviction candidates.
 package lora
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // AdapterRef identifies one LoRA adapter: a human Name (the request-side selector
 // and registry key), the Path the Loader applies from, and the BaseModel the

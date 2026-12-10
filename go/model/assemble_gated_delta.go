@@ -5,8 +5,8 @@ package model
 import (
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // assemble_gated_delta.go builds a MixerGatedDelta layer through the reactive factory — the loader half

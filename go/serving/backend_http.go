@@ -5,10 +5,10 @@ import (
 	"net/http"
 	"time"
 
-	"dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/serving/provider/openai"
-	coreio "dappco.re/go/io"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/serving/provider/openai"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // HTTPBackend talks to an OpenAI-compatible chat completions API.

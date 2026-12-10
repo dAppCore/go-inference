@@ -3,8 +3,8 @@
 package qwen35
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // mtp_drafter.go gives the qwen3_5_mtp / qwen3_6_mtp multi-token-prediction drafter checkpoint a

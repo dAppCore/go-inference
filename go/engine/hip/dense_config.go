@@ -8,7 +8,7 @@ import (
 	"encoding/json"
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // DenseConfig is the shared dense-transformer config used by Qwen, Llama,

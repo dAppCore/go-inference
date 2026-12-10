@@ -5,8 +5,8 @@ package orchestrator
 import (
 	"context"
 
-	core "dappco.re/go"
-	coreprocess "dappco.re/go/process"
+	core "github.com/dappcore/go"
+	coreprocess "github.com/dappcore/go-process/go"
 )
 
 func ExampleNewNativeLauncher() {

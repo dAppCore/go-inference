@@ -5,8 +5,8 @@ package mtp
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // The assistant-spec benches baseline the attached-drafter contract (AX-11).

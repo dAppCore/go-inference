@@ -3,8 +3,8 @@
 package opt
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 	"testing"
 )
 

@@ -8,7 +8,7 @@ import (
 	"os"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestDecodeForwardArchICBQuantQKVBias proves the RECORDED ICB quant decode applies Qwen2/2.5's

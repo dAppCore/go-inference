@@ -2,7 +2,7 @@
 
 package rwkv7
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // model.go is the RWKV-7 model + recurrent decode session: the full stack of RWKV-7 blocks (each a
 // token-shift + WKV7 time-mix, then a token-shift + channel-mix, both pre-normed and residual — see

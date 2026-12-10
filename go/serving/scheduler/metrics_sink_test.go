@@ -7,7 +7,7 @@ import (
 	"iter"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // sinkDeliveringModel is a TextModel double honouring the engine's

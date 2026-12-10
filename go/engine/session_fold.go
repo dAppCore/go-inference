@@ -5,7 +5,7 @@ package engine
 import (
 	"os"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // session_fold.go — the budget-triggered context fold for retained conversations (#346).

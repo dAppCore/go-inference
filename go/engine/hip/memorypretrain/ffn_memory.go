@@ -5,7 +5,7 @@ package memorypretrain
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // FFNMemoryConfig describes the extra hierarchical memory parameters attached

@@ -9,8 +9,8 @@
 package openai
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/agent/tools"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/agent/tools"
 )
 
 // ToolChoice controls whether — and which — of a request's declared tools the

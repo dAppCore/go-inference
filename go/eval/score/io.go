@@ -5,8 +5,8 @@ package score
 import (
 	"bufio"
 
-	core "dappco.re/go"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // ReadResponses reads a JSONL file and returns a slice of Response structs.

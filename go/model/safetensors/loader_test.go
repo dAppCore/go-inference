@@ -6,7 +6,7 @@ import (
 	"bytes"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestSafetensors_Encode_Golden pins the EXACT encoded byte stream (length prefix + header JSON +

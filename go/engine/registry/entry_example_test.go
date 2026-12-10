@@ -5,7 +5,7 @@ package registry_test
 import (
 	"fmt"
 
-	registry "dappco.re/go/inference/engine/registry"
+	registry "github.com/dappcore/go-inference/go/engine/registry"
 )
 
 func ExampleEntry() {

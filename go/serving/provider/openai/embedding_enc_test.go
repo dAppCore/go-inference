@@ -7,7 +7,7 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // TestEmbeddingResponse_AppendRoundTrip locks the hand-rolled

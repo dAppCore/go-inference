@@ -8,7 +8,7 @@ import (
 	"sync" // Note: test-only
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // --- test helpers ---

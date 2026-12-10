@@ -6,7 +6,7 @@ import (
 	"context"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // laneCapableTokenModel is a fakeTokenModel that ALSO implements LaneSetOpener,

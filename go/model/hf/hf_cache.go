@@ -3,9 +3,9 @@
 package hf
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 
-	"dappco.re/go/inference/model/quant/jang"
+	"github.com/dappcore/go-inference/go/model/quant/jang"
 )
 
 // InspectLocalMetadata resolves a local model directory — either a

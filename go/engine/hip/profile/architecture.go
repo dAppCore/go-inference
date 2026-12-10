@@ -6,8 +6,8 @@ import (
 	"slices"
 	"strings"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine/hip/internal/registry"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine/hip/internal/registry"
 )
 
 // ArchitectureProfile is the backend-neutral ROCm model-family metadata used

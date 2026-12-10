@@ -2,7 +2,7 @@
 
 package classify
 
-import "dappco.re/go"
+import "github.com/dappcore/go"
 
 // failResult coerces a value — either an error or an already-failed core.Result —
 // into a failed core.Result. Mirrors the helper used across the core packages.

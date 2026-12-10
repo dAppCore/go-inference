@@ -3,7 +3,7 @@
 package audio
 
 import (
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // attention.go is the host float32 port of the Gemma 4 Conformer chunked relative-position attention

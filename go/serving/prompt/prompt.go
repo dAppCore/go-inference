@@ -18,7 +18,7 @@
 //	out, _ := tpl.Render(map[string]string{"persona": "a coder", "topic": "Go"})
 package prompt
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // Template is a versioned prompt body addressable by ID. Body carries {{var}}
 // placeholders; InputVars declares the variables the body is allowed to use —

@@ -13,7 +13,7 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // fakeForker and fakeSession are a minimal Forker/Session pair standing in

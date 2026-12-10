@@ -5,7 +5,7 @@ package attn
 import (
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // The GatedDeltaForwardF32 bench baselines the Qwen 3.6 gated-delta ("linear_attention")

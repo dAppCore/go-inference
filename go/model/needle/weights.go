@@ -5,8 +5,8 @@ package needle
 import (
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // Weights is a checkpoint's tensors widened to f32 and keyed by their

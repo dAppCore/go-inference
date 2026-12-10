@@ -5,7 +5,7 @@ package policy
 import (
 	"context"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // schedule.go closes the scheduler bypass of the outbound policy. policyTextModel

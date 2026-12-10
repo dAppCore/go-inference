@@ -3,8 +3,8 @@
 package awq_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/quant/awq"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/quant/awq"
 )
 
 func ExampleQuantize() {

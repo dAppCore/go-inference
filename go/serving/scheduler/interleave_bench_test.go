@@ -14,7 +14,7 @@ import (
 	"strconv"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // benchSource yields n tokens with no synchronisation overhead — the bench

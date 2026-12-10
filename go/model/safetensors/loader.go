@@ -10,8 +10,8 @@ package safetensors
 import (
 	"slices"
 
-	core "dappco.re/go"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // Tensor is one safetensors entry: its dtype name (e.g. "BF16", "F32", "U8"), shape, and

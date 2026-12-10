@@ -4,6 +4,6 @@
 
 package hip
 
-import "dappco.re/go/inference/model/gemma4/audio"
+import "github.com/dappcore/go-inference/go/model/gemma4/audio"
 
 func newSystemHIPAudioGEMM() audio.GEMM { return nil }

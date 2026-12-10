@@ -7,7 +7,7 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 func audioBF16Tensor(shape ...int) safetensors.Tensor {

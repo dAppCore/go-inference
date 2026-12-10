@@ -8,7 +8,7 @@ import (
 	"sync"
 	"unsafe"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // gated_delta_input_device.go — the fused input projection for the Qwen 3.6 gated-delta block: the four

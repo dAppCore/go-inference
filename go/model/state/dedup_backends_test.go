@@ -10,10 +10,10 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	state "dappco.re/go/inference/model/state"
-	"dappco.re/go/inference/model/state/filestore"
-	"dappco.re/go/inference/model/state/ramspill"
+	core "github.com/dappcore/go"
+	state "github.com/dappcore/go-inference/go/model/state"
+	"github.com/dappcore/go-inference/go/model/state/filestore"
+	"github.com/dappcore/go-inference/go/model/state/ramspill"
 )
 
 // TestDedupStore_Filestore_Good_SharesPrefixAndSurvivesReclaim is the append-only

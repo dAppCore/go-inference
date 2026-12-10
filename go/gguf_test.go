@@ -6,7 +6,7 @@ import (
 	"encoding/binary"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestGGUF_ReadGGUFInfo_Good(t *testing.T) {

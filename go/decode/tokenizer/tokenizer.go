@@ -6,10 +6,10 @@ import (
 	"slices"
 	"sync"
 
-	"dappco.re/go"
+	"github.com/dappcore/go"
 
-	"dappco.re/go/inference/decode/parser"
-	coreio "dappco.re/go/io"
+	"github.com/dappcore/go-inference/go/decode/parser"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 const (

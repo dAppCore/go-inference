@@ -5,7 +5,7 @@ package bert
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Pooling selects how a sequence of token hidden states collapses to one

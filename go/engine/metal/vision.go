@@ -8,7 +8,7 @@ import (
 	"math"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // vision.go ports the gemma4 SigLIP vision tower forward to the no-cgo native path. The decode path

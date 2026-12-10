@@ -5,7 +5,7 @@
 
 package lora
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleNewLRUEvictionPolicy shows the recency contract: marking b after a
 // makes a the least-recently-used, so a is the victim selected among the

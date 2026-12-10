@@ -5,8 +5,8 @@ package whisper
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestWhisperRefusal mirrors composed.TestComposedMTPRefusal: whisper is a REGISTERED model_type

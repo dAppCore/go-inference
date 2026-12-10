@@ -8,7 +8,7 @@ import (
 	"os"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // quantW and buildQuantLayer (this file's synthetic quantised-layer builders) now live in

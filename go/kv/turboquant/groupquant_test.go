@@ -6,7 +6,7 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestGroupScale_Good checks the scale formula matches engine/metal's

@@ -7,7 +7,7 @@ package hip
 import (
 	"sync/atomic"
 
-	"dappco.re/go/inference/engine"
+	"github.com/dappcore/go-inference/go/engine"
 )
 
 var (

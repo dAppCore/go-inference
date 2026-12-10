@@ -8,8 +8,8 @@ import (
 	"crypto/sha256"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/state"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/state"
 )
 
 func equalStringSlices(a, b []string) bool {

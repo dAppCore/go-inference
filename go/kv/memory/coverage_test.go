@@ -5,8 +5,8 @@ package memory
 import (
 	"testing"
 
-	"dappco.re/go/inference/eval/profile"
-	mp "dappco.re/go/inference/model/modelpack"
+	"github.com/dappcore/go-inference/go/eval/profile"
+	mp "github.com/dappcore/go-inference/go/model/modelpack"
 )
 
 // TestMemory_KVWidthPerLayer_PackFallback covers the Pack branch of

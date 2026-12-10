@@ -6,8 +6,8 @@ import (
 	"context"
 	"iter"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // ServeModel adapts a *Model to inference.TextModel so a host BERT encoder can

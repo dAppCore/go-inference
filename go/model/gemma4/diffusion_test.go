@@ -5,7 +5,7 @@ package gemma4
 import (
 	"testing"
 
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // TestDiffusionEOSTokens covers the EOS-token config polymorphism: HF ships eos_token_id as either

@@ -5,7 +5,7 @@ package welfare
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // engineOpener is the verbatim engine turn from RFC.welfare §"Engine opener"

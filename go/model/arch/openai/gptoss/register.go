@@ -2,7 +2,7 @@
 
 package gptoss
 
-import "dappco.re/go/inference/model"
+import "github.com/dappcore/go-inference/go/model"
 
 // init registers GPT-OSS's model_type, its Parse, AND its Weights mapping (weights.go) — the #18 factory
 // pattern's data half. model.Assemble would react to this mapping correctly (LoadLinear resolves every

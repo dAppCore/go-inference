@@ -5,7 +5,7 @@ package datapipe
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func BenchmarkSeedInflux(b *testing.B) {

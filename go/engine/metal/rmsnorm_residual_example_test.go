@@ -7,7 +7,7 @@ package native
 import (
 	"os"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleRMSNormResidualBF16 shows the fused gemma4 tail call shape: one bf16

@@ -7,8 +7,8 @@ import (
 	"io/fs"
 	"slices"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/gguf"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/gguf"
 )
 
 // GGUFInfo summarises GGUF metadata without requiring a concrete runtime.

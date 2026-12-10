@@ -21,7 +21,7 @@
 // compaction) register in their own file — no edit to any engine.
 package scheme
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // StateKind is what a sequence mixer needs the cache layer to hold for it. The
 // mixer OWNS its state — it is the single truth of what it needs; a cache

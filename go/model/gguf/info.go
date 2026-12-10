@@ -31,7 +31,7 @@ package gguf
 import (
 	"strconv"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 const maxGGUFCollectionEntries uint64 = 1 << 20

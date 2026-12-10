@@ -9,7 +9,7 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestEnsureMappedRegionLocked_Bad_StatError(t *testing.T) {

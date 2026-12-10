@@ -6,8 +6,8 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // bf16Tensor builds a bf16 safetensors.Tensor from f32 values with the given shape.

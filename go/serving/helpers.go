@@ -5,7 +5,7 @@
 package serving
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // applyStopSequences truncates text at the earliest occurrence of any stop

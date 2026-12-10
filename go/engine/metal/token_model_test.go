@@ -12,9 +12,9 @@ import (
 	"slices"
 	"testing"
 
-	"dappco.re/go/inference/model"
-	g4 "dappco.re/go/inference/model/gemma4"
-	"dappco.re/go/inference/model/vision"
+	"github.com/dappcore/go-inference/go/model"
+	g4 "github.com/dappcore/go-inference/go/model/gemma4"
+	"github.com/dappcore/go-inference/go/model/vision"
 )
 
 func TestNativeTokenModelAcceptsImageInput_Good(t *testing.T) {

@@ -2,7 +2,7 @@
 
 package whisper
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleParseConfig() {
 	cfg, err := ParseConfig([]byte(`{"model_type":"whisper","is_encoder_decoder":true,"d_model":384,"encoder_layers":4,"decoder_layers":4}`))

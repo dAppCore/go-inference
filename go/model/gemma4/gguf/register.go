@@ -3,8 +3,8 @@
 package gguf
 
 import (
-	core "dappco.re/go"
-	basegguf "dappco.re/go/inference/model/gguf"
+	core "github.com/dappcore/go"
+	basegguf "github.com/dappcore/go-inference/go/model/gguf"
 )
 
 // init registers gemma-4's dedicated GGUF export lane with model/gguf's

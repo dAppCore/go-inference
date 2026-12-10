@@ -5,8 +5,8 @@ package cohere
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // Fixtures are architecture fields from the named public checkpoints:

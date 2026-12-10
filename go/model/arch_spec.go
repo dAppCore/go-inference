@@ -3,9 +3,9 @@
 package model
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
-	"dappco.re/go/inference/model/vision"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/vision"
 )
 
 // arch_spec.go is the REACTIVE architecture contract: a model package declares itself once — its config

@@ -2,8 +2,8 @@
 package fp8_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/quant/fp8"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/quant/fp8"
 )
 
 func ExampleQuantize() {

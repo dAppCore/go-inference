@@ -5,7 +5,7 @@ package gguf
 import (
 	"strconv"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 var llamaTopLevelTensorNames = map[string]string{

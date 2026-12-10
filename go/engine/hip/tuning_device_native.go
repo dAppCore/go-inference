@@ -7,7 +7,7 @@ package hip
 import (
 	"strconv"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 func rocmMachineDiscoveryDevice(b *rocmBackend) inference.MachineDeviceInfo {

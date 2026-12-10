@@ -1,8 +1,8 @@
 package mlservice
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval/datapipe"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/datapipe"
 )
 
 func TestStatus_PrintStatus_Good(t *core.T) {

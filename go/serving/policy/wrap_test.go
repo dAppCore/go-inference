@@ -7,9 +7,9 @@ import (
 	"iter"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/serving/provider/openai"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 // policyFakeModel is an inference.TextModel double whose Chat streams a fixed

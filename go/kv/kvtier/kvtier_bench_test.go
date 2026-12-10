@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"testing"
 
-	"dappco.re/go/inference/kv/kvtier"
+	"github.com/dappcore/go-inference/go/kv/kvtier"
 )
 
 // noopStore is a zero-cost Store for benchmarks: the policy decides the moves,

@@ -7,7 +7,7 @@ import (
 	"io"
 	"net/http"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Client communicates with a llama-server instance.

@@ -7,7 +7,7 @@ package native
 import (
 	"os"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // assistant_draft_qhead.go — the quantised drafter head (#53). The non-ordered

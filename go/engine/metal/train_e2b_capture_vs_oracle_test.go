@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // train_e2b_capture_vs_oracle_test.go is the #44/#49 ground-truth discriminator: it

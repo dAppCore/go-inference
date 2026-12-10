@@ -9,7 +9,7 @@ package hf
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // benchModelFiles is a real-shaped weight manifest: a four-shard safetensors

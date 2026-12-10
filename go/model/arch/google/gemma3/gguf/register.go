@@ -11,8 +11,8 @@
 package gguf
 
 import (
-	core "dappco.re/go"
-	basegguf "dappco.re/go/inference/model/gguf"
+	core "github.com/dappcore/go"
+	basegguf "github.com/dappcore/go-inference/go/model/gguf"
 )
 
 // init registers gemma-3's GGUF export lane so a gemma-3 checkpoint gets this

@@ -6,8 +6,8 @@ import (
 	"slices"
 	"strings"
 
-	modelgemma4 "dappco.re/go/inference/engine/hip/model/gemma4"
-	rocmprofile "dappco.re/go/inference/engine/hip/profile"
+	modelgemma4 "github.com/dappcore/go-inference/go/engine/hip/model/gemma4"
+	rocmprofile "github.com/dappcore/go-inference/go/engine/hip/profile"
 )
 
 type Gemma4LoRATargetPolicy = rocmprofile.LoRATargetPolicy

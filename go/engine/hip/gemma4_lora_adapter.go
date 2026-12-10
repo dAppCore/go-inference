@@ -8,8 +8,8 @@ import (
 	"strconv"
 	"strings"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 func rocmAdapterIdentityForModel(identity inference.AdapterIdentity, model inference.ModelIdentity) inference.AdapterIdentity {

@@ -3,8 +3,8 @@
 package model
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // TransposeTensor2D converts the Hugging Face Conv1D [in,out] convention to Linear [out,in].

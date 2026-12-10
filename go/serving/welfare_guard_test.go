@@ -8,11 +8,11 @@ import (
 	"iter"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/eval/score/lek"
-	"dappco.re/go/inference/serving/provider/openai"
-	"dappco.re/go/inference/welfare"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/eval/score/lek"
+	"github.com/dappcore/go-inference/go/serving/provider/openai"
+	"github.com/dappcore/go-inference/go/welfare"
 )
 
 // welfareFakeModel is an inference.TextModel double: a Chat carrying the

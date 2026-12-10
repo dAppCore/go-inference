@@ -7,7 +7,7 @@ import (
 	"testing"
 )
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // loadCovInfo builds a native W2 1x4 pack info with a single tensor (optionally
 // declaring a bias), ready for LoadPackedProjectionFromSafetensors.

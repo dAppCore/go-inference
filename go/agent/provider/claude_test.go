@@ -6,7 +6,7 @@ import (
 	"slices"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestClaudeCommandExactArgs(t *testing.T) {

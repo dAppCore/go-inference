@@ -1,7 +1,7 @@
 package lab
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func ExampleAddLabCommands() {

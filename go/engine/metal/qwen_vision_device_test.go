@@ -8,8 +8,8 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/model/arch/Qwen/qwen35"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/arch/Qwen/qwen35"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // qwen_vision_device_test.go proves the #59 device-tower follow-up (design doc §6): the bf16 device

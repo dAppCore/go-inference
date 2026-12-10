@@ -9,8 +9,8 @@ import (
 	"os"
 	"unsafe"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/vision"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/vision"
 )
 
 // unifiedVisionDiag prints per-stage magnitude stats (#351 instrument; env LTHN_VISION_DIAG).

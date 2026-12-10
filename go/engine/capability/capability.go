@@ -3,9 +3,9 @@
 package capability
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/serving"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/serving"
 )
 
 // CapabilityReportForBackend returns the shared inference capability report for

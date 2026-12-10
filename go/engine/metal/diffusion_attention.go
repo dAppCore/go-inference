@@ -4,7 +4,7 @@
 
 package native
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // DiffusionSDPA computes the block-diffusion canvas attention core: q is
 // [nHeads,qLen,headDim], k/v are [nKVHeads,keyLen,headDim], and mask is an

@@ -11,9 +11,9 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/parser"
-	internalgguf "dappco.re/go/inference/engine/hip/internal/gguf"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/parser"
+	internalgguf "github.com/dappcore/go-inference/go/engine/hip/internal/gguf"
 )
 
 type hipTokenTextDecoder struct {

@@ -12,7 +12,7 @@ package rwkv7
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // WKV7F32 runs the RWKV-7 recurrence for one sequence (batch 1) and returns the mixed output o [L,H,V]

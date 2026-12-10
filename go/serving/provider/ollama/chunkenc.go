@@ -7,7 +7,7 @@
 // every per-shape encoder fires N times per generation.
 //
 // These encoders compose the shared jsonenc primitives at
-// dappco.re/go/inference/jsonenc (W9-Z lift) and land at a single
+// github.com/dappcore/go-inference/go/jsonenc (W9-Z lift) and land at a single
 // buffer allocation per call — same minimax lift as state/filestore's
 // encodeRecordMeta (W8-D) and openai's chunkenc.go (W9-D).
 //
@@ -20,7 +20,7 @@
 
 package ollama
 
-import "dappco.re/go/inference/jsonenc"
+import "github.com/dappcore/go-inference/go/jsonenc"
 
 // appendMessage walks one Message into buf. Both fields always
 // emitted (no omitempty on Role/Content per the Ollama API

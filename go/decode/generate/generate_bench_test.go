@@ -5,7 +5,7 @@ package generate
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Bench sinks — package-level so the compiler cannot elide the benchmarked call.

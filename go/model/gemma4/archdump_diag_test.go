@@ -6,8 +6,8 @@ import (
 	"os"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestDumpArchFromSnapshot is an env-gated real-config diagnostic: GEMMA4_SNAP=<snapshot dir>

@@ -8,10 +8,10 @@ import (
 	"os"
 	"testing"
 
-	enginegemma4 "dappco.re/go/inference/engine/hip/model/gemma4"
-	"dappco.re/go/inference/model"
-	_ "dappco.re/go/inference/model/gemma4" // register the gemma4 ArchSpec so model.Load assembles the tower
-	"dappco.re/go/inference/model/quant/mlxaffine"
+	enginegemma4 "github.com/dappcore/go-inference/go/engine/hip/model/gemma4"
+	"github.com/dappcore/go-inference/go/model"
+	_ "github.com/dappcore/go-inference/go/model/gemma4" // register the gemma4 ArchSpec so model.Load assembles the tower
+	"github.com/dappcore/go-inference/go/model/quant/mlxaffine"
 )
 
 // gemma4_audio_tower_test.go is the hip-side integration gate for the Conformer audio tower binding. It

@@ -3,8 +3,8 @@
 package ai
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // DifferentialLoadAction describes how the inference stack should stage a base/fine-tune

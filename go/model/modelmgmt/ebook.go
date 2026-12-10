@@ -8,7 +8,7 @@ import (
 	"io"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Chapter is one section of an authored EPUB3 work rendered by WriteEPUB.

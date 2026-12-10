@@ -31,7 +31,7 @@ import (
 	"slices"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Reason explains a Decision that did NOT admit a model. The zero value is

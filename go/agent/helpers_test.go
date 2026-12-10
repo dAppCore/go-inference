@@ -2,7 +2,7 @@
 
 package agent
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func TestHelpers_repeatStr_Good(t *core.T) {
 	got := repeatStr("ab", 3)

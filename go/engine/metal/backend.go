@@ -5,8 +5,8 @@
 package native
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // NativeBackend is the no-cgo Metal implementation of model.Backend: it binds a gemma4

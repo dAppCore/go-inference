@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 	"github.com/tmc/apple/foundation"
 	"github.com/tmc/apple/metal"
 )

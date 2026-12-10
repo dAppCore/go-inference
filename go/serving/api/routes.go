@@ -7,10 +7,10 @@ package api
 import (
 	"net/http"
 
-	goapi "dappco.re/go/api"
-	coreprovider "dappco.re/go/api/pkg/provider"
-	"dappco.re/go/inference/serving"
-	"dappco.re/go/inference/serving/mlservice"
+	goapi "github.com/dappcore/api/go"
+	coreprovider "github.com/dappcore/api/go/pkg/provider"
+	"github.com/dappcore/go-inference/go/serving"
+	"github.com/dappcore/go-inference/go/serving/mlservice"
 	"github.com/gin-gonic/gin"
 )
 

@@ -9,14 +9,14 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/agent/gitserver"
-	"dappco.re/go/inference/agent/provider"
-	"dappco.re/go/inference/agent/queue"
-	"dappco.re/go/inference/agent/work"
-	"dappco.re/go/inference/agent/workspace"
-	coreio "dappco.re/go/io"
-	coreprocess "dappco.re/go/process"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/agent/gitserver"
+	"github.com/dappcore/go-inference/go/agent/provider"
+	"github.com/dappcore/go-inference/go/agent/queue"
+	"github.com/dappcore/go-inference/go/agent/work"
+	"github.com/dappcore/go-inference/go/agent/workspace"
+	coreio "github.com/dappcore/go-io/go"
+	coreprocess "github.com/dappcore/go-process/go"
 )
 
 type orchestratorTestGitRunner struct {

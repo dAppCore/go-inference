@@ -6,7 +6,7 @@ import (
 	"maps"
 	"strings"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // Gemma4ArchitectureSettings is the Gemma-4 family profile used by ROCm

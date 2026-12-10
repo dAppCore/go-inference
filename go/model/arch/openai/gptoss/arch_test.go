@@ -5,8 +5,8 @@ package gptoss
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // realConfig returns a fully-populated, structurally valid Config matching the real

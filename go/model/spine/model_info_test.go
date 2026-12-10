@@ -5,8 +5,8 @@ package spine
 import (
 	"testing"
 
-	"dappco.re/go/inference/decode/parser"
-	"dappco.re/go/inference/train/lora"
+	"github.com/dappcore/go-inference/go/decode/parser"
+	"github.com/dappcore/go-inference/go/train/lora"
 )
 
 // Tests for the ModelInfo projections. These are projections, not full

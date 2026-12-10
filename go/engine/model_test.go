@@ -10,13 +10,13 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/tokenizer"
-	"dappco.re/go/inference/engine/enginetest"
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/model"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/engine/enginetest"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/model"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // --- shared test fixtures --------------------------------------------------

@@ -16,7 +16,7 @@ import (
 	stdio "io"
 	"testing"
 
-	state "dappco.re/go/inference/model/state"
+	state "github.com/dappcore/go-inference/go/model/state"
 )
 
 // Sinks defeat compiler DCE.

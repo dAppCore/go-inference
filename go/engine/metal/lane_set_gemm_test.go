@@ -12,11 +12,11 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model"
-	g4 "dappco.re/go/inference/model/gemma4"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model"
+	g4 "github.com/dappcore/go-inference/go/model/gemma4"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // TestLaneSetGEMMByteIdentityHiddens is the counter-guarded byte-identity receipt for

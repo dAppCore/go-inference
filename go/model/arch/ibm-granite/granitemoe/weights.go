@@ -2,7 +2,7 @@
 
 package granitemoe
 
-import "dappco.re/go/inference/model"
+import "github.com/dappcore/go-inference/go/model"
 
 // FactoryWeightNames returns the GraniteMoE tensor layout for model.Assemble: StandardWeightNames'
 // attention projections as-is (GraniteMoE is llama-shaped there — self_attn.{q,k,v,o}_proj,

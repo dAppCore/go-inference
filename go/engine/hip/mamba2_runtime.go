@@ -5,13 +5,13 @@
 package hip
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/tokenizer"
-	"dappco.re/go/inference/engine"
-	sharedmodel "dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/arch/mamba2"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/engine"
+	sharedmodel "github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/arch/mamba2"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // loadHIPMamba2TextModel routes the standalone recurrent Mamba2 family before

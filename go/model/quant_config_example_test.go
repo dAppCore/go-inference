@@ -2,7 +2,7 @@
 
 package model
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleQuantConfig_UnmarshalJSON shows the mlx quantization block parse: the scalar
 // group_size/bits/mode become the default, and any object-valued key becomes a

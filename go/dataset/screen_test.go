@@ -3,8 +3,8 @@
 package dataset
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/welfare"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/welfare"
 )
 
 // hostileMessagesContent builds a role-alternating conversation real

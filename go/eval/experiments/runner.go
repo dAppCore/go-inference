@@ -5,7 +5,7 @@ package experiments
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // KeyError is the reserved feedback key under which a runner records a

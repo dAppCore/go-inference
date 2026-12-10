@@ -10,9 +10,9 @@ import (
 	"strings"
 	"testing"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // TestLoRATrainerE2BSharedKVSFT_Good is the #42 stage-3 END-TO-END harness on the REAL gemma4 E2B

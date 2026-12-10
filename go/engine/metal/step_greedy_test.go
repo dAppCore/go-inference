@@ -8,8 +8,8 @@ import (
 	"os"
 	"testing"
 
-	"dappco.re/go/inference/model"
-	g4 "dappco.re/go/inference/model/gemma4"
+	"github.com/dappcore/go-inference/go/model"
+	g4 "github.com/dappcore/go-inference/go/model/gemma4"
 )
 
 // TestStepGreedyMatchesSerial gates the chained decode op: the next-token sequence from driving

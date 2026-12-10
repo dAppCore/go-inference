@@ -5,10 +5,10 @@ package merge
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 
-	"dappco.re/go/inference/model/modelmgmt"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/modelmgmt"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 func writeShard(t *core.T, path string, values map[string][]float32) {

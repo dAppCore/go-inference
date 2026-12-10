@@ -7,7 +7,7 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // buildQuantizeSource writes a minimal but real safetensors source pack

@@ -7,8 +7,8 @@ package native
 import (
 	"unsafe"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // Host-side top-k candidate selection for the sampled decode. Measured on the

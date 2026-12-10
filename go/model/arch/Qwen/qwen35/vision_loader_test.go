@@ -5,8 +5,8 @@ package qwen35
 import (
 	"testing"
 
-	"dappco.re/go/inference/model/quant/mlxaffine"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/quant/mlxaffine"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // vision_loader_test.go proves LoadVisionTower's assembly on synthetic tensors at small dimensions —

@@ -2,7 +2,7 @@
 
 package score
 
-import "dappco.re/go/inference/eval/score/internal/phrasescan"
+import "github.com/dappcore/go-inference/go/eval/score/internal/phrasescan"
 
 // heuristic_scan.go — the compliance/emotion marker counts go through
 // phrasescan.Set (a byte-identical word-boundary scan) instead of RE2's

@@ -2,7 +2,7 @@
 
 package hip
 
-import "dappco.re/go/inference"
+import "github.com/dappcore/go-inference/go"
 
 func applyROCmInspectionModelProfile(inspection *inference.ModelPackInspection) {
 	if inspection == nil {

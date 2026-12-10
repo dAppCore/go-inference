@@ -8,7 +8,7 @@ import (
 	"slices"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // entry is one registered adapter: its ref, the cached deterministic id, its

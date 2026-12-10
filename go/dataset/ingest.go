@@ -7,7 +7,7 @@ import (
 	"sort"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // IngestOptions carries the ingest-wide settings that do not vary
@@ -170,7 +170,7 @@ func IngestPair(store Store, prompt, response string, req IngestRequest) core.Re
 // jsonlRow is the union of every row shape IngestJSONL auto-detects:
 // OpenAI-style messages, a bare prompt/response pair, or the
 // train.CaptureRow sidecar shape (step/prompt/text/at_unix) — matched by
-// field name only, this package never imports dappco.re/go/inference/train
+// field name only, this package never imports github.com/dappcore/go-inference/go/train
 // (see the package doc).
 type jsonlRow struct {
 	Prompt   string        `json:"prompt"`
@@ -281,7 +281,7 @@ func IngestJSONL(store Store, datasetID string, reader core.Reader, opts IngestO
 }
 
 // ChatTurn is one neutral turn inside a [ChatSession] — mirrors
-// dappco.re/go/inference/serving/chathistory.Turn's shape without
+// github.com/dappcore/go-inference/go/serving/chathistory.Turn's shape without
 // importing that package's DuckDB reader (see the package doc); the CLI
 // reads chats.duckdb and feeds already-loaded rows here.
 type ChatTurn struct {
@@ -291,7 +291,7 @@ type ChatTurn struct {
 }
 
 // ChatSession is one neutral chathistory conversation — mirrors
-// dappco.re/go/inference/serving/chathistory's session + turns shape.
+// github.com/dappcore/go-inference/go/serving/chathistory's session + turns shape.
 type ChatSession struct {
 	ID        string
 	Title     string

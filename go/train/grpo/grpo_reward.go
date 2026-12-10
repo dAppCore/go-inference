@@ -3,8 +3,8 @@
 package grpo
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/train/dataset"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/train/dataset"
 )
 
 // SampleFromSFT extracts a reasoning prompt and expected answer from a

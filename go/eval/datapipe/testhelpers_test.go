@@ -8,8 +8,8 @@ import (
 	"sync"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/store"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-store/go"
 )
 
 func requireResultOK(t testing.TB, r core.Result) {

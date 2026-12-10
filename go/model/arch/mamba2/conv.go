@@ -2,7 +2,7 @@
 
 package mamba2
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // conv.go is the Mamba-2 causal depthwise conv1d — the short (kernel ~4) per-channel causal convolution
 // applied to the xBC stream before the scan. Each of the convDim channels has its own K-tap filter; the

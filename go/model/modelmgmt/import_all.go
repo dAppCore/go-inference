@@ -6,11 +6,11 @@ import (
 	"io"
 	"io/fs"
 
-	"dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/eval/datapipe"
-	coreio "dappco.re/go/io"
-	goexec "dappco.re/go/process/exec"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/eval/datapipe"
+	coreio "github.com/dappcore/go-io/go"
+	goexec "github.com/dappcore/go-process/go/exec"
 )
 
 // ImportConfig holds options for the import-all operation.

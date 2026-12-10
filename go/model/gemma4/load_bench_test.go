@@ -6,7 +6,7 @@ import (
 	"runtime/debug"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // The gemma4 declaration package was whole un-benched (no _bench_test.go). These are its AX-11

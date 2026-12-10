@@ -6,8 +6,8 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // TestConfig_ParseConfig_Good parses the unmodified config from Qwen/Qwen2-0.5B.

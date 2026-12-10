@@ -28,9 +28,9 @@ import (
 	"slices"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/serving"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/serving"
 )
 
 // Config is the declarative tune request mirroring go-mlx's tune flag surface.

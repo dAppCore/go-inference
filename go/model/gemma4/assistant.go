@@ -3,9 +3,9 @@
 package gemma4
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/mtp"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/mtp"
 )
 
 // assistant.go declares the gemma4 MTP assistant (attached speculative drafter) to the

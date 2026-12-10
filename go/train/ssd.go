@@ -24,9 +24,9 @@ import (
 	"sort"
 	"strconv"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/train/dataset"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/train/dataset"
 )
 
 // defaultSSDTemperature is the frozen-base sampling temperature default;

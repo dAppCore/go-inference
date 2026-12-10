@@ -10,8 +10,8 @@ import (
 	"sync"
 	"unsafe"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/engine/scheme"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/engine/scheme"
 	"github.com/tmc/apple/kernel"
 	"github.com/tmc/apple/metal"
 	"github.com/tmc/apple/objc"

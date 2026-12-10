@@ -5,7 +5,7 @@ package kv
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestSnapshot_Clone_Good asserts Clone returns a deep copy: mutating the clone's

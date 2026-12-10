@@ -5,12 +5,12 @@ package hip
 import (
 	"math"
 
-	core "dappco.re/go"
-	enginegemma4 "dappco.re/go/inference/engine/hip/model/gemma4"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/gemma4/audio"
-	"dappco.re/go/inference/model/quant/mlxaffine"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	enginegemma4 "github.com/dappcore/go-inference/go/engine/hip/model/gemma4"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/gemma4/audio"
+	"github.com/dappcore/go-inference/go/model/quant/mlxaffine"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // gemma4_audio_tower.go is engine/hip's Gemma 4 Conformer audio subsystem: it loads the audio tower +

@@ -5,7 +5,7 @@ package modelmgmt
 import (
 	"encoding/binary"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // The value-codec deep tests (subnormals, per-dtype length mismatches,

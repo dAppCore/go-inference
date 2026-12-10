@@ -2,7 +2,7 @@
 
 package anthropic
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleAppendMessageStartEvent() {
 	msg := MessageResponse{ID: "msg_1", Type: "message", Role: "assistant", Model: "gemma-4", Usage: Usage{InputTokens: 5}}

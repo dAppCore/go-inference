@@ -7,7 +7,7 @@ import (
 	"runtime"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // mathops.go holds the primitive row-wise operations every tower/decoder file in this package

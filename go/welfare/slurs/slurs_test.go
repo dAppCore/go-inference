@@ -2,7 +2,7 @@
 
 package slurs
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // Tests use placeholder tokens, never real slurs — the mechanism is what's
 // under test; the curated catalogue is reviewed data (catalogue.go).

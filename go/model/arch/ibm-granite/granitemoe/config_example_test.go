@@ -3,8 +3,8 @@
 package granitemoe_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/arch/ibm-granite/granitemoe"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/arch/ibm-granite/granitemoe"
 )
 
 func ExampleParseConfig() {

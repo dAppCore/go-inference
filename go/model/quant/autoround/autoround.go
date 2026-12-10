@@ -7,7 +7,7 @@ package autoround
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 type ProfileID string

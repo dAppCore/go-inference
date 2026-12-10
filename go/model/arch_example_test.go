@@ -2,7 +2,7 @@
 
 package model
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleQKNormalization shows how an architecture declares Cohere's
 // mean-centred per-head Q/K operation without tying it to a family package.

@@ -5,7 +5,7 @@ package parser
 import (
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 func TestRegistry_DefaultLookup_Good_ModelFamilies(t *testing.T) {

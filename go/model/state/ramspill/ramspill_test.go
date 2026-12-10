@@ -10,10 +10,10 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/kv/kvtier"
-	state "dappco.re/go/inference/model/state"
-	"dappco.re/go/inference/model/state/filestore"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/kv/kvtier"
+	state "github.com/dappcore/go-inference/go/model/state"
+	"github.com/dappcore/go-inference/go/model/state/filestore"
 )
 
 // payload returns a 40-byte deterministic chunk body for conversation i —

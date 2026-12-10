@@ -3,11 +3,11 @@ package agent
 import (
 	"io" // Note: AX-6 intrinsic - io.Writer is the public output surface; core exposes no Writer primitive.
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model/modelmgmt"
-	coreio "dappco.re/go/io"
-	"dappco.re/go/store"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model/modelmgmt"
+	coreio "github.com/dappcore/go-io/go"
+	"github.com/dappcore/go-store/go"
 )
 
 // ApproveConfig holds options for the approve operation.

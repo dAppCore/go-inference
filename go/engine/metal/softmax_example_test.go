@@ -7,7 +7,7 @@ package native
 import (
 	"os"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleSoftmaxF32 shows the row-wise softmax call shape: a row-major

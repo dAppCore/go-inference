@@ -8,7 +8,7 @@ import (
 	"os"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestGPUCaptureTrigger drives the one-shot capture trigger through a real fixture

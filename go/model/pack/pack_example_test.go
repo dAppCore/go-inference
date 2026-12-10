@@ -3,9 +3,9 @@
 package pack_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model/pack"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model/pack"
 )
 
 // ExamplePack shows how to wrap an unpacked safetensors pack into a

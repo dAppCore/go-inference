@@ -3,7 +3,7 @@
 package datapipe
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // readAll reads all bytes from a reader, concentrating the core.ReadAll import

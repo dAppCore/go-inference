@@ -6,8 +6,8 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/welfare"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/welfare"
 )
 
 // benchHostility is an alloc-free stand-in for the engine's /v1/score, so the

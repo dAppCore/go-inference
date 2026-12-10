@@ -8,7 +8,7 @@ import (
 	stdio "io"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // errWriter is a minimal stdio.Writer that always fails. It drives

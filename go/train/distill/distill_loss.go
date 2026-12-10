@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // teacherScratchPool / teacherProbPool / studentScratchPool recycle the

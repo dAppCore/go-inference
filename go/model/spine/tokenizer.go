@@ -2,7 +2,7 @@
 
 package spine
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 type TokenizerImpl interface {
 	Encode(string) []int32

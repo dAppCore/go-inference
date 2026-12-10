@@ -3,7 +3,7 @@
 package parser
 
 import (
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 type builtinOutputParser struct {

@@ -5,7 +5,7 @@ package ai
 import (
 	"net/http"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // NewBookStateDemoHandler exposes a small JSON API for the book-state demo.

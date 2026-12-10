@@ -5,7 +5,7 @@ import (
 	"regexp"
 	"strconv"
 
-	"dappco.re/go"
+	"github.com/dappcore/go"
 )
 
 // Pre-compiled regex patterns for GSM8K answer extraction.

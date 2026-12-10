@@ -9,8 +9,8 @@ package ai
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 func ExampleRAGContextAssembler() {

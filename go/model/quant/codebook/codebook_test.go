@@ -5,7 +5,7 @@ package codebook
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestCodebook_DescriptorValidatesAndMatVec_Good(t *testing.T) {

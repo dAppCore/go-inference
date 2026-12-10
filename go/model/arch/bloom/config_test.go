@@ -5,7 +5,7 @@ package bloom
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Fixture source: https://huggingface.co/bigscience/bloom-560m/blob/main/config.json

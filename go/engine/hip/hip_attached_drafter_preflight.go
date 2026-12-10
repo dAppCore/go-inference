@@ -8,8 +8,8 @@ import (
 	"strconv"
 	"strings"
 
-	core "dappco.re/go"
-	modelgemma4 "dappco.re/go/inference/engine/hip/model/gemma4"
+	core "github.com/dappcore/go"
+	modelgemma4 "github.com/dappcore/go-inference/go/engine/hip/model/gemma4"
 )
 
 type hipAttachedDrafterAssistantVerifierPreflight struct {

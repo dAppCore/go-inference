@@ -2,7 +2,7 @@
 
 package rwkv7
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // channelmix.go is RWKV-7's channel-mix sub-block — fla.models.rwkv7.modeling_rwkv7.RWKV7FeedForward —
 // the arch's FFN equivalent, distinct from a transformer's SwiGLU/GeGLU MLP: its own token-shift register

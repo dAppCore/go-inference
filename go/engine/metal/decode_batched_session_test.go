@@ -9,8 +9,8 @@ import (
 	"testing"
 	"unsafe"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestStepTokensBatchedDense asserts the session-level MTP batched verify (K tokens through the whole

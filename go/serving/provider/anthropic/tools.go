@@ -10,7 +10,7 @@
 package anthropic
 
 import (
-	"dappco.re/go/inference/decode/parser"
+	"github.com/dappcore/go-inference/go/decode/parser"
 )
 
 // gemmaToolQuote is Gemma 4's string-value delimiter inside tool syntax (one

@@ -7,7 +7,7 @@ package native
 import (
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // mtp_attn.go is the multi-query causal attention the MTP batched verify needs — byte-identical to

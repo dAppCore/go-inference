@@ -8,13 +8,13 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine"
-	rocmprofile "dappco.re/go/inference/engine/hip/profile"
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/model/arch/mamba2"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine"
+	rocmprofile "github.com/dappcore/go-inference/go/engine/hip/profile"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/model/arch/mamba2"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // hipComposedTestValues is a deterministic synthetic vector (seeded), values in [-1, 1) — the same

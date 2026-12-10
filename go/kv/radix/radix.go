@@ -35,7 +35,7 @@ package radix
 import (
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Config tunes one tree. MaxNodes is the capacity bound used by OverCapacity

@@ -17,8 +17,8 @@
 package session
 
 import (
-	core "dappco.re/go"
-	chat "dappco.re/go/inference/serving/chat"
+	core "github.com/dappcore/go"
+	chat "github.com/dappcore/go-inference/go/serving/chat"
 )
 
 // Session is one stateful conversation in the registry (RFC §6.10). Turns are

@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // train_trainer_target_test.go gates the #31 honesty seam host-side (no GPU, no model): a LoRA config

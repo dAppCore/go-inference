@@ -13,7 +13,7 @@ package deltanet
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // GatedDeltaRuleF32 runs the gated delta-rule recurrence for one sequence (batch 1) and returns the output

@@ -6,9 +6,9 @@ import (
 	"context"
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // QuantizeFormat names the GGUF quantization format requested by the caller.

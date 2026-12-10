@@ -10,13 +10,13 @@ import (
 	"strings"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/train"
-	"dappco.re/go/inference/train/dataset"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/train"
+	"github.com/dappcore/go-inference/go/train/dataset"
 
-	_ "dappco.re/go/inference/engine/metal"  // registers the "metal" backend via init()
-	_ "dappco.re/go/inference/model/builtin" // registers the built-in arches
+	_ "github.com/dappcore/go-inference/go/engine/metal"  // registers the "metal" backend via init()
+	_ "github.com/dappcore/go-inference/go/model/builtin" // registers the built-in arches
 )
 
 // TestRunSSDModelRealGemma4ViaEngineMetal proves the SSD sampling path samples a

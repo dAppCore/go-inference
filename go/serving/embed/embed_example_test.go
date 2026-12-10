@@ -5,7 +5,7 @@ package embed
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleEmbedBatched demonstrates embedding a corpus in fixed-size batches

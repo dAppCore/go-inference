@@ -38,7 +38,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // drainSchedulerStream consumes a token channel to completion. Used

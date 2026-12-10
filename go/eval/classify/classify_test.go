@@ -5,8 +5,8 @@ import (
 	"iter"
 	"testing"
 
-	"dappco.re/go"
-	"dappco.re/go/inference"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 func TestMapTokenToDomain(t *testing.T) {

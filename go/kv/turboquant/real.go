@@ -2,7 +2,7 @@
 
 package turboquant
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // real.go is the RFC #41 slice S3 real-KV instrument: it runs TurboQuant's
 // Q_mse codec over ACTUAL captured K/V rows — engine/metal's

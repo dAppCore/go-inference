@@ -10,11 +10,11 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/agent/gitserver"
-	"dappco.re/go/inference/agent/work"
-	coreio "dappco.re/go/io"
-	commandexec "dappco.re/go/process/exec"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/agent/gitserver"
+	"github.com/dappcore/go-inference/go/agent/work"
+	coreio "github.com/dappcore/go-io/go"
+	commandexec "github.com/dappcore/go-process/go/exec"
 )
 
 const (

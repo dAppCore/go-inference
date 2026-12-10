@@ -6,7 +6,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // TestRerankResponse_AppendRoundTrip locks the hand-rolled rerank

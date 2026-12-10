@@ -11,8 +11,8 @@ import (
 	"syscall"
 	"time"
 
-	"dappco.re/go"
-	coreio "dappco.re/go/io"
+	"github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 var metricsWriteLock = core.New().Lock("ai.metrics.write")

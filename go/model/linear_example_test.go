@@ -3,9 +3,9 @@
 package model
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // ExampleLoadLinear shows the per-weight quant decision: prefix+".scales" present makes

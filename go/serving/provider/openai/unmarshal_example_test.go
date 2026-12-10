@@ -2,7 +2,7 @@
 
 package openai
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleChatCompletionRequest_UnmarshalJSON() {
 	var req ChatCompletionRequest

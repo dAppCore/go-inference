@@ -3,8 +3,8 @@
 package gguf
 
 import (
-	core "dappco.re/go"
-	basegguf "dappco.re/go/inference/model/gguf"
+	core "github.com/dappcore/go"
+	basegguf "github.com/dappcore/go-inference/go/model/gguf"
 )
 
 // gemma3KQuantType returns the K-quant (256-element-superblock) GGML type a

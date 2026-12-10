@@ -5,8 +5,8 @@ package parse_test
 import (
 	"testing"
 
-	tools "dappco.re/go/inference/agent/tools"
-	parse "dappco.re/go/inference/decode/parse"
+	tools "github.com/dappcore/go-inference/go/agent/tools"
+	parse "github.com/dappcore/go-inference/go/decode/parse"
 )
 
 // Package-level sinks defeat dead-code elimination: the compiler cannot prove

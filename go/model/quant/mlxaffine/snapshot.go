@@ -6,10 +6,10 @@ import (
 	"context"
 	"encoding/binary"
 
-	core "dappco.re/go"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // Options configures a snapshot conversion: the affine bit-width and group size the

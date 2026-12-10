@@ -39,10 +39,10 @@ import (
 	"context"
 	"testing"
 
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/kv/memory"
-	"dappco.re/go/inference/model/bundle"
-	state "dappco.re/go/inference/model/state"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/kv/memory"
+	"github.com/dappcore/go-inference/go/model/bundle"
+	state "github.com/dappcore/go-inference/go/model/state"
 )
 
 // Sinks defeat compiler DCE for the load-path results.

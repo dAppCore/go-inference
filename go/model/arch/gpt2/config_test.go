@@ -3,7 +3,7 @@
 package gpt2
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 	"testing"
 )
 

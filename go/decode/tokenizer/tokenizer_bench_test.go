@@ -5,7 +5,7 @@ package tokenizer
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Benchmark coverage for the W11-S lane: every hot tokenizer surface

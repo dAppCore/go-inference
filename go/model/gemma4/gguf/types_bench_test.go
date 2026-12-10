@@ -5,7 +5,7 @@ package gguf
 import (
 	"testing"
 
-	basegguf "dappco.re/go/inference/model/gguf"
+	basegguf "github.com/dappcore/go-inference/go/model/gguf"
 )
 
 // BenchmarkGemma4Types_gemma4TensorType measures the per-tensor type-policy

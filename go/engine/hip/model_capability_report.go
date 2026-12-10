@@ -4,7 +4,7 @@
 
 package hip
 
-import "dappco.re/go/inference"
+import "github.com/dappcore/go-inference/go"
 
 func rocmCapabilityReportForWrappedModel(model inference.TextModel) inference.CapabilityReport {
 	if model == nil {

@@ -5,7 +5,7 @@ package mistral
 import (
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestMistralRegistered confirms every declared mistral model_type alias resolves to the

@@ -6,7 +6,7 @@ import (
 	"slices"
 	"testing"
 
-	coreio "dappco.re/go/io"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 func loadTestTokenizer(t *testing.T) *spmTokenizer {

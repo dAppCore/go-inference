@@ -4,7 +4,7 @@ package autoround
 
 import "testing"
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func TestPack_ReadPackInfo_Good(t *testing.T) {
 	t.Run("Quantization", func(t *testing.T) {

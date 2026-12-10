@@ -4,7 +4,7 @@
 
 package native
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // exampleRealLayer builds the smallest well-formed real layer (single head, full rotary, global
 // window) — the shared fixture of the package examples below. Pure host: no runtime needed.

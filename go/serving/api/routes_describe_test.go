@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"testing"
 
-	coreprovider "dappco.re/go/api/pkg/provider"
+	coreprovider "github.com/dappcore/api/go/pkg/provider"
 )
 
 // TestRoutesDescribableGoodScenario verifies the ML route group is

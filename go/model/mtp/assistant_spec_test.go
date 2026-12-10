@@ -5,7 +5,7 @@ package mtp
 import (
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestRegisterAssistantAliasesAndLookup proves the reactive assistant registry: every

@@ -7,8 +7,8 @@ package hip
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/engine"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/engine"
 )
 
 func TestHIPInferenceMemoryReporter_Good(t *testing.T) {

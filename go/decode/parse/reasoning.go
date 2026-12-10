@@ -4,7 +4,7 @@
 
 package parse
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ReasoningParser splits a `<think>…</think>`-style reasoning block from the
 // answer. The token pair is configurable; ForceReasoning makes the leading text

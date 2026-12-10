@@ -5,8 +5,8 @@ package gemma4
 import (
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // Config is the backend-agnostic gemma4 model configuration: the architecture-

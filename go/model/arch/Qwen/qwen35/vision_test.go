@@ -9,7 +9,7 @@ import (
 	"image/png"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // vision_test.go proves the host preprocessing that ships with the payload: ImageToPatchGrid's

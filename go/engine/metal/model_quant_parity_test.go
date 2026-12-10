@@ -7,7 +7,7 @@ package native
 import (
 	"testing"
 
-	"dappco.re/go/inference/engine/enginetest"
+	"github.com/dappcore/go-inference/go/engine/enginetest"
 )
 
 // TestNativeAffineQuantParity is engine/metal's proving consumer of

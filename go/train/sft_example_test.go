@@ -6,8 +6,8 @@ import (
 	"context"
 	"fmt"
 
-	"dappco.re/go/inference/train"
-	"dappco.re/go/inference/train/dataset"
+	"github.com/dappcore/go-inference/go/train"
+	"github.com/dappcore/go-inference/go/train/dataset"
 )
 
 // ExampleRunSFT shows the engine-neutral SFT loop driven directly over an

@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestExport_CopyTo_Bad_EmptyDest — an empty destination is rejected before

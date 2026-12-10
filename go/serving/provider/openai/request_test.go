@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // erroringReader fails every Read — exercises DecodeRequest's

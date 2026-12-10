@@ -7,7 +7,7 @@ package native
 import (
 	"os"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleSDPACausalBF16 shows the MTP batched-verify causal attention call shape: H query heads

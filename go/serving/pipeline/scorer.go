@@ -3,9 +3,9 @@
 package pipeline
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval/score/lek"
-	chat "dappco.re/go/inference/serving/chat"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/score/lek"
+	chat "github.com/dappcore/go-inference/go/serving/chat"
 )
 
 // scorerAdapter maps the in-process lem-scorer (eval/score/lek) onto the Scorer

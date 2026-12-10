@@ -5,8 +5,8 @@ package agent
 import (
 	"iter"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 func TestWorkflow_NewModelWorkflow_Good(t *core.T) {

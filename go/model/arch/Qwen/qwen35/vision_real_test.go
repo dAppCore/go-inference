@@ -5,10 +5,10 @@ package qwen35
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/internal/enginegate"
-	"dappco.re/go/inference/model/hf"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/internal/enginegate"
+	"github.com/dappcore/go-inference/go/model/hf"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // vision_real_test.go is the factory port's reconciliation receipt (carried over from the retired

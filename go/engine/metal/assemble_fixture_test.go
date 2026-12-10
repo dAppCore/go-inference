@@ -5,9 +5,9 @@
 package native
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // gemma4Tensors builds the full named bf16 tensor set for arch, each tensor filled with a

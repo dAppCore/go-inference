@@ -3,7 +3,7 @@
 package dotsocr
 
 import (
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // init registers dots_ocr and its dots_ocr_1_5 successor

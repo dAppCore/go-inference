@@ -3,8 +3,8 @@
 package safety
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/welfare"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/welfare"
 )
 
 // cleanRead is the welfare read for a turn that's within policy: nothing

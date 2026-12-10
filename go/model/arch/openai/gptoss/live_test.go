@@ -6,7 +6,7 @@ import (
 	"os"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // live_test.go is the #37 tracker's live gate against the REAL on-disk checkpoint — RUNTIME-gated,

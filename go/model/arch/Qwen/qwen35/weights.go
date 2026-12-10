@@ -2,7 +2,7 @@
 
 package qwen35
 
-import "dappco.re/go/inference/model"
+import "github.com/dappcore/go-inference/go/model"
 
 // WeightNames returns the Qwen 3.6 hybrid tensor layout for model.Assemble — StandardWeightNames with the
 // qwen overrides. It is the (norm-mapping + MoE-name) half of retiring the composed engine (#50): the reactive

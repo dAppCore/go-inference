@@ -2,7 +2,7 @@
 
 package whisper
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleDetectLanguage() {
 	tensors, cfg := tinyWhisperTensors()

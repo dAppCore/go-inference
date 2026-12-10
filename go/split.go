@@ -7,7 +7,7 @@ import (
 	"maps"
 	"slices"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ModelComponent identifies a logical part of a model pack that can be kept

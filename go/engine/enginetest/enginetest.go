@@ -26,7 +26,7 @@ import (
 	"context"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // SessionFactory builds a fresh, unused session for one subtest. The suite

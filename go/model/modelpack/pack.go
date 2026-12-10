@@ -3,12 +3,12 @@
 package modelpack
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/eval/profile"
-	"dappco.re/go/inference/model/quant/autoround"
-	"dappco.re/go/inference/model/quant/codebook"
-	"dappco.re/go/inference/model/quant/jang"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/eval/profile"
+	"github.com/dappcore/go-inference/go/model/quant/autoround"
+	"github.com/dappcore/go-inference/go/model/quant/codebook"
+	"github.com/dappcore/go-inference/go/model/quant/jang"
 )
 
 // ModelPackFormat names the model weight container found in a pack.

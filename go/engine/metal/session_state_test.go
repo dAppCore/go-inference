@@ -13,10 +13,10 @@ import (
 	"testing"
 	"unsafe"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/model"
-	g4 "dappco.re/go/inference/model/gemma4"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/model"
+	g4 "github.com/dappcore/go-inference/go/model/gemma4"
 )
 
 func sessionStateFixture(t testing.TB) (*BF16Model, model.Arch, int) {

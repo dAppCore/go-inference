@@ -13,8 +13,8 @@ import (
 	"slices"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 var errStopCB = core.NewError("cb stop")

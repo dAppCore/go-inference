@@ -5,8 +5,8 @@ package qwen35
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // hybridLayerTypesJSON builds a JSON array of n layer types in the Qwen 3.6 3:1 schedule (every interval-th

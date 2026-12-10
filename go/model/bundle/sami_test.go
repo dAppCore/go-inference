@@ -6,7 +6,7 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/kv"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 // TestSami_SAMIFromKV_Good converts a real snapshot into the SAMI

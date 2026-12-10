@@ -8,7 +8,7 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/model/arch/rwkv7"
+	"github.com/dappcore/go-inference/go/model/arch/rwkv7"
 )
 
 // rwkv7_device_parity_test.go is #36's device-GEMM parity receipt: TestRWKV7BlockDeviceVsHost

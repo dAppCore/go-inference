@@ -2,7 +2,7 @@
 
 package hip
 
-import rocmmodel "dappco.re/go/inference/engine/hip/model"
+import rocmmodel "github.com/dappcore/go-inference/go/engine/hip/model"
 
 const (
 	ROCmSequenceMixerLoaderRegistryContract = SequenceMixerRegistryContract

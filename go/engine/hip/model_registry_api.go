@@ -2,7 +2,7 @@
 
 package hip
 
-import "dappco.re/go/inference"
+import "github.com/dappcore/go-inference/go"
 
 // ROCmModelIdentityReporter is implemented by loaded ROCm models that can
 // expose the richer, context-bearing model identity used by state bundles,

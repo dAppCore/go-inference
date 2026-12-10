@@ -5,9 +5,9 @@ package ai
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	inferstate "dappco.re/go/inference/model/state"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	inferstate "github.com/dappcore/go-inference/go/model/state"
 )
 
 func ExampleBookStateContextAssembler() {

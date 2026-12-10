@@ -6,8 +6,8 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/arch/mistralai/mistral"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/arch/mistralai/mistral"
 )
 
 // yarn_branches_test.go closes the YaRN edge-case branches the happy-path tests

@@ -3,9 +3,9 @@
 package glmocr
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 
-	"dappco.re/go/inference/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
 )
 
 // prompt.go builds GLM-OCR's single-image task-prompt token sequence and its 3D mrope position

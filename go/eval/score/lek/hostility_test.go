@@ -2,7 +2,7 @@
 
 package lek
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func TestHostility_Hostility_Good(t *core.T) {
 	// Stacked directed insults + exclamation → strong, person-directed hostility.

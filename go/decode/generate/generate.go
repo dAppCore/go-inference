@@ -19,11 +19,11 @@ import (
 	"iter"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/serving"
-	"dappco.re/go/inference/serving/provider/openai"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/serving"
+	"github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 // retainedChatModel is the optional capability (engine.TextModel) that lets
@@ -31,7 +31,7 @@ import (
 // turn and its timed turn, instead of paying for a fresh --context-sized
 // build on every Chat call — see the "chat drives one Chat-equivalent turn"
 // comment in runBasicGenerate for why that matters. Declared locally (rather
-// than importing dappco.re/go/inference/engine) so generate stays engine-
+// than importing github.com/dappcore/go-inference/go/engine) so generate stays engine-
 // neutral: any backend can opt in by implementing these three methods, and a
 // backend that does not (the MTP speculative wrapper today) is unaffected —
 // runBasicGenerate falls back to tm.Chat unchanged.

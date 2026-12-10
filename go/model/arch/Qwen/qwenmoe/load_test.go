@@ -7,11 +7,11 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	_ "dappco.re/go/inference/model/arch/Qwen/qwenmoe" // register the qwenmoe loaders
-	"dappco.re/go/inference/model/safetensors"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	_ "github.com/dappcore/go-inference/go/model/arch/Qwen/qwenmoe" // register the qwenmoe loaders
+	"github.com/dappcore/go-inference/go/model/safetensors"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // writeTinyQwenMoEDir materialises tensors + config as a checkpoint directory, so model.Load (a

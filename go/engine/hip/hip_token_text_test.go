@@ -8,11 +8,11 @@ import (
 	"os"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine"
-	internalgguf "dappco.re/go/inference/engine/hip/internal/gguf"
-	modelgguf "dappco.re/go/inference/model/gguf"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine"
+	internalgguf "github.com/dappcore/go-inference/go/engine/hip/internal/gguf"
+	modelgguf "github.com/dappcore/go-inference/go/model/gguf"
 )
 
 func TestHIPTokenTextDecoder_Good_LoadEncodeDecode(t *testing.T) {

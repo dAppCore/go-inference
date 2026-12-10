@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	coreprocess "dappco.re/go/process"
+	core "github.com/dappcore/go"
+	coreprocess "github.com/dappcore/go-process/go"
 )
 
 // TestDownloadLane_FieldExercise walks the EXACT path the Models pane's Get

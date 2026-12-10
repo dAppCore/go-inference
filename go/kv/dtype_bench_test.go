@@ -30,7 +30,7 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // benchSnapshotF16 builds a fixture whose per-head K/V tensors carry

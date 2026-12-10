@@ -6,7 +6,7 @@ import (
 	"image"
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // vision_preprocess.go is the #59 normalisation follow-up (docs/design-qwen-vision-factory.md §4

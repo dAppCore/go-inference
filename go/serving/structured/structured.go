@@ -24,7 +24,7 @@
 //	err := structured.Validate(raw, schema)
 package structured
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // Parse unmarshals raw into target using core.JSONUnmarshalString, returning a
 // typed error (scope "structured") on invalid JSON or a shape mismatch — a

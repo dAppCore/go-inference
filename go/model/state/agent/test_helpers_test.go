@@ -2,7 +2,7 @@
 
 package agent
 
-import "dappco.re/go/inference/kv"
+import "github.com/dappcore/go-inference/go/kv"
 
 func kvSnapshotBlocksTestSnapshot() *kv.Snapshot {
 	return &kv.Snapshot{

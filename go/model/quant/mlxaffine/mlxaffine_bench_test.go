@@ -5,7 +5,7 @@ package mlxaffine_test
 import (
 	"testing"
 
-	"dappco.re/go/inference/model/quant/mlxaffine"
+	"github.com/dappcore/go-inference/go/model/quant/mlxaffine"
 )
 
 // mlxaffine_bench_test.go pins the cost of the two whole-matrix walks the

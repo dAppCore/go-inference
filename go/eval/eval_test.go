@@ -7,7 +7,7 @@ import (
 	"math"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // evalErrDataset always fails on Next — used to exercise the

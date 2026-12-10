@@ -8,7 +8,7 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestLoRAReferenceProjection_Good_AppliesLowRankDelta(t *testing.T) {

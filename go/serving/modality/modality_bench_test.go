@@ -5,7 +5,7 @@ package modality_test
 import (
 	"testing"
 
-	"dappco.re/go/inference/serving/modality"
+	"github.com/dappcore/go-inference/go/serving/modality"
 )
 
 // Package sinks — prevent the compiler eliminating the benchmarked work.

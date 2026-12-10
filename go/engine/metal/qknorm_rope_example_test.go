@@ -7,7 +7,7 @@ package native
 import (
 	"os"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleQKNormRopeBF16 shows the fused per-head QK-norm + RoPE call shape: out[head] =

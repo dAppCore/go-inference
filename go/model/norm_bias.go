@@ -5,7 +5,7 @@ package model
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // norm_bias.go folds the gemma-style "(1 + weight)" RMSNorm convention into the norm weight at load.

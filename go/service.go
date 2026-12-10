@@ -26,7 +26,7 @@
 package inference
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Options configures the inference service. v1 has no fields — the

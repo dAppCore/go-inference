@@ -1,6 +1,6 @@
 package capability
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleProbeCategories() {
 	core.Println("ok")

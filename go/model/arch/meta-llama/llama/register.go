@@ -3,9 +3,9 @@
 package llama
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	_ "dappco.re/go/inference/model/arch/meta-llama/llama/gguf"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	_ "github.com/dappcore/go-inference/go/model/arch/meta-llama/llama/gguf"
 )
 
 // init registers dense Hugging Face Llama checkpoints with the reactive loader.

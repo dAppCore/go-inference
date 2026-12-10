@@ -5,7 +5,7 @@ package mamba2
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // model.go is the Mamba-2 model + recurrent decode session: the full stack of Mamba-2 blocks with the

@@ -8,8 +8,8 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 func TestMoEReferenceRouter_Good_SelectsTopKAndEmitsProbe(t *testing.T) {

@@ -9,10 +9,10 @@ import (
 	"strings"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	inferdecode "dappco.re/go/inference/decode"
-	modelgemma4 "dappco.re/go/inference/engine/hip/model/gemma4"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	inferdecode "github.com/dappcore/go-inference/go/decode"
+	modelgemma4 "github.com/dappcore/go-inference/go/engine/hip/model/gemma4"
 )
 
 const (

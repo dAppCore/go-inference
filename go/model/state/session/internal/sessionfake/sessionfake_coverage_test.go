@@ -8,9 +8,9 @@ import (
 	"iter"
 	"testing"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/eval/probe"
-	"dappco.re/go/inference/kv"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/eval/probe"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 // Coverage tests for the recording fake. Every method here is exercised

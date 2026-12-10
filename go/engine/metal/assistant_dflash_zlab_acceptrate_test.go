@@ -7,9 +7,9 @@ package native
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/dflash"
-	"dappco.re/go/inference/decode/tokenizer"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/dflash"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
 )
 
 // assistant_dflash_zlab_acceptrate_test.go extends

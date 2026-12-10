@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"dappco.re/go/inference/internal/enginegate"
+	"github.com/dappcore/go-inference/go/internal/enginegate"
 )
 
 // TestRealE2BVerifyStackFwdProbe is an INSTRUMENT, not a gate: it times the

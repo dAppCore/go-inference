@@ -6,7 +6,7 @@ import (
 	"math"
 	"unsafe"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Sentinel errors hoisted to package vars rather than allocated fresh per

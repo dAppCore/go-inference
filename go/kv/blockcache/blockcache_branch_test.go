@@ -31,8 +31,8 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // TestBlockcache_Service_WriteDiskBlockMkdirFailure drives the

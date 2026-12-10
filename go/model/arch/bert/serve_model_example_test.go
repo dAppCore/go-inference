@@ -5,9 +5,9 @@ package bert_test
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model/arch/bert"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model/arch/bert"
 )
 
 func ExampleNewServeModel() {

@@ -5,7 +5,7 @@ package gptoss
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // yarn.go computes GPT-OSS's YaRN ("Yet another RoPE extensioN") long-context rope correction: the

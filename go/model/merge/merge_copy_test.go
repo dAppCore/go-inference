@@ -3,7 +3,7 @@
 package merge
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestMergeCopy_SamePath_Good documents the reflexive case plus trailing-

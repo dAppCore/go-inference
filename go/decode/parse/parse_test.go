@@ -6,8 +6,8 @@ import (
 	"encoding/json"
 	"testing"
 
-	core "dappco.re/go"
-	tools "dappco.re/go/inference/agent/tools"
+	core "github.com/dappcore/go"
+	tools "github.com/dappcore/go-inference/go/agent/tools"
 )
 
 // decode turns a ToolCall.Arguments JSON string back into a map so assertions

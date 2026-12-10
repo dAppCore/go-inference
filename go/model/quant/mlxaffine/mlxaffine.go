@@ -32,7 +32,7 @@ import (
 	"encoding/binary"
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Mode is the mlx quantization block's `mode` value this package writes. Only the

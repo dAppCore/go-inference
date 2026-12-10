@@ -7,7 +7,7 @@ import (
 	"slices"
 	"sort"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Token sampling — backend-agnostic, the step after the LM head: it turns a vocab of

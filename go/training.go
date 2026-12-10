@@ -1,7 +1,7 @@
 package inference
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // inference.LoRAConfig{Rank: 16, Alpha: 32, TargetKeys: []string{"q_proj", "k_proj", "v_proj"}}

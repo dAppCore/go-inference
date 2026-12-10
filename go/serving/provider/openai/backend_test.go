@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/ratelimit"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-ratelimit/go"
 )
 
 func TestOpenAI_Chat_Good_PostsRequestAndRecordsUsage(t *testing.T) {

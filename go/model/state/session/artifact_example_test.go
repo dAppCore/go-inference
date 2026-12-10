@@ -5,13 +5,13 @@ package session
 import (
 	"fmt"
 
-	"dappco.re/go/inference/model/artifact"
-	"dappco.re/go/inference/model/spine"
-	"dappco.re/go/inference/model/state/session/internal/sessionfake"
+	"github.com/dappcore/go-inference/go/model/artifact"
+	"github.com/dappcore/go-inference/go/model/spine"
+	"github.com/dappcore/go-inference/go/model/state/session/internal/sessionfake"
 )
 
 // ExampleSession_ExportArtifacts captures the session's retained KV state
-// and exports it as a local artifact record via dappco.re/go/inference/artifact.
+// and exports it as a local artifact record via github.com/dappcore/go-inference/go/artifact.
 // With no Options.KVPath the export stays in memory.
 func ExampleSession_ExportArtifacts() {
 	sess := New(&sessionfake.Handle{KV: sessionfake.TestKVSnapshot()}, spine.ModelInfo{Architecture: "gemma4_text"}, nil)

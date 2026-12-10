@@ -6,8 +6,8 @@ import (
 	"encoding/binary"
 	"math"
 
-	core "dappco.re/go"
-	pkgsafetensors "dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	pkgsafetensors "github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // TensorMapping is a loaded GGUF tensor payload. Dense F32/F16/BF16 tensors
@@ -220,7 +220,7 @@ func ggufDequantizeQ4_0ToF16(raw []byte, elements uint64) ([]byte, error) {
 // by the dequantise-on-load path above to re-encode a scaled Q4_0/Q8_0
 // element back to f16 (mirroring MLX's native load format). Relocated here
 // from quantize_kernels.go when the nine quantise kernels moved to the
-// shared dappco.re/go/inference/gguf package — this is the one conversion
+// shared github.com/dappcore/go-inference/go/gguf package — this is the one conversion
 // helper the dequantise path still needs locally.
 func ggufFloat32ToFloat16(value float32) uint16 {
 	bits := math.Float32bits(value)

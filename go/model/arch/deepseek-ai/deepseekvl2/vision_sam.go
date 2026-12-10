@@ -5,7 +5,7 @@ package deepseekvl2
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // vision_sam.go is deepencoder.ImageEncoderViT ported host-side: PatchEmbed (conv, stride==

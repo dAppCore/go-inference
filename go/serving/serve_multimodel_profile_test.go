@@ -7,8 +7,8 @@ import (
 	"iter"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // ptrFloat32 / ptrInt / ptrUint64 build the pointer fields ProfileConfig uses to

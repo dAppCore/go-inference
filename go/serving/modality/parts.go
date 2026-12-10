@@ -2,7 +2,7 @@
 
 package modality
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // Kind is the content kind of one assistant output part — the part-level
 // counterpart of a Modality. Image and audio parts carry a payload + MIME type;

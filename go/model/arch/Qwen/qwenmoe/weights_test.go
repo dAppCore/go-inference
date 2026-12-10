@@ -6,8 +6,8 @@ import (
 	"bytes"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // TestFactoryWeightNames_Good pins the Qwen2-MoE/Qwen3-MoE factory tensor layout: the llama/qwen 2-norm

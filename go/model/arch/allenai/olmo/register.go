@@ -3,7 +3,7 @@
 package olmo
 
 import (
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 func weightNames(modelType string) model.WeightNames {

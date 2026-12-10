@@ -26,7 +26,7 @@
 // shared definitions without refactoring the existing ones.
 package chat
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // Role is the author of a message (§6.1). The wire form is the lower-case
 // string; use ParseRole to read caller input and String to emit it.

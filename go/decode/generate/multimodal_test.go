@@ -5,8 +5,8 @@ package generate
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // pngMagic is a minimal byte sequence standing in for image content — the

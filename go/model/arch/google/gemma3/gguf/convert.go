@@ -6,9 +6,9 @@ import (
 	"encoding/binary"
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/internal/pathx"
-	basegguf "dappco.re/go/inference/model/gguf"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/internal/pathx"
+	basegguf "github.com/dappcore/go-inference/go/model/gguf"
 )
 
 // gemma3ModelTypes are the config.json model_type values that select the

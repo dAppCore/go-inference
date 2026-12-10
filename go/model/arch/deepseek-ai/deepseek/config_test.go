@@ -5,9 +5,9 @@ package deepseek
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // Fixture source: https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite/blob/main/config.json

@@ -5,8 +5,8 @@ package policy
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // ExampleWrapResolverMediated shows the grade-G2 wrapper decorating a resolver so

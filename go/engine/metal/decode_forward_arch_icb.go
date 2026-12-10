@@ -11,9 +11,9 @@ import (
 	"sync"
 	"unsafe"
 
-	core "dappco.re/go"
-	icbop "dappco.re/go/inference/engine/metal/ops/icb"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	icbop "github.com/dappcore/go-inference/go/engine/metal/ops/icb"
+	"github.com/dappcore/go-inference/go/model"
 	"github.com/tmc/apple/foundation"
 	"github.com/tmc/apple/metal"
 	"github.com/tmc/apple/objc"

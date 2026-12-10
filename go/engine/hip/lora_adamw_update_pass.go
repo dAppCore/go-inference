@@ -7,8 +7,8 @@ package hip
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // RunNativeLoRABackwardPass computes reference LoRA A/B gradients for one

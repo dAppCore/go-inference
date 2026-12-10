@@ -8,9 +8,9 @@ import (
 	"os"
 	"testing"
 
-	core "dappco.re/go"
-	g3 "dappco.re/go/inference/model/arch/google/gemma3" // importing registers the gemma3 ArchSpec (NormBiasOne folding) for LoadDir
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	g3 "github.com/dappcore/go-inference/go/model/arch/google/gemma3" // importing registers the gemma3 ArchSpec (NormBiasOne folding) for LoadDir
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // TestLoadDir_Gemma3TiedFoldedNorms is the #1851 regression: a gemma3 checkpoint ties its lm_head to

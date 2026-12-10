@@ -9,7 +9,7 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestForwardCaptureHiddens verifies the activation-saving forward on a real (synthetic) dense

@@ -4,7 +4,7 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"dappco.re/go"
+	"github.com/dappcore/go"
 )
 
 func TestInflux_NewInfluxClient_Good(t *core.T) {

@@ -14,10 +14,10 @@ package spine
 import (
 	"testing"
 
-	"dappco.re/go/inference/decode/parser"
-	"dappco.re/go/inference/kv/memory"
-	"dappco.re/go/inference/model/bundle"
-	"dappco.re/go/inference/train/lora"
+	"github.com/dappcore/go-inference/go/decode/parser"
+	"github.com/dappcore/go-inference/go/kv/memory"
+	"github.com/dappcore/go-inference/go/model/bundle"
+	"github.com/dappcore/go-inference/go/train/lora"
 )
 
 // Sinks defeat compiler DCE.

@@ -5,7 +5,7 @@ package gemma4
 import (
 	"strings"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 const (

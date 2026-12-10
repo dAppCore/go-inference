@@ -2,7 +2,7 @@
 
 // command.go: the cmd-facing SSD/SFT business logic, rescued out of go-mlx's
 // cmd/mlx {ssd,sft} commands so it lives in a go-inference library rather than
-// dying with go-mlx's cmd/ — the same move dappco.re/go/inference/generate made
+// dying with go-mlx's cmd/ — the same move github.com/dappcore/go-inference/go/generate made
 // for the generate verb. cmd/lem {ssd,sft} are thin flag-parsing over
 // RunSSDCommand / RunSFTCommand.
 //
@@ -17,11 +17,11 @@ import (
 	"context"
 	"io"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/tokenizer"
-	"dappco.re/go/inference/train/dataset"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/train/dataset"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // SSDCommandConfig is the declarative `lem ssd` request mirroring go-mlx's ssd

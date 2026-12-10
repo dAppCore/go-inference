@@ -9,9 +9,9 @@ import (
 	"math/rand"
 	"testing"
 
-	core "dappco.re/go"
-	decodedflash "dappco.re/go/inference/decode/dflash"
-	zlabdflash "dappco.re/go/inference/model/arch/z-lab/dflash"
+	core "github.com/dappcore/go"
+	decodedflash "github.com/dappcore/go-inference/go/decode/dflash"
+	zlabdflash "github.com/dappcore/go-inference/go/model/arch/z-lab/dflash"
 )
 
 // dflash_zlab_test.go proves the engine's real-z-lab DFlash block forward

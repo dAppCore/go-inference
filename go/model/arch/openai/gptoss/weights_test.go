@@ -5,8 +5,8 @@ package gptoss
 import (
 	"testing"
 
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // TestWeightNames pins the GPT-OSS tensor layout: the load-bearing norm mapping (the FFN pre-norm IS

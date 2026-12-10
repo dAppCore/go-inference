@@ -8,8 +8,8 @@ import (
 	"os"
 	"testing"
 
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/arch/mistralai/mistral"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/arch/mistralai/mistral"
 )
 
 // TestMistralYaRNExecutor_Good gates the freqs-rope threaded through the decode

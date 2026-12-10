@@ -5,7 +5,7 @@ package dotsocr
 import (
 	"testing"
 
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // TestNumel_Good hand-verifies the element-count product over a multi-dim shape.

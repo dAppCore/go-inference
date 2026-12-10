@@ -3,8 +3,8 @@
 package engine
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // Example_trainer demonstrates the [Trainer] lifecycle from the trainer.go

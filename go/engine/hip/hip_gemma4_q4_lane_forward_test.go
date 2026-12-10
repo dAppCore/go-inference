@@ -11,9 +11,9 @@ import (
 	"strings"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/kv"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 func TestHIPGemma4Q4LaneForwardMatchesSerial_Good(t *testing.T) {

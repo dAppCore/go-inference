@@ -5,7 +5,7 @@ package llama
 import (
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 func TestLlamaRegistered_Good(t *testing.T) {

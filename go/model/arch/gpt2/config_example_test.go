@@ -2,7 +2,7 @@
 
 package gpt2
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleConfig_Arch() {
 	cfg := Config{Hidden: 768, Heads: 12, Layers: 12, Positions: 1024, Vocab: 50257}

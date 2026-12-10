@@ -3,10 +3,10 @@
 package glmocr
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 
-	"dappco.re/go/inference/decode/tokenizer"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // ocr.go is the top-level orchestration a `lem ocr` verb (a sibling lane, wired at merge — see

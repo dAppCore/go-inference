@@ -5,7 +5,7 @@
 package native
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // turboquant_capture_tap.go is the RFC #41 slice S3 read-only tap: it reads a

@@ -5,7 +5,7 @@ package enginegate
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // HFModelPath resolves a Hugging Face repo to its local snapshot directory in

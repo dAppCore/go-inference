@@ -2,7 +2,7 @@
 
 package llama4
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleConfig_Arch() {
 	cfg := Config{HiddenSize: 8, IntermediateSize: 12, IntermediateSizeMLP: 16, NumHiddenLayers: 2, NumAttentionHeads: 2, HeadDim: 4, NumLocalExperts: 2, NumExpertsPerTok: 1, VocabSize: 32}

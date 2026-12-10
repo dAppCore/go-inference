@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	coreprovider "dappco.re/go/api/pkg/provider"
-	ratelimit "dappco.re/go/ratelimit"
+	core "github.com/dappcore/go"
+	coreprovider "github.com/dappcore/api/go/pkg/provider"
+	ratelimit "github.com/dappcore/go-ratelimit/go"
 	"github.com/gin-gonic/gin"
 )
 

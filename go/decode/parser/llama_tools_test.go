@@ -5,7 +5,7 @@ package parser
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestLlamaTools_SupportsToolSyntax_Good(t *testing.T) {

@@ -12,7 +12,7 @@ import (
 	_ "image/png"
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // VisionImageFeatureConfig mirrors the Gemma 4 image_processor section needed

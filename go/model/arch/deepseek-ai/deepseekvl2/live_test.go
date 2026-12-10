@@ -24,7 +24,7 @@ import (
 // just run slow — it panics the package:
 //
 //	panic: test timed out after 10m0s
-//	FAIL dappco.re/go/inference/model/arch/deepseek-ai/deepseekvl2  608.495s
+//	FAIL github.com/dappcore/go-inference/go/model/arch/deepseek-ai/deepseekvl2  608.495s
 //
 // CI never saw it because a hosted runner has no ~/.cache/huggingface, so the
 // resolver skips first. Same shape, same fix as the sibling OCR arch —

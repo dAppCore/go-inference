@@ -5,10 +5,10 @@ package session
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/model/artifact"
-	"dappco.re/go/inference/model/state/session/internal/sessionfake"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/model/artifact"
+	"github.com/dappcore/go-inference/go/model/state/session/internal/sessionfake"
 )
 
 // TestArtifact_Session_ExportArtifacts_Good captures the retained KV state and

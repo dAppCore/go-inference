@@ -7,7 +7,7 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // affineParityTol bounds the per-element float32 gap QuantParity accepts when a

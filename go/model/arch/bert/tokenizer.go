@@ -5,7 +5,7 @@ package bert
 import (
 	"unicode"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 	"golang.org/x/text/unicode/norm"
 )
 

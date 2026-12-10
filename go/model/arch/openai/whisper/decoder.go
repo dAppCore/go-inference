@@ -2,7 +2,7 @@
 
 package whisper
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // decoder.go is WhisperDecoder ported host-side: token embedding + the learned position table (absolute
 // position = index into the sequence, matching WhisperPositionalEmbedding's plain weight[pos] lookup) →

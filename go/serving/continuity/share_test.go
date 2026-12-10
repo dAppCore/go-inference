@@ -7,12 +7,12 @@ import (
 	"iter"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/kv/prefixindex"
-	"dappco.re/go/inference/model/spine"
-	state "dappco.re/go/inference/model/state"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/kv/prefixindex"
+	"github.com/dappcore/go-inference/go/model/spine"
+	state "github.com/dappcore/go-inference/go/model/state"
 )
 
 // --- fakes: a plain-Go engine surface for the cross-conversation share path ---

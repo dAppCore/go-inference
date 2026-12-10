@@ -9,9 +9,9 @@ import (
 	"strings"
 	"testing"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // train_trainer_layers_test.go gates the stage-3 wiring of #40: per-layer projection TargetKeys are

@@ -5,7 +5,7 @@ package lek
 import (
 	"testing"
 
-	"dappco.re/go/i18n/reversal"
+	"github.com/dappcore/go-i18n/go/reversal"
 )
 
 // Coverage-completion tests that drive unexported functions directly

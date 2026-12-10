@@ -3,8 +3,8 @@
 package mtp
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // assistant_spec.go is the REACTIVE attached-drafter contract, the assistant-side twin of

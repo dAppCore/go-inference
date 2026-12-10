@@ -5,12 +5,12 @@
 package native
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/dflash"
-	"dappco.re/go/inference/decode/tokenizer"
-	"dappco.re/go/inference/engine"
-	zlabdflash "dappco.re/go/inference/model/arch/z-lab/dflash"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/dflash"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/engine"
+	zlabdflash "github.com/dappcore/go-inference/go/model/arch/z-lab/dflash"
 )
 
 // assistant_dflash_zlab.go is the z-lab-convention twin of assistant_dflash.go

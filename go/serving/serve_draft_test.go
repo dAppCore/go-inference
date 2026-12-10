@@ -5,8 +5,8 @@ package serving
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/mtp"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/mtp"
 )
 
 // writeGemma4Pack writes a minimal gemma4 model pack (config.json declaring a

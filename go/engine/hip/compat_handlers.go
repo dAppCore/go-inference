@@ -11,11 +11,11 @@ import (
 	"sort"
 	"strings"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/serving/provider/anthropic"
-	"dappco.re/go/inference/serving/provider/ollama"
-	openaicompat "dappco.re/go/inference/serving/provider/openai"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/serving/provider/anthropic"
+	"github.com/dappcore/go-inference/go/serving/provider/ollama"
+	openaicompat "github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 // NewAnthropicMessagesHandler exposes Anthropic Messages over a caller-provided

@@ -4,7 +4,7 @@
 
 package native
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // audio_f32.go is the fp32 audio-block path. The gemma4 audio tower's gradient-clipping clamp scalars
 // are f32 (metal.FromValue), so metal.Clip(bf16, f32, f32) PROMOTES the activation to f32 — from the

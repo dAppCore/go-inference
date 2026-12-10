@@ -7,8 +7,8 @@ import (
 	stdio "io"
 	"strconv"
 
-	core "dappco.re/go"
-	state "dappco.re/go/inference/model/state"
+	core "github.com/dappcore/go"
+	state "github.com/dappcore/go-inference/go/model/state"
 )
 
 // SaveStateBlocks stores each KV block as a separate State chunk and returns a

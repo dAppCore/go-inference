@@ -9,7 +9,7 @@ package lora
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // exampleLoader is a zero-work Loader for godoc examples — same shape as

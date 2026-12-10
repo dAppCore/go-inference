@@ -7,9 +7,9 @@ import (
 	"iter"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // vision.go bridges an engine's vision tower to the engine-neutral serve surface.

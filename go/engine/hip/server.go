@@ -13,8 +13,8 @@ import (
 	"syscall"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/engine/hip/internal/llamacpp"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/engine/hip/internal/llamacpp"
 )
 
 var (

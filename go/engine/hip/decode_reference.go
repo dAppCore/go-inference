@@ -4,7 +4,7 @@
 
 package hip
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func rocmReferencePromptLookupDraft(tokens []int32, minMatch, maxDraft int) ([]int32, error) {
 	if minMatch <= 0 {

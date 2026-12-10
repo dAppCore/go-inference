@@ -5,9 +5,9 @@ package merge
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 func TestCompare_ComparePacks_Good(t *core.T) {

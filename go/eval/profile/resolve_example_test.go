@@ -12,7 +12,7 @@ package profile_test
 import (
 	"fmt"
 
-	prof "dappco.re/go/inference/eval/profile"
+	prof "github.com/dappcore/go-inference/go/eval/profile"
 )
 
 // A Gemma-4 multimodal wrapper whose text_config names its text tower resolves

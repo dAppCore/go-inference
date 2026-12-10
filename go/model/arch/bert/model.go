@@ -7,9 +7,9 @@ import (
 	"math"
 	"sort"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // Model is a loaded host BERT encoder: config, weights, tokeniser, and the

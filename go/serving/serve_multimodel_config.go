@@ -10,7 +10,7 @@ package serving
 import (
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ModelsConfig is the on-disk shape of a --models-config file: the residency

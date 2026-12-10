@@ -10,7 +10,7 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestHIPDiffusionExpectedEmbeddingLaunch_Good_SelectsAffineGroup64Rows16(t *testing.T) {

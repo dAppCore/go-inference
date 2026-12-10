@@ -9,7 +9,7 @@ import (
 	"slices"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // mask_golden_test.go pins the host Conformer validity-mask path (Mantis #1839, audio unit D), ported

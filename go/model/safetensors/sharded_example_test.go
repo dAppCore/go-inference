@@ -5,9 +5,9 @@ package safetensors_test
 import (
 	"fmt"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // ExampleLoadDir reads a checkpoint directory holding a single model.safetensors (no

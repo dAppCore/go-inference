@@ -5,7 +5,7 @@ package gguf
 import (
 	"testing"
 
-	basegguf "dappco.re/go/inference/model/gguf"
+	basegguf "github.com/dappcore/go-inference/go/model/gguf"
 )
 
 // gemma3TestConfig is a compact gemma3_text config.json carrying every

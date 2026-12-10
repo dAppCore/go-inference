@@ -5,11 +5,11 @@ package session
 import (
 	"context"
 
-	"dappco.re/go/inference/model/artifact"
+	"github.com/dappcore/go-inference/go/model/artifact"
 )
 
 // ExportArtifacts captures the session state and exports it as local
-// artifacts via dappco.re/go/inference/artifact.
+// artifacts via github.com/dappcore/go-inference/go/artifact.
 //
 //	record, err := session.ExportArtifacts(artifact.Options{Model: "gemma3-1b"})
 func (s *Session) ExportArtifacts(opts artifact.Options) (*artifact.Record, error) {

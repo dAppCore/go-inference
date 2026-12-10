@@ -7,9 +7,9 @@ package native
 import (
 	"testing"
 
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/mtp"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/mtp"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // assistant_synthetic_session_test.go builds a REUSABLE synthetic speculative-decode

@@ -18,7 +18,7 @@
 
 package openai
 
-import "dappco.re/go/inference/jsonenc"
+import "github.com/dappcore/go-inference/go/jsonenc"
 
 // appendChatMessageDelta walks the two-field ChatMessageDelta into buf.
 // Same shape and escape contract as ChatMessageDelta.MarshalJSON, but

@@ -7,7 +7,7 @@ package native
 import (
 	"os"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleEmbedGatherQuantBF16 shows the GPU dequant-gather call shape: one

@@ -6,14 +6,14 @@ import (
 	"context"
 	"fmt"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/kv"
-	mlxbundle "dappco.re/go/inference/model/bundle"
-	"dappco.re/go/inference/model/spine"
-	memvid "dappco.re/go/inference/model/state"
-	"dappco.re/go/inference/model/state/agent"
-	"dappco.re/go/inference/model/state/session/internal/sessionfake"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/kv"
+	mlxbundle "github.com/dappcore/go-inference/go/model/bundle"
+	"github.com/dappcore/go-inference/go/model/spine"
+	memvid "github.com/dappcore/go-inference/go/model/state"
+	"github.com/dappcore/go-inference/go/model/state/agent"
+	"github.com/dappcore/go-inference/go/model/state/session/internal/sessionfake"
 )
 
 // ExampleNew wraps an already-created native session handle — the

@@ -7,7 +7,7 @@ import (
 	"slices"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Store is the pluggable persistence behind a Registry. The default is

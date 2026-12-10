@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // vision_preprocess_test.go proves the #59 normalisation follow-up's own pieces:

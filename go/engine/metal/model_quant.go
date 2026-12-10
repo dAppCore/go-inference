@@ -4,7 +4,7 @@
 
 package native
 
-import "dappco.re/go/inference/model"
+import "github.com/dappcore/go-inference/go/model"
 
 // affineQMV is the no-cgo backend's affine quant compute — pkg/native's entry in
 // the backend cross-section of the quant compute (pkg/model). It is a bf16-

@@ -6,7 +6,7 @@ import (
 	"context"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Policy tunes the backoff loop (RFC §6.7). A zero Policy is usable —

@@ -2,7 +2,7 @@
 
 package rwkv7
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleBlockForwardF32() {
 	cfg := BlockConfig{NumHeads: 2, KeyDim: 4, ValueDim: 6}

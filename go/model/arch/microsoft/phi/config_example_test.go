@@ -2,7 +2,7 @@
 
 package phi
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleConfig_Arch() {
 	cfg := Config{ModelType: "phi", HiddenSize: 8, IntermediateSize: 16, NumHiddenLayers: 1, NumAttentionHeads: 2, VocabSize: 12, LayerNormEps: 1e-5}

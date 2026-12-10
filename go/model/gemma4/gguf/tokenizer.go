@@ -3,8 +3,8 @@
 package gguf
 
 import (
-	core "dappco.re/go"
-	basegguf "dappco.re/go/inference/model/gguf"
+	core "github.com/dappcore/go"
+	basegguf "github.com/dappcore/go-inference/go/model/gguf"
 )
 
 // gemma-4 GGML token-type codes (llama.cpp's llama_token_type). Norm tokens are

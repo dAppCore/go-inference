@@ -5,7 +5,7 @@ package api
 import (
 	"net/http"
 
-	"dappco.re/go/inference/eval/score/lek"
+	"github.com/dappcore/go-inference/go/eval/score/lek"
 	"github.com/gin-gonic/gin"
 )
 

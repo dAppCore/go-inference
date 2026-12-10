@@ -6,7 +6,7 @@ import (
 	"slices"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 func ptrF32(v float32) *float32 { return &v }

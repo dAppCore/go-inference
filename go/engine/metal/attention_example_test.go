@@ -7,7 +7,7 @@ package native
 import (
 	"os"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleAttentionBlock shows the fused attention-half-of-a-decode-step call shape: rmsnorm ->

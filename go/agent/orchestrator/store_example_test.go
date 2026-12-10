@@ -3,8 +3,8 @@
 package orchestrator
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/agent/work"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/agent/work"
 )
 
 func ExampleCommit() {

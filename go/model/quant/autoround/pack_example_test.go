@@ -5,8 +5,8 @@ package autoround_test
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/quant/autoround"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/quant/autoround"
 )
 
 // ExampleReadPackInfo reads an AutoRound sidecar from a model directory,

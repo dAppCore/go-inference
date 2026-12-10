@@ -5,8 +5,8 @@ package model
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // The infer benches baseline the read-the-dim-FROM-THE-SHAPE rule (AX-11): at load, a

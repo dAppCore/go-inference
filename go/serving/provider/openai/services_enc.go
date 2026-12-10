@@ -8,8 +8,8 @@
 package openai
 
 import (
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/jsonenc"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/jsonenc"
 )
 
 // appendRerankScore walks one inference.RerankScore into buf. The

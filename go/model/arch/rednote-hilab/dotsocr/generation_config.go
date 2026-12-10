@@ -2,7 +2,7 @@
 
 package dotsocr
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // GenerationConfig is the architecture-relevant subset of a DOTS-OCR generation_config.json —
 // just the stop-token set GreedyDecode needs (ocr.go). eos_token_id ships as a JSON array on the

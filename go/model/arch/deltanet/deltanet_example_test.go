@@ -2,7 +2,7 @@
 
 package deltanet
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleGatedDeltaRuleF32() {
 	const H, D = 1, 2

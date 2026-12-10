@@ -4,7 +4,7 @@
 
 package hip
 
-import "dappco.re/go/inference"
+import "github.com/dappcore/go-inference/go"
 
 // ROCmRuntimeTokenModel is the loaded native ROCm analogue of go-mlx's
 // SessionModel: callers drive text generation through inference.TextModel, and

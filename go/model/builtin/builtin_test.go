@@ -5,8 +5,8 @@ package builtin_test
 import (
 	"testing"
 
-	"dappco.re/go/inference/model"
-	_ "dappco.re/go/inference/model/builtin"
+	"github.com/dappcore/go-inference/go/model"
+	_ "github.com/dappcore/go-inference/go/model/builtin"
 )
 
 // TestBuiltinRegistersQwenHybrids is the blank-import round-trip: importing builtin must carry the

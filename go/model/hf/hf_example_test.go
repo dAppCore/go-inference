@@ -6,7 +6,7 @@ import (
 	"context"
 	"fmt"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleNewRemoteSource constructs a Hugging Face Hub metadata source. The

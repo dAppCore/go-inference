@@ -8,8 +8,8 @@ import (
 	"strconv"
 	"strings"
 
-	"dappco.re/go/inference"
-	modelgemma4 "dappco.re/go/inference/engine/hip/model/gemma4"
+	"github.com/dappcore/go-inference/go"
+	modelgemma4 "github.com/dappcore/go-inference/go/engine/hip/model/gemma4"
 )
 
 type Gemma4DeclaredFeatures struct {

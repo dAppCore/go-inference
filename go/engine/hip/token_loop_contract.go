@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 const ROCmTokenLoopContract = "rocm-token-loop-v1"

@@ -2,7 +2,7 @@
 
 package privacyfilter
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleParseConfig() {
 	cfg, err := ParseConfig([]byte(`{"model_type":"openai_privacy_filter","hidden_size":640,"num_hidden_layers":8,"num_local_experts":128,"num_experts_per_tok":4}`))

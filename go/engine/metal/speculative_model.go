@@ -24,16 +24,16 @@ import (
 	"sync"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/dflash"
-	"dappco.re/go/inference/decode/tokenizer"
-	"dappco.re/go/inference/engine"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/arch/Qwen/qwen35"
-	zlabdflash "dappco.re/go/inference/model/arch/z-lab/dflash"
-	"dappco.re/go/inference/model/mtp"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/dflash"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/engine"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/arch/Qwen/qwen35"
+	zlabdflash "github.com/dappcore/go-inference/go/model/arch/z-lab/dflash"
+	"github.com/dappcore/go-inference/go/model/mtp"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // speculativeModel adapts a target ArchSession + drafter AssistantPair to

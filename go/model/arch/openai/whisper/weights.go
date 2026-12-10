@@ -5,8 +5,8 @@ package whisper
 import (
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // weights.go reads a WhisperForConditionalGeneration checkpoint's safetensors into the flat f32 slices

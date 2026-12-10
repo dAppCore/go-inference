@@ -10,7 +10,7 @@ import (
 	"testing"
 	"unsafe"
 
-	"dappco.re/go/inference/engine/scheme"
+	"github.com/dappcore/go-inference/go/engine/scheme"
 )
 
 // TestAttention_AttentionBlock_Good proves the fused on-device attention block (rmsnorm ->

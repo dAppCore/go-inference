@@ -5,7 +5,7 @@ package parser
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestReasoning_BuiltinParsers_Good(t *testing.T) {

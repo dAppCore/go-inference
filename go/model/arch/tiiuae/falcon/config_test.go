@@ -5,7 +5,7 @@ package falcon
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Fixture source: https://huggingface.co/tiiuae/falcon-rw-1b/blob/main/config.json

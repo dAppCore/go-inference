@@ -5,7 +5,7 @@ package workspace
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 var workspaceBenchmarkResult core.Result

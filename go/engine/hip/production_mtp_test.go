@@ -9,9 +9,9 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	inferdecode "dappco.re/go/inference/decode"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	inferdecode "github.com/dappcore/go-inference/go/decode"
 )
 
 var productionMTPSink ProductionMTPPromotionDecision

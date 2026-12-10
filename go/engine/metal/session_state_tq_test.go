@@ -11,9 +11,9 @@ import (
 	"testing"
 	"unsafe"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	g4 "dappco.re/go/inference/model/gemma4"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	g4 "github.com/dappcore/go-inference/go/model/gemma4"
 )
 
 // session_state_tq_test.go — the MIXED-cache-kind snapshot block codec gates

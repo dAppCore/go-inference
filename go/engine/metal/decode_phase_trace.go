@@ -7,7 +7,7 @@ package native
 import (
 	"time"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // decode_phase_trace.go is the production-path exposure of the pieceTiming

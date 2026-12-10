@@ -7,7 +7,7 @@ package native
 import (
 	"testing"
 
-	"dappco.re/go/inference/engine/scheme"
+	"github.com/dappcore/go-inference/go/engine/scheme"
 )
 
 // TestNativeSchemeConsumption gates R4/R5: native registers the gemma4 sequence-mixer + KV-cache

@@ -4,7 +4,7 @@ package attn
 
 import "maps"
 
-import "dappco.re/go/inference/model/safetensors"
+import "github.com/dappcore/go-inference/go/model/safetensors"
 
 // SplitContiguousGateUp exposes a fused [gate; up] row tensor under the two
 // canonical dense-MLP roles consumed by Assemble.

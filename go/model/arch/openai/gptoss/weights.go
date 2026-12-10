@@ -2,7 +2,7 @@
 
 package gptoss
 
-import "dappco.re/go/inference/model"
+import "github.com/dappcore/go-inference/go/model"
 
 // WeightNames returns the GPT-OSS tensor layout for model.Assemble — StandardWeightNames with the MoE
 // overrides. Names verified against the REAL checkpoint's tensor index (never guessed): both

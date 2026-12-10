@@ -16,8 +16,8 @@ package batch_test
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/serving/batch"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/serving/batch"
 )
 
 // benchCall is an allocation-free Call: it returns a pre-boxed result and a

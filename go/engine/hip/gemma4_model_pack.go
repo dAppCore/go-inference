@@ -7,10 +7,10 @@ package hip
 import (
 	"strings"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine/hip/internal/gguf"
-	modelgemma4 "dappco.re/go/inference/engine/hip/model/gemma4"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine/hip/internal/gguf"
+	modelgemma4 "github.com/dappcore/go-inference/go/engine/hip/model/gemma4"
 )
 
 func applyROCmGemma4ModelPackSupportLabels(inspection *inference.ModelPackInspection, path string) {

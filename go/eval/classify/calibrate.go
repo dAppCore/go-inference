@@ -4,9 +4,9 @@ import (
 	"context"
 	"time"
 
-	"dappco.re/go"
-	"dappco.re/go/inference"
-	golog "dappco.re/go/log"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	golog "github.com/dappcore/go-log/go"
 )
 
 // CalibrationSample is a single text entry for model comparison.

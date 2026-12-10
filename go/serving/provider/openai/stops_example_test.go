@@ -2,7 +2,7 @@
 
 package openai
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleTruncateAtStopSequence() {
 	got := TruncateAtStopSequence("Answer: 42.END trailing", []string{"END"})

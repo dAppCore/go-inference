@@ -2,7 +2,7 @@ package gguf
 
 import (
 	"bytes"
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 	"encoding/binary"
 	"strings"
 	"testing"

@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // heldSource yields deterministic tokens "<id>-0","<id>-1",… one per pull,

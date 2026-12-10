@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // qwenHybridReleasedIDs is every model_type string the Qwen 3.6 hybrid has been released under: qwen3_5 /

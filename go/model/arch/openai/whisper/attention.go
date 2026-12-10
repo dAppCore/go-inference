@@ -5,7 +5,7 @@ package whisper
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // attention.go is WhisperAttention ported host-side: standard multi-head softmax(QKᵀ)V, scaling folded

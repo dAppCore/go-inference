@@ -2,7 +2,7 @@
 
 package gemma4
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // Gemma4ImageFeatureConfig mirrors the image_processor / video_processor
 // sections of processor_config.json. Backends convert this neutral shape into

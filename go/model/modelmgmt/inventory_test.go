@@ -1,8 +1,8 @@
 package modelmgmt
 
 import (
-	"dappco.re/go"
-	"dappco.re/go/inference/eval/datapipe"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/datapipe"
 )
 
 // seedInventoryDetailsDB creates and populates the tables gatherDetails

@@ -9,7 +9,7 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestGptOssMoE_GptOssRouterTopK_Good proves the router-bias placement: the bias lands BEFORE

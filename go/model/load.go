@@ -3,9 +3,9 @@
 package model
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // load.go is the engine's single REACTIVE loader: read a checkpoint dir, probe model_type, and react to

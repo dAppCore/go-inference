@@ -7,7 +7,7 @@ import (
 	"context"
 	"testing"
 
-	state "dappco.re/go/inference/model/state"
+	state "github.com/dappcore/go-inference/go/model/state"
 )
 
 // TestBlocksSave_Snapshot_SaveStateBlocks_Good saves the four-token fixture as a

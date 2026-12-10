@@ -2,7 +2,7 @@
 
 package glmocr
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleTextForward runs the text decoder stack over 3 plain-text token embeddings (no image
 // span — every position's 3D mrope axes collapse to the ordinary 0,1,2 counter) using the same

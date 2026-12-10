@@ -15,7 +15,7 @@ import (
 	"strings"
 	"time"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 const rocmTuningMachineHashLabel = "machine_hash"

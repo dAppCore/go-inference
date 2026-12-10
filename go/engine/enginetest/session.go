@@ -6,8 +6,8 @@ import (
 	"context"
 	"testing"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/kv"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 // SessionHandle runs the conformance suite for one engine's

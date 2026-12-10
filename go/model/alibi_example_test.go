@@ -3,8 +3,8 @@
 package model_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 func ExampleALiBiSlopes() {

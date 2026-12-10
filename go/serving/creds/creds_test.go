@@ -3,7 +3,7 @@
 package creds
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestCreds_Resolve_Good covers the happy paths of credential resolution (RFC

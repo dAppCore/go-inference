@@ -6,7 +6,7 @@ import (
 	"encoding/binary"
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func le16(v uint16) []byte {

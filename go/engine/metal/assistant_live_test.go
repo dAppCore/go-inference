@@ -8,8 +8,8 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/internal/enginegate"
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/internal/enginegate"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 func TestRealE2BAssistantLoadMetadata(t *testing.T) {

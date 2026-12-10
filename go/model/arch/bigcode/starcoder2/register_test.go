@@ -5,8 +5,8 @@ package starcoder2
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestRegister_WeightIndex_Good pins StarCoder2's tensor roles against its public sharded index.

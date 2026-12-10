@@ -1,6 +1,6 @@
 package agent
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleApproveExpansions() {
 	core.Println("ok")

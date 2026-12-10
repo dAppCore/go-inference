@@ -7,7 +7,7 @@ package native
 import (
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 func BenchmarkDecodeForwardArchOneLayerTwoTokens(b *testing.B) {

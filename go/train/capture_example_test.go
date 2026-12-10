@@ -7,7 +7,7 @@
 package train
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleCaptureRow builds one capture row — the bare prompt, the raw return

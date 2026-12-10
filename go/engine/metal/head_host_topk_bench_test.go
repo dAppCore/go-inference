@@ -8,7 +8,7 @@ import (
 	"math/rand"
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // BenchmarkHostTopKCandidatesBF16 is the selector's cost at real-vocab scale

@@ -8,8 +8,8 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/quant/mlxaffine"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/quant/mlxaffine"
 )
 
 // residual_norm_mlp_quant_device_test.go gates the packed-weight FFN-tail fold (#8-B slice 1) against

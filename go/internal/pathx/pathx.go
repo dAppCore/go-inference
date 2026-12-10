@@ -18,7 +18,7 @@ package pathx
 import (
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 var (

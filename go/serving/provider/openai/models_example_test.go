@@ -7,7 +7,7 @@ import (
 	"net/http/httptest"
 	"strings"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func ExampleNewModelsHandler() {

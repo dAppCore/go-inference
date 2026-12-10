@@ -5,9 +5,9 @@ package workspace
 import (
 	"context"
 
-	core "dappco.re/go"
-	process "dappco.re/go/process"
-	commandexec "dappco.re/go/process/exec"
+	core "github.com/dappcore/go"
+	process "github.com/dappcore/go-process/go"
+	commandexec "github.com/dappcore/go-process/go/exec"
 )
 
 // CommandOutcome preserves output and process status even when a command exits unsuccessfully.

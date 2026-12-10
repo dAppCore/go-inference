@@ -7,9 +7,9 @@ import (
 	"math/rand"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/dflash"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/dflash"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // zlab_test.go proves ZLabForward two ways, the same r2-r5 posture the rest of

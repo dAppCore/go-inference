@@ -7,8 +7,8 @@ package openai
 import (
 	"io"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // DecodeRequest decodes an OpenAI-compatible chat completion request.

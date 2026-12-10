@@ -10,11 +10,11 @@ import (
 	"slices"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine"
-	sharedmodel "dappco.re/go/inference/model"
-	modelvision "dappco.re/go/inference/model/vision"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine"
+	sharedmodel "github.com/dappcore/go-inference/go/model"
+	modelvision "github.com/dappcore/go-inference/go/model/vision"
 )
 
 type hipKVCaptureTokenModel struct{}

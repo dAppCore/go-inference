@@ -4,7 +4,7 @@ import (
 	"regexp"
 	"slices"
 
-	"dappco.re/go"
+	"github.com/dappcore/go"
 )
 
 // Probe defines a binary pass/fail capability check.

@@ -6,8 +6,8 @@ import (
 	"maps"
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 func defaultGemma4RopeParameters(cfg *Gemma4TextConfig) map[string]RopeParams {

@@ -5,7 +5,7 @@ package usage_test
 import (
 	"testing"
 
-	"dappco.re/go/inference/serving/usage"
+	"github.com/dappcore/go-inference/go/serving/usage"
 )
 
 // Package sinks defeat dead-code elimination so the benchmarked work survives.

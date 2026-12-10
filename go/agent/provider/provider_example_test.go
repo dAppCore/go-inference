@@ -5,7 +5,7 @@ package provider
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 type providerExampleFinder struct{}

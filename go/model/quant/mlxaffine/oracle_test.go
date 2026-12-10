@@ -7,8 +7,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"dappco.re/go/inference/model/quant/mlxaffine"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/quant/mlxaffine"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // The byte-oracle. mlx-community publishes gemma-4-12B-it in both bf16 and a 4-bit

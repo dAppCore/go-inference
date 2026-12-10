@@ -5,7 +5,7 @@ package dataset_test
 import (
 	"fmt"
 
-	"dappco.re/go/inference/train/dataset"
+	"github.com/dappcore/go-inference/go/train/dataset"
 )
 
 // ExampleNewSliceDataset shows the replayable in-memory dataset: iterate to

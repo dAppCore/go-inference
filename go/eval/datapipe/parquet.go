@@ -3,9 +3,9 @@ package datapipe
 import (
 	"bufio"
 
-	"dappco.re/go"
-	"dappco.re/go/inference"
-	coreio "dappco.re/go/io"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	coreio "github.com/dappcore/go-io/go"
 	"github.com/parquet-go/parquet-go"
 )
 

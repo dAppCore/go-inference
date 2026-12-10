@@ -4,7 +4,7 @@
 
 package native
 
-import "dappco.re/go/inference/model"
+import "github.com/dappcore/go-inference/go/model"
 
 // archICBOpCaps are the engine-side inputs to the per-layer ICB op layout: the
 // buffer-presence self-heals for hand-built callers that bypass model.Assemble

@@ -5,8 +5,8 @@ package starcoder2
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestConfig_ParseConfig_Good parses the unmodified bigcode/starcoder2-3b config.

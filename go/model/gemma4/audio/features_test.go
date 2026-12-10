@@ -8,7 +8,7 @@ import (
 	"slices"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // features_test.go pins the mel front-end's DSP internals (rfft, htkMelFilterBank, config

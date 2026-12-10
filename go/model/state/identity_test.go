@@ -14,7 +14,7 @@ package state
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestIdentity_ModelIdentity_JSONRoundTrip proves a fully populated

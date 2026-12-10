@@ -2,7 +2,7 @@
 
 package opt
 
-import "dappco.re/go/inference/model"
+import "github.com/dappcore/go-inference/go/model"
 
 // WeightNames maps Hugging Face OPT tensors onto the neutral assembler roles.
 func WeightNames() model.WeightNames {

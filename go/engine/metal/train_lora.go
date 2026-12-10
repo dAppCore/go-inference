@@ -4,7 +4,7 @@
 
 package native
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // train_lora.go adds the LoRA adapter — the actual trainable parameters of a native SFT (the base
 // weights stay frozen). A LoRA linear is y = x·Wᵀ + (alpha/rank)·(x·Aᵀ)·Bᵀ, with A [rank,in] and

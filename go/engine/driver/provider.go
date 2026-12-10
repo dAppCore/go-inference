@@ -5,9 +5,9 @@ package driver
 import (
 	"net/http"
 
-	core "dappco.re/go"
-	coreapi "dappco.re/go/api"
-	coreprovider "dappco.re/go/api/pkg/provider"
+	core "github.com/dappcore/go"
+	coreapi "github.com/dappcore/api/go"
+	coreprovider "github.com/dappcore/api/go/pkg/provider"
 	"github.com/gin-gonic/gin"
 )
 

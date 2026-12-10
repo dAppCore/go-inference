@@ -3,8 +3,8 @@
 package cohere_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/arch/CohereForAI/cohere"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/arch/CohereForAI/cohere"
 )
 
 func ExampleConfig() {

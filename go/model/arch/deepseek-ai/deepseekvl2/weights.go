@@ -3,8 +3,8 @@
 package deepseekvl2
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // projectorInputDim is the concat width MlpProjector's Linear(2048,1280) expects: CLIP's 1024-wide

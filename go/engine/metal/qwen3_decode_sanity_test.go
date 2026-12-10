@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/tokenizer"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
 )
 
 // qwen3_decode_sanity_test.go is #67's ordinary-decode-sanity receipt: a direct

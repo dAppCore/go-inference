@@ -6,7 +6,7 @@ import (
 	"math"
 	"math/cmplx"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // features.go is the engine-neutral mel feature extractor: raw 16 kHz waveform → the log-mel

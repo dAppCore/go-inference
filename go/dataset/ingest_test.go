@@ -3,7 +3,7 @@
 package dataset
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestIngestReport_tally(t *core.T) {

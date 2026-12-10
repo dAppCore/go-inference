@@ -5,9 +5,9 @@ package gemma4
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
-	"dappco.re/go/inference/model/vision"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/vision"
 )
 
 // TestAssembleVision builds a synthetic 2-layer SigLIP tower + projector and pins that AssembleVision

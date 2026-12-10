@@ -11,7 +11,7 @@ import (
 	"os"
 	"strings"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 const (

@@ -5,8 +5,8 @@
 package native
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/mtp"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/mtp"
 )
 
 // assistant_dflash.go is the block-parallel twin of the autoregressive MTP draft

@@ -7,10 +7,10 @@ package native
 import (
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model/safetensors"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // train_trainer.go promotes the real-session SFT proof (TestRealSessionHeadLoRASFT) into an exported,

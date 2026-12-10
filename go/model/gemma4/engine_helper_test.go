@@ -3,8 +3,8 @@
 package gemma4
 
 import (
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // gemma4Assemble runs the engine's generic assembler with gemma4's weight layout — gemma4 no longer

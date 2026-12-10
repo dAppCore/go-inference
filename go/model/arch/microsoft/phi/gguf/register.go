@@ -2,7 +2,7 @@
 
 package gguf
 
-import basegguf "dappco.re/go/inference/model/gguf"
+import basegguf "github.com/dappcore/go-inference/go/model/gguf"
 
 var phiSpec = basegguf.TransformerLaneSpec{
 	// Pinned to the checked-in Microsoft Phi-3 Mini config and safetensors

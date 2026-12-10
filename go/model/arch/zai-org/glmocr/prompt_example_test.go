@@ -2,7 +2,7 @@
 
 package glmocr
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleBuildPrompt documents BuildPrompt's call shape: pass a *tokenizer.Tokenizer loaded via
 // tokenizer.LoadTokenizer(dir + "/tokenizer.json") — a nil tokenizer (shown here so this Example

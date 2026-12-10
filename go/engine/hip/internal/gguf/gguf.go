@@ -12,7 +12,7 @@ import (
 	"io"
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ggufMagic is the GGUF file magic number: "GGUF" in little-endian.

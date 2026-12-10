@@ -5,7 +5,7 @@ package quant_test
 import (
 	"testing"
 
-	"dappco.re/go/inference/model/quant"
+	"github.com/dappcore/go-inference/go/model/quant"
 )
 
 // Realistic HuggingFace quantization_config payloads, one per method — the same

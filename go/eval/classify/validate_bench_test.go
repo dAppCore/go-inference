@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"dappco.re/go"
+	"github.com/dappcore/go"
 )
 
 func BenchmarkArticlePromptForLang(b *testing.B) {

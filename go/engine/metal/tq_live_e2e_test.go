@@ -9,7 +9,7 @@ import (
 	"os"
 	"testing"
 
-	"dappco.re/go/inference/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
 )
 
 // tq_live_e2e_test.go — the #41 S3 E2E live gate on the REAL gemma-4 e2b-4bit

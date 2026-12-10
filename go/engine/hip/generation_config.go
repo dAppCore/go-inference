@@ -12,8 +12,8 @@
 package hip
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/engine"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/engine"
 )
 
 // generationConfigStops parses the scalar or array eos_token_id form shipped

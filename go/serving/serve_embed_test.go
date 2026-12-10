@@ -13,9 +13,9 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	openai "dappco.re/go/inference/serving/provider/openai"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	openai "github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 // bgeSmallSnapshot resolves a local bge-small-en-v1.5 snapshot directory from

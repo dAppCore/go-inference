@@ -25,10 +25,10 @@
 package dflash
 
 import (
-	core "dappco.re/go"
-	decodedflash "dappco.re/go/inference/decode/dflash"
-	"dappco.re/go/inference/model/safetensors"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	decodedflash "github.com/dappcore/go-inference/go/decode/dflash"
+	"github.com/dappcore/go-inference/go/model/safetensors"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 const (

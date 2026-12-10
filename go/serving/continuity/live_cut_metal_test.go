@@ -23,12 +23,12 @@ import (
 	"strings"
 	"testing"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model/state"
-	"dappco.re/go/inference/serving/continuity"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model/state"
+	"github.com/dappcore/go-inference/go/serving/continuity"
 
-	_ "dappco.re/go/inference/engine/metal"  // registers the "metal" backend
-	_ "dappco.re/go/inference/model/builtin" // registers the built-in arches
+	_ "github.com/dappcore/go-inference/go/engine/metal"  // registers the "metal" backend
+	_ "github.com/dappcore/go-inference/go/model/builtin" // registers the built-in arches
 )
 
 func TestLiveCutTurnServeGate(t *testing.T) {

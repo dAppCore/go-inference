@@ -6,9 +6,9 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	inferstate "dappco.re/go/inference/model/state"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	inferstate "github.com/dappcore/go-inference/go/model/state"
 )
 
 func TestBookStateDemo_Ask_Good_TeacherUsesBookState(t *testing.T) {

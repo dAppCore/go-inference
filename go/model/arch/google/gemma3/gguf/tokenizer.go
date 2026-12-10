@@ -3,9 +3,9 @@
 package gguf
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/tokenizer"
-	basegguf "dappco.re/go/inference/model/gguf"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	basegguf "github.com/dappcore/go-inference/go/model/gguf"
 )
 
 // gemma3AddedTokenScore is the score llama.cpp's converter assigns to every

@@ -9,7 +9,7 @@ package scheme
 import (
 	"strings"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 const RegistryContract = "rocm-scheme-registry-v1"

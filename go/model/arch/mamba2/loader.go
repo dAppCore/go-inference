@@ -5,8 +5,8 @@ package mamba2
 import (
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // loader.go builds a MambaModel from a checkpoint's safetensors. Mamba-2 weights do not fit the

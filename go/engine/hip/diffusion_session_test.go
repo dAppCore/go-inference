@@ -10,8 +10,8 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 type rocmDiffusionSessionTestDouble struct {

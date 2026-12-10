@@ -10,7 +10,7 @@ import (
 	"os"
 	"testing"
 
-	g4 "dappco.re/go/inference/model/gemma4"
+	g4 "github.com/dappcore/go-inference/go/model/gemma4"
 )
 
 // TestDecodeRopePerType gates per-attention-type RoPE: on an all-sliding model the decode

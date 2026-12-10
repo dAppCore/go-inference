@@ -1,6 +1,6 @@
 package hip
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleDiscoverModels() {
 	models, err := DiscoverModels(core.TempDir())

@@ -8,7 +8,7 @@ package lora
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleIsCannotFit shows the caller-facing routing decision: a Pool that

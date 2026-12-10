@@ -5,9 +5,9 @@ package audio
 import (
 	"math"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/quant/mlxaffine"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/quant/mlxaffine"
 )
 
 // primitives.go is the pure-host float32 numeric kernel set the Conformer tower composes: GEMM, conv2d,

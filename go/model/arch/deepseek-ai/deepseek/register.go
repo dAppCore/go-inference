@@ -3,8 +3,8 @@
 package deepseek
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // Names documents the DeepSeek MLA and routed-expert tensor layout.

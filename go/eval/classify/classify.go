@@ -6,9 +6,9 @@ import (
 	"io"
 	"time"
 
-	"dappco.re/go"
-	"dappco.re/go/inference"
-	golog "dappco.re/go/log"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	golog "github.com/dappcore/go-log/go"
 )
 
 // ClassifyStats reports metrics from a ClassifyCorpus run.

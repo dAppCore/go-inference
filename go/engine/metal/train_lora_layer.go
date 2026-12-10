@@ -4,7 +4,7 @@
 
 package native
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // train_lora_layer.go is the HOST-SIDE correctness reference for the per-LAYER projection LoRA backward
 // (#31) — the maths the trainer refusal (validateHeadLoRATargets) guards until it is wired. A layer

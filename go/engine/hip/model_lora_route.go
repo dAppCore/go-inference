@@ -5,9 +5,9 @@ package hip
 import (
 	"strings"
 
-	"dappco.re/go/inference"
-	rocmmodel "dappco.re/go/inference/engine/hip/model"
-	rocmprofile "dappco.re/go/inference/engine/hip/profile"
+	"github.com/dappcore/go-inference/go"
+	rocmmodel "github.com/dappcore/go-inference/go/engine/hip/model"
+	rocmprofile "github.com/dappcore/go-inference/go/engine/hip/profile"
 )
 
 const (

@@ -2,7 +2,7 @@
 
 package model
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleBackendQuant shows the (backend,kind) cross-section: a backend registers its
 // quant compute under its own name, and the engine resolves a weight's matvec by the

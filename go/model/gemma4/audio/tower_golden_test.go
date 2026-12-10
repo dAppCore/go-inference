@@ -10,9 +10,9 @@ import (
 	"os"
 	"testing"
 
-	"dappco.re/go/inference/model"
-	_ "dappco.re/go/inference/model/gemma4" // register the gemma4 ArchSpec so model.Load assembles the audio tower
-	"dappco.re/go/inference/model/quant/mlxaffine"
+	"github.com/dappcore/go-inference/go/model"
+	_ "github.com/dappcore/go-inference/go/model/gemma4" // register the gemma4 ArchSpec so model.Load assembles the audio tower
+	"github.com/dappcore/go-inference/go/model/quant/mlxaffine"
 )
 
 // tower_golden_test.go pins the host Conformer tower to HF Gemma4AudioModel goldens computed on the REAL

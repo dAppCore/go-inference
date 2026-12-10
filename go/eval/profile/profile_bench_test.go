@@ -18,8 +18,8 @@ package profile_test
 import (
 	"testing"
 
-	"dappco.re/go/inference"
-	prof "dappco.re/go/inference/eval/profile"
+	"github.com/dappcore/go-inference/go"
+	prof "github.com/dappcore/go-inference/go/eval/profile"
 )
 
 // Sinks defeat compiler DCE.

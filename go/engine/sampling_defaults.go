@@ -3,8 +3,8 @@
 package engine
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // sampling_defaults.go is the sampling sibling of the generation_config stop

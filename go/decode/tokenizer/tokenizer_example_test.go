@@ -2,7 +2,7 @@
 
 package tokenizer
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleIndexIn() {
 	core.Println(IndexIn("hello world", "world"))

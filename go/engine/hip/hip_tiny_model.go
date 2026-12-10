@@ -12,9 +12,9 @@ import (
 	"strconv"
 	"strings"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	sharedmodel "dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	sharedmodel "github.com/dappcore/go-inference/go/model"
 )
 
 type hipLoadedTinyLMConfig struct {

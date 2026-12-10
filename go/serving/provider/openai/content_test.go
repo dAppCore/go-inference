@@ -11,7 +11,7 @@ import (
 	"strings"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // visionStubModel is a stubModel that accepts images.

@@ -8,7 +8,7 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/model/quant/mlxaffine"
+	"github.com/dappcore/go-inference/go/model/quant/mlxaffine"
 )
 
 // composed_quant_backend_test.go gates the composed lane's quant matvec seam against the host reference

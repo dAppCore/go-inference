@@ -5,7 +5,7 @@ package merge
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestMerge_Packs_Good(t *core.T) {

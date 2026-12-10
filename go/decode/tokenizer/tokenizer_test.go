@@ -6,8 +6,8 @@ import (
 	"slices"
 	"testing"
 
-	core "dappco.re/go"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // minimalTokenizerJSON is a valid HuggingFace tokenizer.json with a tiny vocab.

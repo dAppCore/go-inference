@@ -7,7 +7,7 @@ import (
 	"reflect"
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 // TestAppendMessageRequest_RoundTrip pins the hand-rolled MessageRequest

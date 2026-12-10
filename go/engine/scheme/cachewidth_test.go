@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"testing"
 
-	"dappco.re/go/inference/engine/scheme"
+	"github.com/dappcore/go-inference/go/engine/scheme"
 )
 
 // TestCacheWidth_KVModesCarryWidth_Good asserts every builtin KV-cache mode

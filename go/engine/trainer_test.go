@@ -5,8 +5,8 @@ package engine
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // trainer.go declares only the [Trainer] / [TrainerModel] interfaces — no

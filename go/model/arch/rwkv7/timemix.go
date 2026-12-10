@@ -5,7 +5,7 @@ package rwkv7
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // timemix.go is the REAL RWKV-7 "Goose" time-mix chain — fla.layers.rwkv7.RWKV7Attention.forward, ported

@@ -8,8 +8,8 @@ import (
 	"crypto/sha256"
 	"encoding/hex"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // NativeLoRAAdapterSnapshotConfig describes a loadable LoRA adapter snapshot

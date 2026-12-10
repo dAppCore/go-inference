@@ -5,7 +5,7 @@ package session
 import (
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ErrNotFound is the typed error a Store returns when a session id is unknown.

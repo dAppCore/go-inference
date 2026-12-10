@@ -25,7 +25,7 @@ package lek
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // --- Syllable counting ---

@@ -8,7 +8,7 @@ import (
 	"context"
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 const hipGemma4Q4LaneForwardOperation = "rocm.hip.Gemma4Q4LaneForward"

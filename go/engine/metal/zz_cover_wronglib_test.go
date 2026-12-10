@@ -7,7 +7,7 @@ package native
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // zz_cover_wronglib_test.go closes the kernel-lookup failure legs in the

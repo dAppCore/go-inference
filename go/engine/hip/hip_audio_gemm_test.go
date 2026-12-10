@@ -12,7 +12,7 @@ import (
 	"testing"
 	"time"
 
-	"dappco.re/go/inference/model/gemma4/audio"
+	"github.com/dappcore/go-inference/go/model/gemma4/audio"
 )
 
 type countingAudioGEMM struct {

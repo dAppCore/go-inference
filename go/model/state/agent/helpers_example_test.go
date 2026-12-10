@@ -5,7 +5,7 @@ package agent
 import (
 	"fmt"
 
-	"dappco.re/go/inference/model/bundle"
+	"github.com/dappcore/go-inference/go/model/bundle"
 )
 
 // Example_stateHash shows the canonical state-bundle hashing helper —

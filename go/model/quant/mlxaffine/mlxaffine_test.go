@@ -6,8 +6,8 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/model/quant/mlxaffine"
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/quant/mlxaffine"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // synthWeight builds a deterministic (outDim × inDim) weight with per-row varying scale

@@ -2,7 +2,7 @@
 
 package gptneox
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleWeightNames() {
 	w := WeightNames("gptj")

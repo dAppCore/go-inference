@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	"dappco.re/go/inference/decode/tokenizer"
-	native "dappco.re/go/inference/engine/metal"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	native "github.com/dappcore/go-inference/go/engine/metal"
 )
 
 // live_generate_test.go is the #37 merge gate: a REAL greedy generation through the full serving

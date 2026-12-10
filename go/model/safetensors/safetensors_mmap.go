@@ -7,7 +7,7 @@ package safetensors
 import (
 	"syscall"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // LoadMmap memory-maps a safetensors file (read-only, page-aligned) and Parses it WITHOUT

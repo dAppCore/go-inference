@@ -7,8 +7,8 @@ import (
 	"strconv"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval/score/lek"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/score/lek"
 )
 
 // heuristicScorerName + heuristicScorerVersion identify the heuristic

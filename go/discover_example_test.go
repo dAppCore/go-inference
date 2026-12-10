@@ -3,7 +3,7 @@ package inference
 import (
 	"slices"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func ExampleDiscover() {

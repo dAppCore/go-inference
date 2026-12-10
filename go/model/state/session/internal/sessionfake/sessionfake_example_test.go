@@ -6,8 +6,8 @@ import (
 	"context"
 	"fmt"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/kv"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/kv"
 )
 
 // ExampleHandle_Prefill records the prompt the caller loaded into the fake

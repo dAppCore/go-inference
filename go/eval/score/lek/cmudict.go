@@ -35,7 +35,7 @@ package lek
 import (
 	_ "embed"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // cmudictStarterData is the embedded starter dictionary. Production

@@ -1,7 +1,7 @@
 package inference
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func ExampleDefaultGenerateConfig() {

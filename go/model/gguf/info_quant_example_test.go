@@ -2,7 +2,7 @@
 
 package gguf
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleNormalizeQuantType() {
 	core.Println(NormalizeQuantType("Q4-K M"))

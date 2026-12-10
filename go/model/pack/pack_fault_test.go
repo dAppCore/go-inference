@@ -7,8 +7,8 @@ import (
 	"bytes"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/pack"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/pack"
 
 	"github.com/Snider/Enchantrix/pkg/trix"
 )

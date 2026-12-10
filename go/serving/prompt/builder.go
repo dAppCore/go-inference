@@ -3,8 +3,8 @@
 package prompt
 
 import (
-	core "dappco.re/go"
-	chat "dappco.re/go/inference/serving/chat"
+	core "github.com/dappcore/go"
+	chat "github.com/dappcore/go-inference/go/serving/chat"
 )
 
 // turn is one un-rendered chat turn held by the Builder.

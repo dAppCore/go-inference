@@ -2,7 +2,7 @@
 
 package gemma4
 
-import "dappco.re/go/inference/model"
+import "github.com/dappcore/go-inference/go/model"
 
 // vision_config.go — copied verbatim from pkg/metal/model/gemma4/vision.go (the vision_config structs
 // + normalizer the literal config port parses). The neutral TransformerConfig core is pkg/model's

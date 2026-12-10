@@ -7,7 +7,7 @@ package ai
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 	rag "dappco.re/go/rag"
 )
 

@@ -5,8 +5,8 @@ package gptoss
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // TestGptOssRegistered pins the full registration through the registry surface (the exact path

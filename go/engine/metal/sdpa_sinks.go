@@ -7,7 +7,7 @@ package native
 import (
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // sdpa_sinks.go is the attention-sinks SDPA surface (gpt_oss): the public single/two-pass GPU

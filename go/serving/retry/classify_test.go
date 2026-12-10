@@ -3,7 +3,7 @@
 package retry
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestClassify_Classify_Good pins the retryable upstream-failure mappings

@@ -5,7 +5,7 @@ package policy
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Mediator transforms a violating span into the text to emit in its place — the

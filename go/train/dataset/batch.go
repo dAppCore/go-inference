@@ -10,7 +10,7 @@ package dataset
 // — every consumer of a Dataset needs the same batch shape — so the
 // canonical definition lives here rather than being redefined by each
 // caller. distill.BatchConfig is a compatibility alias onto this type (see
-// dappco.re/go/inference/distill); it previously duplicated these same
+// github.com/dappcore/go-inference/go/distill); it previously duplicated these same
 // four fields verbatim.
 //
 //	cfg := dataset.BatchConfig{BatchSize: 8, MaxSeqLen: 2048}

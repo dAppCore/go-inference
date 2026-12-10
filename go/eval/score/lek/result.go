@@ -66,7 +66,7 @@ type SuggestionsResult struct {
 }
 
 // ImprintScores holds the 6-dimensional grammar fingerprint derived
-// from a single piece of text via dappco.re/go/i18n/reversal.
+// from a single piece of text via github.com/dappcore/go-i18n/go/reversal.
 // Wire-compatible with forge.lthn.ai/lthn/eaas/pkg/scoring.ImprintScores.
 //
 // All values are normalised to [0.0, 1.0]:

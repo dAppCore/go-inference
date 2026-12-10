@@ -6,7 +6,7 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/model/arch/mistralai/mistral"
+	"github.com/dappcore/go-inference/go/model/arch/mistralai/mistral"
 )
 
 func relDiff(a, b float32) float64 {

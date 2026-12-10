@@ -8,8 +8,8 @@ import (
 	"math"
 	"os"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 	"golang.org/x/sys/unix"
 )
 

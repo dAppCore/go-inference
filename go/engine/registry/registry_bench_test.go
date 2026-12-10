@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"testing"
 
-	registry "dappco.re/go/inference/engine/registry"
+	registry "github.com/dappcore/go-inference/go/engine/registry"
 )
 
 // Package sinks keep the compiler from eliminating the benchmarked work.

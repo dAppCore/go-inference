@@ -3,8 +3,8 @@
 package parser
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 func parseReasoningText(text string, markers []reasoningMarker, leads string) inference.ReasoningParseResult {

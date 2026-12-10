@@ -5,7 +5,7 @@ package gguf
 import (
 	"testing"
 
-	basegguf "dappco.re/go/inference/model/gguf"
+	basegguf "github.com/dappcore/go-inference/go/model/gguf"
 )
 
 // gemma4TestTokenizer is a compact tokenizer.json exercising every token-type

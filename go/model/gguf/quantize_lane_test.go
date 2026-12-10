@@ -5,7 +5,7 @@ package gguf
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestQuantizeLane_RegisterQuantizeLane_Good covers the ordinary case: a

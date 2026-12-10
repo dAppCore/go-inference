@@ -6,7 +6,7 @@ import (
 	"os"
 	"path/filepath"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // exampleVocabHexPath writes the same tiny fixture mkVocabHexFile(t) builds for the _test.go cases,

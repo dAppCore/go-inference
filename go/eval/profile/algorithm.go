@@ -3,8 +3,8 @@
 package profile
 
 import (
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model/quant/autoround"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model/quant/autoround"
 )
 
 // AlgorithmRuntimeStatus is the go-mlx implementation state for a shared runtime algorithm.

@@ -3,9 +3,9 @@
 package deepseekvl2
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/tokenizer"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // ocr.go is the top-level orchestration `lem ocr` drives (cli/ocr.go): Load a checkpoint

@@ -3,8 +3,8 @@
 package lek
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/i18n/reversal"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-i18n/go/reversal"
 )
 
 // roleNouns are noun bases that indicate authority figures. Matched

@@ -7,8 +7,8 @@ package native
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // DiffusionLayerKVPrefix exposes the resident session prefix K/V rows in the

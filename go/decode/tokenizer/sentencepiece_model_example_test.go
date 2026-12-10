@@ -3,8 +3,8 @@
 package tokenizer_test
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/tokenizer"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
 )
 
 // ExampleReadSentencePieceModel reads a checkpoint's tokenizer.model and prints

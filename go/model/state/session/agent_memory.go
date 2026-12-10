@@ -7,13 +7,13 @@ import (
 	"maps"
 	"strconv"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/kv"
-	statebundle "dappco.re/go/inference/model/bundle"
-	"dappco.re/go/inference/model/spine"
-	state "dappco.re/go/inference/model/state"
-	"dappco.re/go/inference/model/state/agent"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/kv"
+	statebundle "github.com/dappcore/go-inference/go/model/bundle"
+	"github.com/dappcore/go-inference/go/model/spine"
+	state "github.com/dappcore/go-inference/go/model/state"
+	"github.com/dappcore/go-inference/go/model/state/agent"
 )
 
 // agent_memory.go: the session-side agent-memory lifecycle — wake from a

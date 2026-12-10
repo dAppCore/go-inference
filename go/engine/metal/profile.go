@@ -7,7 +7,7 @@ package native
 import (
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 	"github.com/tmc/apple/metal"
 )
 

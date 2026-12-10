@@ -8,7 +8,7 @@ import (
 	"slices"
 	"strconv"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func ggufQuantizeMetadata(source Source, format QuantizeFormat, labels map[string]string) []MetadataEntry {

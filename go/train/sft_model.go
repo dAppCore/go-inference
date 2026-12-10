@@ -8,7 +8,7 @@
 // runs the neutral SFT loop (sft.go) over it. The trainable weights + optimiser
 // state stay inside the engine; only the on-disk adapter crosses out.
 //
-// It lives in dappco.re/go/inference/train for the same reason as RunSSDModel:
+// It lives in github.com/dappcore/go-inference/go/train for the same reason as RunSSDModel:
 // this is where the loop lives and where engine is importable (package
 // inference cannot import engine — engine imports inference).
 
@@ -17,9 +17,9 @@ package train
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/engine"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/engine"
 )
 
 // RunSFTModel opens an engine trainer over the loaded model and runs the LoRA

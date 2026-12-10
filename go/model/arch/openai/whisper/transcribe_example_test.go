@@ -2,7 +2,7 @@
 
 package whisper
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleLoad shows the shape of pointing Load at a real checkpoint directory (config.json,
 // generation_config.json, preprocessor_config.json, tokenizer.json, model.safetensors — the standard

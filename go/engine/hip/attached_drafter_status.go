@@ -5,7 +5,7 @@ package hip
 import (
 	"time"
 
-	inferdecode "dappco.re/go/inference/decode"
+	inferdecode "github.com/dappcore/go-inference/go/decode"
 )
 
 const (

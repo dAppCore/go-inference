@@ -8,8 +8,8 @@ import (
 	"sync"
 	"unsafe"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/kv/turboquant"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/kv/turboquant"
 	"github.com/tmc/apple/metal"
 )
 

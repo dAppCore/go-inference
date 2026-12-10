@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ocr_test.go covers Load's refusal paths (a checkpoint directory Load can reject BEFORE ever

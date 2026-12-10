@@ -6,7 +6,7 @@ import (
 	"context"
 	"slices"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // fakeEmbedder records every batch it was handed and returns a deterministic

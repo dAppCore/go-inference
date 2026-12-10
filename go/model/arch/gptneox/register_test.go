@@ -5,7 +5,7 @@ package gptneox
 import (
 	"testing"
 
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // Tensor-key receipts use the canonical keys exposed by each checkpoint. These

@@ -3,10 +3,10 @@
 package phi
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	_ "dappco.re/go/inference/model/arch/microsoft/phi/gguf"
-	"dappco.re/go/inference/model/safetensors"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	_ "github.com/dappcore/go-inference/go/model/arch/microsoft/phi/gguf"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 func parse(data []byte) (model.ArchConfig, error) {

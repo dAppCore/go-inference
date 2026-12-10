@@ -5,7 +5,7 @@ package openai
 import (
 	"testing"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 func TestResponses_ResponseMessages_Good(t *testing.T) {

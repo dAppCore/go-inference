@@ -1,6 +1,6 @@
 package serving
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleNewLlamaBackend() {
 	core.Println("ok")

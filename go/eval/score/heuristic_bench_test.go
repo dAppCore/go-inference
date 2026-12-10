@@ -5,7 +5,7 @@ package score
 import (
 	"testing"
 
-	"dappco.re/go"
+	"github.com/dappcore/go"
 )
 
 // Per-sample heuristic sub-scorers not covered by benchmark_test.go.

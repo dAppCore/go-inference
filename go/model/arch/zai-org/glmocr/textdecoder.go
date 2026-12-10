@@ -2,7 +2,7 @@
 
 package glmocr
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // textdecoder.go is GlmOcrTextModel ported host-side: token embedding (image spans are
 // overwritten with the vision tower's merged embeddings BEFORE this runs — see ocr.go) → per-

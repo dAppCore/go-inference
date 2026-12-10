@@ -3,7 +3,7 @@ package datapipe
 import (
 	"database/sql"
 
-	"dappco.re/go"
+	"github.com/dappcore/go"
 	_ "github.com/duckdb/duckdb-go/v2"
 )
 

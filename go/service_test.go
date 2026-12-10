@@ -5,7 +5,7 @@ package inference
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestNewService_RegistersInferenceService — happy path for canonical factory.

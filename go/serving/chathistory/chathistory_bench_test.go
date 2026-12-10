@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"testing"
 
-	"dappco.re/go/inference/serving/chathistory"
+	"github.com/dappcore/go-inference/go/serving/chathistory"
 )
 
 // Package-level sinks defeat dead-code elimination so the compiler

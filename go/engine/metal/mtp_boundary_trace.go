@@ -8,8 +8,8 @@ import (
 	"os"
 	"unsafe"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // mtp_boundary_trace.go — dev instrument (LTHN_MTP_BOUNDARY_TRACE=1): one

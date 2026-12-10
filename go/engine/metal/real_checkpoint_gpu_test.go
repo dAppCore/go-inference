@@ -8,11 +8,11 @@ import (
 	"strings"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/tokenizer"
-	"dappco.re/go/inference/internal/enginegate"
-	"dappco.re/go/inference/model"
-	_ "dappco.re/go/inference/model/arch/Qwen/qwen2"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/internal/enginegate"
+	"github.com/dappcore/go-inference/go/model"
+	_ "github.com/dappcore/go-inference/go/model/arch/Qwen/qwen2"
 )
 
 // real_checkpoint_gpu_test.go is the GPU half of board #24 item 2's root-cause receipt — the

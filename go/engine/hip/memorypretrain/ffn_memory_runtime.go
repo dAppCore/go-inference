@@ -5,7 +5,7 @@ package memorypretrain
 import (
 	"context"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // FFNMemoryRuntime binds the offline router, anchor embedder, and FFN memory

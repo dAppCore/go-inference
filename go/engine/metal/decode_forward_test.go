@@ -11,7 +11,7 @@ import (
 	"time"
 	"unsafe"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestDecodeForward gates the multi-layer, multi-token forward against the

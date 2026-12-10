@@ -16,8 +16,8 @@ package agent
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/bundle"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/bundle"
 )
 
 // Sinks defeat compiler DCE.

@@ -7,9 +7,9 @@ package openai
 import (
 	"unicode"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/parser"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/parser"
 )
 
 // The marker grammar — channel open/close, the gemma turn terminator, and the

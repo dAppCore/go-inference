@@ -2,7 +2,7 @@
 
 package deepseekvl2
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // weights_sam.go reads the SAM ViT-B tower (deepencoder.py's ImageEncoderViT, built by
 // build_sam_vit_b() with NO config argument — every dimension below is hardcoded in that

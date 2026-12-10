@@ -2,7 +2,7 @@
 
 package parser
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleNormaliseKey() {
 	core.Println(NormaliseKey("Qwen-3.5"))

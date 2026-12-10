@@ -25,8 +25,8 @@
 package safety
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/welfare"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/welfare"
 )
 
 // Decision is the serving path's verdict for one turn (RFC.md §6.18 "detect →

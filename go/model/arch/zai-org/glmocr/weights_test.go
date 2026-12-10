@@ -5,7 +5,7 @@ package glmocr
 import (
 	"testing"
 
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // f32Tensor builds a synthetic F32 safetensors.Tensor of the given shape, values counting up

@@ -2,7 +2,7 @@
 
 package starcoder2
 
-import "dappco.re/go/inference/model"
+import "github.com/dappcore/go-inference/go/model"
 
 // init registers StarCoder2's indexed Hugging Face tensor layout.
 func init() {

@@ -9,7 +9,7 @@ import (
 	"sort"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // corpusRecord matches the JSONL shape in /Volumes/Data/lem/LEK-1/responses/.

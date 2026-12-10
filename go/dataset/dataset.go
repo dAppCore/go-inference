@@ -5,7 +5,7 @@ package dataset
 import (
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 	"github.com/google/uuid"
 )
 
@@ -306,7 +306,7 @@ type MessagesContent struct {
 // prompt/response pair: every turn before the last assistant turn,
 // newline-joined, as the prompt; the last assistant turn's content as
 // the response. Mirrors the reduction
-// dappco.re/go/inference/train/dataset.MessagesToSample uses for its
+// github.com/dappcore/go-inference/go/train/dataset.MessagesToSample uses for its
 // trailing-assistant-turn case (reimplemented here, not imported, to
 // keep this package free of train's engine dependency). ok is false
 // when mc has no assistant turn to reduce to.
@@ -422,7 +422,7 @@ func validateTraceContent(content []byte) core.Result {
 
 // NewID returns a fresh unique identifier for a Dataset/Item/Score/
 // Export row — a v4 UUID, matching the convention
-// dappco.re/go/inference/cli/tui already uses for durable records.
+// github.com/dappcore/go-inference/cli/tui already uses for durable records.
 func NewID() string {
 	return uuid.NewString()
 }

@@ -3,8 +3,8 @@
 package qwen35
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // register.go declares the Qwen 3.6 hybrid family to the reactive loader: Parse + Weights for the

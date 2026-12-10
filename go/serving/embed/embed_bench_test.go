@@ -14,8 +14,8 @@ package embed_test
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/serving/embed"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/serving/embed"
 )
 
 // benchDim is a realistic embedding width — BERT-base and many

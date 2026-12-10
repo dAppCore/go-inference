@@ -7,7 +7,7 @@ package native
 import (
 	"testing"
 
-	"dappco.re/go/inference/internal/enginegate"
+	"github.com/dappcore/go-inference/go/internal/enginegate"
 )
 
 // TestRealE2BVerifyStackICBTokensMatchLive pins the whole-stack verify ICB on

@@ -3,7 +3,7 @@
 package deepseekvl2
 
 import (
-	"dappco.re/go/inference/model"
+	"github.com/dappcore/go-inference/go/model"
 )
 
 // init registers deepseek_vl_v2 — the DeepSeek-VL2 architecture DeepSeek-OCR / OCR-2 reuse

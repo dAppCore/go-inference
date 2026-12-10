@@ -5,8 +5,8 @@ package orchestrator
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/agent/work"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/agent/work"
 )
 
 func ExampleOrchestrator_ReviewDispatch() {

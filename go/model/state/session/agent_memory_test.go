@@ -6,13 +6,13 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/model/spine"
-	memvid "dappco.re/go/inference/model/state"
-	"dappco.re/go/inference/model/state/agent"
-	"dappco.re/go/inference/model/state/session/internal/sessionfake"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/model/spine"
+	memvid "github.com/dappcore/go-inference/go/model/state"
+	"github.com/dappcore/go-inference/go/model/state/agent"
+	"github.com/dappcore/go-inference/go/model/state/session/internal/sessionfake"
 )
 
 func TestAgentMemoryInferenceContract_Good(t *testing.T) {

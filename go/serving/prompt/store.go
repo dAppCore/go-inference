@@ -6,7 +6,7 @@ import (
 	"slices"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Store keeps versioned prompt templates addressable by id — the persistence

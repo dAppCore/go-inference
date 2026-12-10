@@ -7,8 +7,8 @@ import (
 	"math"
 	"testing"
 
-	core "dappco.re/go"
-	basegguf "dappco.re/go/inference/model/gguf"
+	core "github.com/dappcore/go"
+	basegguf "github.com/dappcore/go-inference/go/model/gguf"
 )
 
 func TestGemma3Convert_isGemma3Config(t *testing.T) {

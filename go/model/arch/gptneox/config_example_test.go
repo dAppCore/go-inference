@@ -2,7 +2,7 @@
 
 package gptneox
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleConfig_Arch() {
 	cfg := Config{ModelType: "gpt_neox", HiddenSize: 512, IntermediateSize: 2048, NumHiddenLayers: 6, NumAttentionHeads: 8, VocabSize: 50304, RotaryPct: .25}

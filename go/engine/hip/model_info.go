@@ -3,8 +3,8 @@
 package hip
 
 import (
-	"dappco.re/go/inference"
-	rocmmodel "dappco.re/go/inference/engine/hip/model"
+	"github.com/dappcore/go-inference/go"
+	rocmmodel "github.com/dappcore/go-inference/go/engine/hip/model"
 )
 
 const ROCmModelInfoReporterContract = rocmmodel.ModelInfoReporterContract

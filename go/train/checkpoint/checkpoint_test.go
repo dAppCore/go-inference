@@ -5,7 +5,7 @@ package checkpoint
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // sample is a minimal JSON-shaped fixture standing in for a domain

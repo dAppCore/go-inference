@@ -8,7 +8,7 @@ import (
 	"slices"
 	"strconv"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TransformerLaneSpec declares the llama.cpp names and config variants for a

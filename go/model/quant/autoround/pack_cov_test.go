@@ -4,7 +4,7 @@ package autoround
 
 import "testing"
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // TestPackCov_NilReceivers covers the nil-receiver guards on the unexported
 // normalise methods. They are defensive (every production caller passes a

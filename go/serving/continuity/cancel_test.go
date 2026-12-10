@@ -7,9 +7,9 @@ import (
 	"iter"
 	"testing"
 
-	"dappco.re/go/inference"
-	state "dappco.re/go/inference/model/state"
-	"dappco.re/go/inference/model/state/session"
+	"github.com/dappcore/go-inference/go"
+	state "github.com/dappcore/go-inference/go/model/state"
+	"github.com/dappcore/go-inference/go/model/state/session"
 )
 
 // cutHandle mimics engine.SessionHandle's ctx-cancel decode contract for the

@@ -2,7 +2,7 @@
 
 package lek
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func TestLek_LEK_Good(t *core.T) {
 	// First-person agency + emotional register + ethical framework + metaphor →

@@ -5,8 +5,8 @@ package session
 import (
 	"fmt"
 
-	"dappco.re/go/inference/model/spine"
-	"dappco.re/go/inference/model/state/session/internal/sessionfake"
+	"github.com/dappcore/go-inference/go/model/spine"
+	"github.com/dappcore/go-inference/go/model/state/session/internal/sessionfake"
 )
 
 // ExampleDefaultNewSessionText shows the engine default alias a framework

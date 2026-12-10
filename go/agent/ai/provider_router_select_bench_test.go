@@ -5,7 +5,7 @@ package ai
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // AX-11 baseline benchmarks for the ai endpoint-selection hot path.

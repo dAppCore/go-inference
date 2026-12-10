@@ -2,7 +2,7 @@
 
 package hip
 
-import "dappco.re/go/inference"
+import "github.com/dappcore/go-inference/go"
 
 // ROCmRetainedStateStatus is the copy-safe, application-facing summary of a
 // model's retained decode contract. It is derived from the state-context route

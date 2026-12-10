@@ -9,7 +9,7 @@ import (
 	"slices"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Loader is the go-mlx apply/unload boundary. The Pool calls Load when an adapter

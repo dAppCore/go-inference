@@ -28,7 +28,7 @@ import (
 	"context"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Usage is the token accounting for one call, aggregated across a batch in

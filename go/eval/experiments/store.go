@@ -7,7 +7,7 @@ import (
 	"slices"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // Store is the pluggable persistence behind an Eval. The default is MemStore; a

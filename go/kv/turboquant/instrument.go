@@ -6,7 +6,7 @@ import (
 	"math"
 	"math/rand/v2"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // DefaultRealKVFixturePath is the conventional location for the optional

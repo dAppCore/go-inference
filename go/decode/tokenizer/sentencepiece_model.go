@@ -6,7 +6,7 @@ import (
 	"encoding/binary"
 	"math"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // SentencePiece token-type codes — the SentencePiece ModelProto's own

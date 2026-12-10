@@ -10,7 +10,7 @@ import (
 	"strconv"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // LTHN_MTP_CONF=<path> — the #359 instrument: append one JSON line per MTP

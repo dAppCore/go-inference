@@ -3,7 +3,7 @@
 package checkpoint
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleSave demonstrates writing a checkpoint sidecar, creating any

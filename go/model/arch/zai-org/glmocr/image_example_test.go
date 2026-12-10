@@ -5,7 +5,7 @@ package glmocr
 import (
 	"os"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func ExampleLoadImagePreprocessorConfig() {

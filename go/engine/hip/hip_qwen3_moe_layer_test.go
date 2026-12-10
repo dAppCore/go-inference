@@ -8,7 +8,7 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestHIPQwen3MoEApplyQKNormRoPE_Good pins the device path (fused per-head RMSNorm+RoPE,

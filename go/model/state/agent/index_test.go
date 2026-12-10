@@ -8,11 +8,11 @@ import (
 	"strings"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/kv"
-	"dappco.re/go/inference/kv/memory"
-	pkgbundle "dappco.re/go/inference/model/bundle"
-	memvid "dappco.re/go/inference/model/state"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/kv"
+	"github.com/dappcore/go-inference/go/kv/memory"
+	pkgbundle "github.com/dappcore/go-inference/go/model/bundle"
+	memvid "github.com/dappcore/go-inference/go/model/state"
 )
 
 func TestKVSnapshotStateIndex_Good_PartialPrefixFromFullBundle(t *testing.T) {

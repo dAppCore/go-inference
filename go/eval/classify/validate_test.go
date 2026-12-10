@@ -7,9 +7,9 @@ import (
 	"iter"
 	"testing"
 
-	"dappco.re/go"
-	"dappco.re/go/i18n"
-	"dappco.re/go/inference"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-i18n/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // mockGenerateModel satisfies inference.TextModel for validator testing.

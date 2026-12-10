@@ -2,7 +2,7 @@
 
 package model
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleParallelResidual() {
 	r := ParallelResidual([]float32{1, 2}, []float32{3, 4}, []float32{5, 6})

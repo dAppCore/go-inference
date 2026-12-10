@@ -4,7 +4,7 @@ package state
 
 import "maps"
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 type ProjectSeedMode string
 

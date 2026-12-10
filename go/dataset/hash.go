@@ -3,7 +3,7 @@
 package dataset
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // contentHashSeparator and contentHashTurnSeparator delimit the

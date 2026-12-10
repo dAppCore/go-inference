@@ -3,7 +3,7 @@
 package model
 
 import (
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // QuantConfig is the checkpoint's mlx quantization block: the default group size + bit width,

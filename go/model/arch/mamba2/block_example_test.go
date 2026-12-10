@@ -2,7 +2,7 @@
 
 package mamba2
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleBlockForwardF32() {
 	cfg := BlockConfig{NumHeads: 2, HeadDim: 8, StateDim: 8, NumGroups: 1, ConvKernel: 4, Eps: 1e-5}

@@ -11,9 +11,9 @@ import (
 	"testing"
 	"time"
 
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/arch/deltanet"
-	"dappco.re/go/inference/model/attn"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/arch/deltanet"
+	"github.com/dappcore/go-inference/go/model/attn"
 )
 
 // lthn_gated_delta_test.go proves the S1 device recurrence (kernels/attention/lthn_gated_delta.metal) against

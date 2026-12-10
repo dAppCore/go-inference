@@ -6,7 +6,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"dappco.re/go/inference/eval/score/lek"
+	"github.com/dappcore/go-inference/go/eval/score/lek"
 )
 
 // Example shows the unified result wire shape. result.go declares only

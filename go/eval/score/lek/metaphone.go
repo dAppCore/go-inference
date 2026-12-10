@@ -25,7 +25,7 @@ import (
 	"slices"
 	"sync"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // metaphoneEncoderPool reuses encoder structs + their byte buffers

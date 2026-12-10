@@ -7,7 +7,7 @@ package hip
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestArchitecture_IsROCmDenseQuickWinArchitecture_DenseFamilies_Good asserts

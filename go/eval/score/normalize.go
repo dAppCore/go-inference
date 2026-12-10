@@ -3,8 +3,8 @@ package score
 import (
 	"io"
 
-	"dappco.re/go"
-	"dappco.re/go/store"
+	"github.com/dappcore/go"
+	"github.com/dappcore/go-store/go"
 )
 
 // NormalizeConfig configures the seed normalization process.

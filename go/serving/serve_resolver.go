@@ -16,9 +16,9 @@ import (
 	"sync"
 	"sync/atomic"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	openai "dappco.re/go/inference/serving/provider/openai"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	openai "github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 // ModelLoader loads a single model at path into an inference.TextModel. The

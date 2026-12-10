@@ -13,8 +13,8 @@ package parse
 import (
 	"strconv"
 
-	core "dappco.re/go"
-	tools "dappco.re/go/inference/agent/tools"
+	core "github.com/dappcore/go"
+	tools "github.com/dappcore/go-inference/go/agent/tools"
 )
 
 // Gemma 4 tool-call special tokens, byte-for-byte from SGLang's

@@ -7,8 +7,8 @@ import (
 	"slices"
 	"unsafe"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/decode/parser"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/decode/parser"
 )
 
 // maxArchitectureNameBytes bounds the stack buffer used by

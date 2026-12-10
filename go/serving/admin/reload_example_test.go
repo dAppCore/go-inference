@@ -3,8 +3,8 @@
 package admin
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/internal/testenv"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/internal/testenv"
 )
 
 // ExampleListKnownModels demonstrates the verified-models set: only a subdir

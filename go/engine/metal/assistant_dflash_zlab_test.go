@@ -8,10 +8,10 @@ import (
 	"context"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/tokenizer"
-	_ "dappco.re/go/inference/model/arch/Qwen/qwen3" // register "qwen3" — this file's real target checkpoint's arch
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
+	_ "github.com/dappcore/go-inference/go/model/arch/Qwen/qwen3" // register "qwen3" — this file's real target checkpoint's arch
 )
 
 // assistant_dflash_zlab_test.go proves the z-lab live glue

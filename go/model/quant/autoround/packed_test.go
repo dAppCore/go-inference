@@ -4,7 +4,7 @@ package autoround
 
 import "testing"
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func TestPacked_PackQuantizedWeights_Good(t *testing.T) {
 	t.Run("RoundTripsDequantized", func(t *testing.T) {

@@ -5,7 +5,7 @@ package inference
 import (
 	"slices"
 
-	"dappco.re/go/inference/model/state"
+	"github.com/dappcore/go-inference/go/model/state"
 )
 
 type ModelIdentity = state.ModelIdentity

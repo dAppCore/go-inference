@@ -27,8 +27,8 @@ import (
 	"sync/atomic"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // --- Mixed-size requests sharing a worker pool ---

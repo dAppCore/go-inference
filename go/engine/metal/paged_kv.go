@@ -4,7 +4,7 @@
 
 package native
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // defaultPagedKVPageSize sizes the paged KV cache's pages. The paged SDPA's pass 1 runs
 // ONE dispatch per page at nHeads threadgroups each — small pages serialise deep contexts

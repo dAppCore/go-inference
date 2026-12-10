@@ -5,7 +5,7 @@ package qwen3
 import (
 	"testing"
 
-	"dappco.re/go/inference/model/safetensors"
+	"github.com/dappcore/go-inference/go/model/safetensors"
 )
 
 // The qwen3 config benches baseline the per-load arch derivation (AX-11): Config.Arch builds

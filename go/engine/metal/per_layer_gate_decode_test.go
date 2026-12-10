@@ -10,7 +10,7 @@ import (
 	"os"
 	"testing"
 
-	g4 "dappco.re/go/inference/model/gemma4"
+	g4 "github.com/dappcore/go-inference/go/model/gemma4"
 )
 
 // TestGemma4PerLayerGateDecode gates the per-layer-input gate wired into the decode tail: on a

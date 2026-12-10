@@ -8,8 +8,8 @@ import (
 	"math"
 	"testing"
 
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/attn"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/attn"
 )
 
 func gdbSyn(n, seed int) []float32 {

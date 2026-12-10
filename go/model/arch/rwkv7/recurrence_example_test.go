@@ -2,7 +2,7 @@
 
 package rwkv7
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 func ExampleWKV7F32() {
 	const H, K, V = 1, 2, 2

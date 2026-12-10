@@ -3,8 +3,8 @@
 package transform
 
 import (
-	core "dappco.re/go"
-	chat "dappco.re/go/inference/serving/chat"
+	core "github.com/dappcore/go"
+	chat "github.com/dappcore/go-inference/go/serving/chat"
 )
 
 // ExampleMiddleOut demonstrates compressing an over-window conversation

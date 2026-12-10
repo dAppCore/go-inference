@@ -7,7 +7,7 @@ import (
 	"sort"
 	"strconv"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func ggufTensorBits(tensorType uint32) int {

@@ -7,7 +7,7 @@
 // PromptCacheWarmer (the neutral WarmPromptCache seam). No engine type appears
 // in the signature — a driver on any registered backend can self-distil.
 //
-// It lives here in dappco.re/go/inference/train, NOT in package inference: the
+// It lives here in github.com/dappcore/go-inference/go/train, NOT in package inference: the
 // pipeline (RunSSD) lives in train, and package inference cannot import train
 // (train imports inference — the reverse would cycle), so the Model-bound entry
 // that wires a TextModel into the pipeline is a train-package function.
@@ -17,8 +17,8 @@ package train
 import (
 	"context"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
 )
 
 // RunSSDModel samples the frozen model over ds, capturing + scoring each

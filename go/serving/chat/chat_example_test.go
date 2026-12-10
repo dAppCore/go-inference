@@ -2,7 +2,7 @@
 
 package chat
 
-import core "dappco.re/go"
+import core "github.com/dappcore/go"
 
 // ExampleParseRole reads a raw request value into a canonical Role.
 func ExampleParseRole() {

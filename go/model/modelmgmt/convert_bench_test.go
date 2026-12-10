@@ -5,7 +5,7 @@ package modelmgmt
 import (
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // benchSinkResult keeps benchmarked Results live so the optimiser cannot

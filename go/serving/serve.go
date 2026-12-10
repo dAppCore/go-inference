@@ -8,15 +8,15 @@ import (
 	"net/http"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model/state"
-	"dappco.re/go/inference/model/state/filestore"
-	"dappco.re/go/inference/model/state/ramspill"
-	adminpkg "dappco.re/go/inference/serving/admin"
-	"dappco.re/go/inference/serving/compat"
-	"dappco.re/go/inference/serving/policy"
-	openai "dappco.re/go/inference/serving/provider/openai"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model/state"
+	"github.com/dappcore/go-inference/go/model/state/filestore"
+	"github.com/dappcore/go-inference/go/model/state/ramspill"
+	adminpkg "github.com/dappcore/go-inference/go/serving/admin"
+	"github.com/dappcore/go-inference/go/serving/compat"
+	"github.com/dappcore/go-inference/go/serving/policy"
+	openai "github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 // Resolver resolves an OpenAI-API `model` field to a loaded inference.TextModel

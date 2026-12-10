@@ -5,8 +5,8 @@ package modelmgmt
 import (
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval/score"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/score"
 )
 
 // Dataset-shaping helpers run once per export over the whole response set —

@@ -5,7 +5,7 @@ package mlxaffine
 import (
 	"encoding/binary"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // repack.go bridges MLX affine 1-bit packs to the stock 2-bit device kernels. The shipped

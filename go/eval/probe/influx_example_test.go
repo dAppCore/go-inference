@@ -6,8 +6,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/eval/probe"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/eval/probe"
 )
 
 // ExampleNewLineProtocolSink builds the v0-schema metrics sink and formats
