@@ -2,11 +2,11 @@
 
 # inference/ — contract package root
 
-**Package**: `dappco.re/go/inference`
+**Package**: `github.com/dappcore/go-inference/go`
 
 ## What this package owns
 
-The **central contract** every backend and consumer in this repo speaks. Pure interfaces, DTOs, registries, and option types — the contract files import only `dappco.re/go` plus sibling `inference/*` subpackages, no CGO and no platform branches, so this package compiles everywhere. Backends (`engine/metal`, `engine/hip`) live in-repo behind build tags and register themselves at init time; go-mlx and go-rocm are retired and their proven code has migrated here — go-inference is now the sovereign inference repo.
+The **central contract** every backend and consumer in this repo speaks. Pure interfaces, DTOs, registries, and option types — the contract files import only `github.com/dappcore/go` plus sibling `inference/*` subpackages, no CGO and no platform branches, so this package compiles everywhere. Backends (`engine/metal`, `engine/hip`) live in-repo behind build tags and register themselves at init time; go-mlx and go-rocm are retired and their proven code has migrated here — go-inference is now the sovereign inference repo.
 
 Three categories:
 
@@ -52,7 +52,7 @@ Optionally:
 
 ## Sibling packages
 
-- [../state/](../state/README.md) — durable state DTOs + Wake/Sleep/Fork lifecycle (package `dappco.re/go/inference/model/state`)
+- [../state/](../state/README.md) — durable state DTOs + Wake/Sleep/Fork lifecycle (package `github.com/dappcore/go-inference/go/model/state`)
 - [../openai/](../openai/README.md) — OpenAI wire types + HTTP handlers
 - [../anthropic/](../anthropic/anthropic.md) — Anthropic Messages wire types
 - [../ollama/](../ollama/ollama.md) — Ollama-compatible wire types
@@ -72,7 +72,7 @@ This package is the shared contract. Changes here cascade to every backend and c
 
 - UK English in code, comments, docs (colour, organisation, licence, serialise)
 - SPDX header on every new file: `// SPDX-Licence-Identifier: EUPL-1.2`
-- The root contract files depend only on `dappco.re/go` (core) plus sibling `inference/*` subpackages — no third-party imports, no CGO. (The wider module vendors serving/data-plane deps such as gin, duckdb and parquet; those live in `serving/`, `eval/` and `cmd/`, not the contract.)
+- The root contract files depend only on `github.com/dappcore/go` (core) plus sibling `inference/*` subpackages — no third-party imports, no CGO. (The wider module vendors serving/data-plane deps such as gin, duckdb and parquet; those live in `serving/`, `eval/` and `cmd/`, not the contract.)
 - Errors go through `core.E(...)` / `core.Result`, not `fmt.Errorf`; messages start lowercase and end without punctuation: `"backend %q not registered"`
 - Test triplets: `_Good` / `_Bad` / `_Ugly`
 - Conventional commits scoped to `inference`, `state`, `openai`, `anthropic`, `ollama`, `options`, `discover`
@@ -80,7 +80,7 @@ This package is the shared contract. Changes here cascade to every backend and c
 
 ## Who imports this
 
-Everything is in-repo now — these are packages under `dappco.re/go/inference`, not separate modules:
+Everything is in-repo now — these are packages under `github.com/dappcore/go-inference/go`, not separate modules:
 
 | Package | Why |
 |---------|-----|

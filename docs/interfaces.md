@@ -7,7 +7,7 @@ description: TextModel, Backend, TrainableModel, Adapter, and the optional capab
 
 The root `inference` package defines the contract. Two interfaces are core (`TextModel`, `Backend`); the rest are optional capabilities an engine advertises and consumers discover by type assertion (`TrainableModel`, `AttentionInspector`, `VisionModel`, `DeviceInfoProvider`).
 
-Fallible methods return `core.Result` (from `dappco.re/go`), not the Go `(T, error)` tuple. A `Result` has `OK bool` and `Value any`; on failure `Value` holds the error (also reachable via `r.Error()`).
+Fallible methods return `core.Result` (from `github.com/dappcore/go`), not the Go `(T, error)` tuple. A `Result` has `OK bool` and `Value any`; on failure `Value` holds the error (also reachable via `r.Error()`).
 
 ## TextModel
 
@@ -187,7 +187,7 @@ type TrainableModel interface {
 }
 ```
 
-> **Note.** This is the older capability interface. The in-tree engines expose LoRA SFT instead through the `engine.TrainerModel` seam (`OpenTrainer(cfg inference.TrainingConfig) (engine.Trainer, error)`, in `dappco.re/go/inference/engine`), where `engine.Trainer` holds the frozen base, the trainable weights, and the optimiser state and the caller drives `Step`/`Save`. No in-tree engine implements `TrainableModel.ApplyLoRA` today, so `LoadTrainable` will fail against the current metal/hip models — prefer probing `engine.TrainerModel`. The `TrainableModel` / `Adapter` / `LoRAConfig` types remain defined in the root contract.
+> **Note.** This is the older capability interface. The in-tree engines expose LoRA SFT instead through the `engine.TrainerModel` seam (`OpenTrainer(cfg inference.TrainingConfig) (engine.Trainer, error)`, in `github.com/dappcore/go-inference/go/engine`), where `engine.Trainer` holds the frozen base, the trainable weights, and the optimiser state and the caller drives `Step`/`Save`. No in-tree engine implements `TrainableModel.ApplyLoRA` today, so `LoadTrainable` will fail against the current metal/hip models — prefer probing `engine.TrainerModel`. The `TrainableModel` / `Adapter` / `LoRAConfig` types remain defined in the root contract.
 
 ### ApplyLoRA
 

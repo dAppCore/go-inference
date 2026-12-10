@@ -15,8 +15,8 @@ import (
 	"io/fs"
 	"net/http"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/gui/icons"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/gui/icons"
 	"github.com/wailsapp/wails/v3/pkg/application"
 	"github.com/wailsapp/wails/v3/pkg/events"
 )

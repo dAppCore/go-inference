@@ -27,12 +27,12 @@ import (
 	"path/filepath"
 	"sort"
 
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/gguf"
-	"dappco.re/go/inference/model/quant/awq"
-	"dappco.re/go/inference/model/quant/fp8"
-	"dappco.re/go/inference/model/quant/gptq"
-	"dappco.re/go/inference/model/quant/nf4"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/gguf"
+	"github.com/dappcore/go-inference/go/model/quant/awq"
+	"github.com/dappcore/go-inference/go/model/quant/fp8"
+	"github.com/dappcore/go-inference/go/model/quant/gptq"
+	"github.com/dappcore/go-inference/go/model/quant/nf4"
 )
 
 func main() {

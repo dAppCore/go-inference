@@ -6,7 +6,7 @@ Optical character recognition via the host DeepSeek-OCR dual-tower vision encode
 feeding CLIP-L) + MoE decoder. model/arch/deepseek-ai/deepseekvl2 is a pure-CPU float32 forward
 pass — like model/arch/openai/whisper (see pkg/transcribe) and model/arch/bert (see pkg/embed), it
 never touches the GPU registry the chat/eval examples blank-import (no metallib, no engine backend
-needed), so this example has no `_ "dappco.re/go/inference/examples/internal/engine"` line.
+needed), so this example has no `_ "github.com/dappcore/go-inference/examples/internal/engine"` line.
 
 Fetch a snapshot first:
 

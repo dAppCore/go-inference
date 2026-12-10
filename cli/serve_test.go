@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestRunServeCommand_Rejects covers the parse guards that return before the

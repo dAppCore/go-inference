@@ -11,7 +11,7 @@ import (
 	"github.com/charmbracelet/lipgloss"
 	"github.com/charmbracelet/x/ansi"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 func TestWorkPanel_AgentSnapshotKeepsLocalEventsAndOrderedLogs(t *testing.T) {

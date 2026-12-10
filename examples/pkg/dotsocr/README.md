@@ -6,7 +6,7 @@ Document OCR via the host DOTS-OCR vision-language forward. model/arch/rednote-h
 pure-CPU float32 forward pass (NaViT-style vision tower + Qwen2 decoder) — like model/arch/openai/
 whisper (see pkg/transcribe), it never touches the GPU registry the chat/eval examples blank-import
 (no metallib, no engine backend needed), so this example has no
-`_ "dappco.re/go/inference/examples/internal/engine"` line.
+`_ "github.com/dappcore/go-inference/examples/internal/engine"` line.
 
 Fetch a snapshot first:
 

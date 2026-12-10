@@ -5,13 +5,13 @@ package tui
 import (
 	_ "embed"
 
-	tea "dappco.re/go/render/display/tui"
-	"dappco.re/go/render/display/tui/textarea"
-	"dappco.re/go/render/display/tui/textinput"
+	tea "github.com/dappcore/go-render/go/display/tui"
+	"github.com/dappcore/go-render/go/display/tui/textarea"
+	"github.com/dappcore/go-render/go/display/tui/textinput"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/dataset"
-	"dappco.re/go/render/engine/ctml"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/dataset"
+	"github.com/dappcore/go-render/go/engine/ctml"
 )
 
 // dataItemEditor is the edit-as-derived editor seam — two text areas

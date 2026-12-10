@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	coreio "dappco.re/go/io"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 func TestPreferences_Good(t *testing.T) {

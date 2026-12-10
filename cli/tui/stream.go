@@ -5,10 +5,10 @@ package tui
 import (
 	"context"
 
-	tea "dappco.re/go/render/display/tui"
+	tea "github.com/dappcore/go-render/go/display/tui"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/parser"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/parser"
 )
 
 // The generation goroutine streams events into a channel; waitEvent re-arms as

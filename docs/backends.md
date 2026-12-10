@@ -131,7 +131,7 @@ Each engine calls `inference.Register()` from an `init()` gated by its build tag
 // engine/metal/inference_register.go  —  //go:build darwin && arm64
 package native
 
-import "dappco.re/go/inference"
+import "github.com/dappcore/go-inference/go"
 
 func init() { inference.Register(metalBackend{}) }
 ```
@@ -140,7 +140,7 @@ func init() { inference.Register(metalBackend{}) }
 // engine/hip/register_rocm.go  —  //go:build linux && amd64
 package hip
 
-import "dappco.re/go/inference"
+import "github.com/dappcore/go-inference/go"
 
 func init() { inference.Register(&rocmBackend{}) }
 ```
@@ -149,9 +149,9 @@ The application blank-imports the engine to trigger `init()`:
 
 ```go
 import (
-    "dappco.re/go/inference"
-    _ "dappco.re/go/inference/engine/metal" // registers "metal" on darwin/arm64
-    _ "dappco.re/go/inference/engine/hip"   // registers "rocm" on linux/amd64
+    "github.com/dappcore/go-inference/go"
+    _ "github.com/dappcore/go-inference/go/engine/metal" // registers "metal" on darwin/arm64
+    _ "github.com/dappcore/go-inference/go/engine/hip"   // registers "rocm" on linux/amd64
 )
 ```
 
@@ -169,8 +169,8 @@ To add a new engine (a new GPU runtime or inference server), implement the `Back
 package mybackend
 
 import (
-    core "dappco.re/go"
-    "dappco.re/go/inference"
+    core "github.com/dappcore/go"
+    "github.com/dappcore/go-inference/go"
 )
 
 type myBackend struct{}
@@ -232,14 +232,14 @@ func (m *myModel) Err() core.Result { return m.lastErr } // OK Result on clean E
 // register.go  —  //go:build linux && amd64
 package mybackend
 
-import "dappco.re/go/inference"
+import "github.com/dappcore/go-inference/go"
 
 func init() { inference.Register(NewBackend()) }
 ```
 
 ### Step 4 (optional): Support training
 
-The in-tree engines expose LoRA SFT through the **`engine.TrainerModel`** seam (in `dappco.re/go/inference/engine`): the loaded model implements `OpenTrainer(cfg inference.TrainingConfig) (engine.Trainer, error)`, and the returned `engine.Trainer` owns the frozen base, the trainable LoRA weights, and the optimiser state — a caller drives `Step`/`Save`. The trained tensors never cross the package boundary; only the on-disk adapter does.
+The in-tree engines expose LoRA SFT through the **`engine.TrainerModel`** seam (in `github.com/dappcore/go-inference/go/engine`): the loaded model implements `OpenTrainer(cfg inference.TrainingConfig) (engine.Trainer, error)`, and the returned `engine.Trainer` owns the frozen base, the trainable LoRA weights, and the optimiser state — a caller drives `Step`/`Save`. The trained tensors never cross the package boundary; only the on-disk adapter does.
 
 ```go
 tr, ok := model.(engine.TrainerModel)

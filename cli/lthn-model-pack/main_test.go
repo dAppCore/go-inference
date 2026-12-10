@@ -18,8 +18,8 @@ import (
 	"os/exec"
 	"strings"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/pack"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/pack"
 )
 
 // swapArgs replaces os.Args for the duration of a test and returns a

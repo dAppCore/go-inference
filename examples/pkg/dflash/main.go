@@ -36,10 +36,10 @@ import (
 	"fmt"
 	"os"
 
-	"dappco.re/go/inference"
-	native "dappco.re/go/inference/engine/metal"
+	"github.com/dappcore/go-inference/go"
+	native "github.com/dappcore/go-inference/go/engine/metal"
 
-	_ "dappco.re/go/inference/model/builtin" // registers every built-in model architecture, incl. qwen3
+	_ "github.com/dappcore/go-inference/go/model/builtin" // registers every built-in model architecture, incl. qwen3
 )
 
 func main() {

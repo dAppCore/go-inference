@@ -3,7 +3,7 @@
 // Speech-to-text via the host Whisper encoder-decoder. model/arch/openai/whisper is a pure-CPU float32
 // forward pass — like model/arch/bert (see pkg/embed), it never touches the GPU registry the chat/eval
 // examples blank-import (no metallib, no engine backend needed), so this example has no
-// `_ "dappco.re/go/inference/examples/internal/engine"` line. Whisper is an encoder-decoder, a different
+// `_ "github.com/dappcore/go-inference/examples/internal/engine"` line. Whisper is an encoder-decoder, a different
 // shape from the decoder-only causal-LM the neutral inference.TextModel contract assumes, so it is
 // driven directly rather than through inference.LoadModel (mirroring the CLI: `lem transcribe`, not
 // `lem generate`).
@@ -20,7 +20,7 @@ import (
 	"fmt"
 	"os"
 
-	"dappco.re/go/inference/model/arch/openai/whisper"
+	"github.com/dappcore/go-inference/go/model/arch/openai/whisper"
 )
 
 func main() {

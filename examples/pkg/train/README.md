@@ -2,7 +2,7 @@
 
 # train examples
 
-The training surface (`dappco.re/go/inference/train`) — declarative configs,
+The training surface (`github.com/dappcore/go-inference/go/train`) — declarative configs,
 one call each. Train on bf16 snapshots; the 4-bit quants are for serving.
 
 | example | shows |

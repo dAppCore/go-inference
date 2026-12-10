@@ -7,14 +7,14 @@ import (
 	"flag"
 	"io"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model"
-	"dappco.re/go/inference/model/arch/deepseek-ai/deepseekvl2"
-	"dappco.re/go/inference/model/arch/rednote-hilab/dotsocr"
-	"dappco.re/go/inference/model/arch/zai-org/glmocr"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model"
+	"github.com/dappcore/go-inference/go/model/arch/deepseek-ai/deepseekvl2"
+	"github.com/dappcore/go-inference/go/model/arch/rednote-hilab/dotsocr"
+	"github.com/dappcore/go-inference/go/model/arch/zai-org/glmocr"
 )
 
-// ocr.go is thin flag-parsing over dappco.re/go/inference/model/arch/deepseek-ai/deepseekvl2's
+// ocr.go is thin flag-parsing over github.com/dappcore/go-inference/go/model/arch/deepseek-ai/deepseekvl2's
 // Load/Model.OCR — the OCR business logic lives there, not here (mirroring generate.go's/
 // transcribe.go's doc comments: "the business logic lives in the arch package, not here").
 // DeepSeek-OCR's dual-tower vision encoder + MoE decoder never enters model.Assemble (see

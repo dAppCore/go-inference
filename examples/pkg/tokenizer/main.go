@@ -14,7 +14,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"dappco.re/go/inference/decode/tokenizer"
+	"github.com/dappcore/go-inference/go/decode/tokenizer"
 )
 
 func main() {

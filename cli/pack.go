@@ -7,13 +7,13 @@ import (
 	"flag"
 	"io"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	pack "dappco.re/go/inference/model/pack"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	pack "github.com/dappcore/go-inference/go/model/pack"
 )
 
 // runPackCommand wires the engine-neutral .model container library
-// (dappco.re/go/inference/model/pack) as a thin CLI: build, inspect, list,
+// (github.com/dappcore/go-inference/go/model/pack) as a thin CLI: build, inspect, list,
 // extract, and hash the Trix "MDL1" container that carries a model pack plus
 // its manifest. No weights are loaded and no engine is touched — the whole
 // verb is flag parsing + one library call per sub-action.

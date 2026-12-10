@@ -2,9 +2,9 @@
 
 # state/agent_memory.go — Wake / Sleep / Fork lifecycle
 
-**Package**: `dappco.re/go/inference/model/state`
+**Package**: `github.com/dappcore/go-inference/go/model/state`
 **File**: `go/model/state/agent_memory.go`
-**Aliased into**: `dappco.re/go/inference` (as `AgentMemory*` for the
+**Aliased into**: `github.com/dappcore/go-inference/go` (as `AgentMemory*` for the
 historical naming consumers expect)
 
 ## What this is
@@ -74,7 +74,7 @@ type AgentMemoryForker      = Forker
 ```
 
 The `inference` parent package re-exports these via `identity.go` so a
-consumer importing only `dappco.re/go/inference` sees `AgentMemoryRef`
+consumer importing only `github.com/dappcore/go-inference/go` sees `AgentMemoryRef`
 without needing the `state` subpackage import.
 
 ## Where it's implemented

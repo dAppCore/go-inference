@@ -5,7 +5,7 @@ description: The sovereign local-inference repository for the Core Go ecosystem 
 
 # go-inference
 
-Module: `dappco.re/go/inference` · Go 1.26 · Licence EUPL-1.2.
+Module: `github.com/dappcore/go-inference/go` · Go 1.26 · Licence EUPL-1.2.
 
 go-inference is the sovereign local-inference repository for the Core Go ecosystem. It holds everything needed to run a local model in one place: the shared contract (`TextModel`, `Backend`, and supporting types), the GPU compute engines that implement it (`engine/metal`, `engine/hip`), the serving layer that exposes them over HTTP, and the `lem` binary.
 
@@ -17,12 +17,12 @@ The contract still earns its keep: the root `inference` package defines the inte
 
 ## Dependencies
 
-The package consumes the Core externals (`dappco.re/go`, plus `api`, `cli`, `log`, `process`) and a handful of third-party libraries (Gin, the MCP SDK, DuckDB, parquet-go). It is **not** stdlib-only. Errors are constructed with `core.E(...)`; fallible calls return `core.Result`, not `(T, error)`.
+The package consumes the Core externals (`github.com/dappcore/go`, plus `api`, `cli`, `log`, `process`) and a handful of third-party libraries (Gin, the MCP SDK, DuckDB, parquet-go). It is **not** stdlib-only. Errors are constructed with `core.E(...)`; fallible calls return `core.Result`, not `(T, error)`.
 
 ## Quick start
 
 ```go
-import "dappco.re/go/inference"
+import "github.com/dappcore/go-inference/go"
 
 // Load a model (auto-detects the best available backend).
 r := inference.LoadModel("/path/to/model/")
@@ -53,9 +53,9 @@ Two GPU engines live in-tree, each gated by build tags and registered via a blan
 
 ```go
 import (
-    "dappco.re/go/inference"
-    _ "dappco.re/go/inference/engine/metal" // registers "metal" on darwin/arm64
-    _ "dappco.re/go/inference/engine/hip"   // registers "rocm" on linux/amd64
+    "github.com/dappcore/go-inference/go"
+    _ "github.com/dappcore/go-inference/go/engine/metal" // registers "metal" on darwin/arm64
+    _ "github.com/dappcore/go-inference/go/engine/hip"   // registers "rocm" on linux/amd64
 )
 ```
 

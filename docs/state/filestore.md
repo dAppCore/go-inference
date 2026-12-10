@@ -2,7 +2,7 @@
 
 # state/filestore — append-only file-backed state store
 
-**Package**: `dappco.re/go/inference/model/state/filestore`
+**Package**: `github.com/dappcore/go-inference/go/model/state/filestore`
 **File**: `go/model/state/filestore/store.go`
 
 ## What this is

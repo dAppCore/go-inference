@@ -4,7 +4,7 @@
 
 package main
 
-import "dappco.re/go/inference/serving"
+import "github.com/dappcore/go-inference/go/serving"
 
 // setPipelinedGPUDecode is a no-op off darwin/arm64 — pipelined decode is a
 // metal-engine knob; other backends (hip, llama.cpp) own their own loops.

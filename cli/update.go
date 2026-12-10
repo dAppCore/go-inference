@@ -10,8 +10,8 @@ import (
 	"io"
 	"runtime"
 
-	core "dappco.re/go"
-	updater "dappco.re/go/update"
+	core "github.com/dappcore/go"
+	updater "github.com/dappcore/go-update/go"
 )
 
 // The GitHub repository lem's own releases live in, for go-update's

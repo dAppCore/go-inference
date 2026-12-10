@@ -7,8 +7,8 @@ import (
 	"sync"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/dataset"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/dataset"
 )
 
 // duckDatasetStore is the DuckDB-backed [dataset.Store] implementation —

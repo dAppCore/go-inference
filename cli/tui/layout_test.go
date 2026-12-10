@@ -9,8 +9,8 @@ import (
 	"github.com/charmbracelet/lipgloss"
 	"github.com/charmbracelet/x/ansi"
 
-	"dappco.re/go/render/engine/ctml"
-	"dappco.re/go/render/engine/html"
+	"github.com/dappcore/go-render/go/engine/ctml"
+	"github.com/dappcore/go-render/go/engine/html"
 )
 
 func TestChooseLayout_Good(t *testing.T) {

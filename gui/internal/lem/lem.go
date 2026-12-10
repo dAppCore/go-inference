@@ -9,9 +9,9 @@
 package lem
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/inference/agent"
-	"dappco.re/go/inference/eval/datapipe"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/agent"
+	"github.com/dappcore/go-inference/go/eval/datapipe"
 )
 
 // InfluxClient wraps datapipe.InfluxClient so the dashboard keeps its

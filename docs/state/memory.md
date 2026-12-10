@@ -2,7 +2,7 @@
 
 # state/memory.go — InMemoryStore
 
-**Package**: `dappco.re/go/inference/model/state`
+**Package**: `github.com/dappcore/go-inference/go/model/state`
 **File**: `go/model/state/memory.go`
 
 ## What this is

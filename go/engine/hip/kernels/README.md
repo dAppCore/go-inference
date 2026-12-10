@@ -98,7 +98,7 @@ to `x86_64,aarch64`; set `GO_ROCM_HIP_CPU_TARGETS=x86_64` for host-only checks.
 The production-kernel runtime smoke compiles `rocm_kernels.hip` into a HIP-CPU
 host binary and launches `rocm_embedding_mean_pool` on the CPU.
 
-The HIP source is built as C++23. The Go cgo bridge uses `dappco.re/go/cgo`
+The HIP source is built as C++23. The Go cgo bridge uses `github.com/dappcore/go-cgo/go`
 and `core.PinnedView` for retained Go-owned buffers; direct HIP use of the
 `go-cgo` `cgo_pinned_view.hpp` mdspan companion requires a ROCm host toolchain
 that provides `<mdspan>`.

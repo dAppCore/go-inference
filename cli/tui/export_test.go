@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	core "dappco.re/go"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 func TestExportSessionMarkdown_Good(t *testing.T) {

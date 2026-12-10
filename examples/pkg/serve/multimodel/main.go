@@ -26,9 +26,9 @@ import (
 	"path/filepath"
 	"syscall"
 
-	"dappco.re/go/inference/serving"
+	"github.com/dappcore/go-inference/go/serving"
 
-	_ "dappco.re/go/inference/examples/internal/engine" // registers the platform engine
+	_ "github.com/dappcore/go-inference/examples/internal/engine" // registers the platform engine
 )
 
 func main() {

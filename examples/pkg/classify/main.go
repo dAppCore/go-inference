@@ -24,8 +24,8 @@ import (
 	"os"
 	"strings"
 
-	"dappco.re/go/inference"
-	_ "dappco.re/go/inference/examples/internal/engine" // registers the platform engine
+	"github.com/dappcore/go-inference/go"
+	_ "github.com/dappcore/go-inference/examples/internal/engine" // registers the platform engine
 )
 
 func sentimentPrompt(review string) string {

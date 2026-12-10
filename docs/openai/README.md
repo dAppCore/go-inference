@@ -2,7 +2,7 @@
 
 # serving/provider/openai — OpenAI-compatible native server
 
-**Package**: `dappco.re/go/inference/serving/provider/openai`
+**Package**: `github.com/dappcore/go-inference/go/serving/provider/openai`
 
 ## What this package owns
 

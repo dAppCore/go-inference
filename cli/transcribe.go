@@ -7,13 +7,13 @@ import (
 	"flag"
 	"io"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/arch/openai/whisper"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/arch/openai/whisper"
 )
 
-// transcribe.go is thin flag-parsing over dappco.re/go/inference/model/arch/openai/whisper's Load/
+// transcribe.go is thin flag-parsing over github.com/dappcore/go-inference/go/model/arch/openai/whisper's Load/
 // Model.Transcribe — the ASR business logic lives there, not here (mirroring generate.go's doc comment:
-// "the serve business logic lives in dappco.re/go/inference/serving, not here"). Whisper is an
+// "the serve business logic lives in github.com/dappcore/go-inference/go/serving, not here"). Whisper is an
 // encoder-decoder that never enters model.Assemble (see whisper.Config.Arch's doc comment), so this
 // verb calls whisper.Load directly rather than going through the shared generate/serve model-loading
 // path — the same "own loader" shape mamba2 would need if it grew a dedicated verb.

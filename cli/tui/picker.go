@@ -6,14 +6,14 @@ import (
 	_ "embed"
 	"sort"
 
-	tea "dappco.re/go/render/display/tui"
-	"dappco.re/go/render/display/tui/list"
-	"dappco.re/go/render/display/tui/style"
+	tea "github.com/dappcore/go-render/go/display/tui"
+	"github.com/dappcore/go-render/go/display/tui/list"
+	"github.com/dappcore/go-render/go/display/tui/style"
 
-	core "dappco.re/go"
-	"dappco.re/go/render/engine/html"
-	"dappco.re/go/render/engine/ctml"
-	"dappco.re/go/inference"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-render/go/engine/html"
+	"github.com/dappcore/go-render/go/engine/ctml"
+	"github.com/dappcore/go-inference/go"
 )
 
 // modelItem is one discovered checkpoint in the picker list.

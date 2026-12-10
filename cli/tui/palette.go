@@ -5,16 +5,16 @@ package tui
 import (
 	_ "embed"
 
-	tea "dappco.re/go/render/display/tui"
-	"dappco.re/go/render/display/tui/help"
-	"dappco.re/go/render/display/tui/list"
-	"dappco.re/go/render/display/tui/style"
-	"dappco.re/go/render/display/tui/textinput"
+	tea "github.com/dappcore/go-render/go/display/tui"
+	"github.com/dappcore/go-render/go/display/tui/help"
+	"github.com/dappcore/go-render/go/display/tui/list"
+	"github.com/dappcore/go-render/go/display/tui/style"
+	"github.com/dappcore/go-render/go/display/tui/textinput"
 
-	core "dappco.re/go"
-	coreio "dappco.re/go/io"
-	"dappco.re/go/render/engine/ctml"
-	"dappco.re/go/render/engine/html"
+	core "github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
+	"github.com/dappcore/go-render/go/engine/ctml"
+	"github.com/dappcore/go-render/go/engine/html"
 )
 
 type commandID string

@@ -56,7 +56,7 @@ scrolling preserves the reading position and shows a `new output` marker;
 ## Rendering with .ctml
 
 Screens are migrating from hand-composed Lip Gloss to `.ctml` markup rendered
-by go-html's terminal renderer (`dappco.re/go/html`). The tab strip
+by go-html's terminal renderer (`github.com/dappcore/go-html/go`). The tab strip
 (`tabs.go` + `tabs.ctml`) establishes the idiom each converted screen copies:
 
 1. **Markup file** — the screen's structure lives in a `.ctml` file embedded
@@ -561,7 +561,7 @@ tampered review receipt cannot authorize an apply.
 └── exports/          # atomic Markdown and JSON session exports
 ```
 
-File-like state is accessed through a sandboxed `dappco.re/go/io` medium rooted
+File-like state is accessed through a sandboxed `github.com/dappcore/go-io/go` medium rooted
 at `~/.lem/`; DuckDB and go-store receive only their resolved local database
 filenames. Exports use same-directory temporary files and atomic rename.
 

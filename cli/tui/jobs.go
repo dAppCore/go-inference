@@ -7,9 +7,9 @@ import (
 	"iter"
 	"sync"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/serving/scheduler"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/serving/scheduler"
 )
 
 // modelLane owns the one scheduler wrapped around a loaded model. Every local

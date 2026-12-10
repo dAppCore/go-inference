@@ -2,7 +2,7 @@
 
 # service.go — Core ServiceRuntime registration
 
-**Package**: `dappco.re/go/inference`
+**Package**: `github.com/dappcore/go-inference/go`
 **File**: `go/service.go`
 **Mantis**: #1336 (canonical Service.go pattern)
 

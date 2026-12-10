@@ -7,9 +7,9 @@ import (
 	"flag"
 	"io"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/model/modelmgmt"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/model/modelmgmt"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // runEbookCommand renders a model directory into a valid EPUB3: the authored
@@ -18,7 +18,7 @@ import (
 // model. The point is the PGP playbook: a published, authored book carries the
 // protection of speech; only a court can strip it. Pure file I/O — no model is
 // loaded, so it is engine-neutral. Thin: flag parsing + one library call. The
-// EPUB render engine lives in dappco.re/go/inference/modelmgmt, not here.
+// EPUB render engine lives in github.com/dappcore/go-inference/go/modelmgmt, not here.
 //
 //	lem ebook --model ~/Code/lthn/LEM-Gemma3-1B --out LEM-Gemma3-1B.epub
 //	lem ebook --model <dir> --weights=false   # the readable manifesto, no plates

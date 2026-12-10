@@ -2,7 +2,7 @@
 
 # capability.go — capability reports + memory limiter
 
-**Package**: `dappco.re/go/inference`
+**Package**: `github.com/dappcore/go-inference/go`
 **File**: `go/capability.go`
 
 ## What this is

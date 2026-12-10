@@ -7,14 +7,14 @@ import (
 	"flag"
 	"io"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/train"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/train"
 )
 
 // runSFTCommand parses the sft flags and hands them to train.RunSFTCommand.
 // Thin: flag parsing + one library call + exit mapping. All SFT business logic
 // (load, tokenise, the engine-trainer LoRA loop, checkpoint, eval, save) lives
-// in dappco.re/go/inference/train.
+// in github.com/dappcore/go-inference/go/train.
 func runSFTCommand(ctx context.Context, args []string, stdout, stderr io.Writer) int {
 	fs := flag.NewFlagSet(cliCommandName("sft"), flag.ContinueOnError)
 	fs.SetOutput(stderr)

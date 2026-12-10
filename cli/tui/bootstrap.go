@@ -8,15 +8,15 @@ import (
 	"sync"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/agent/gitserver"
-	"dappco.re/go/inference/agent/orchestrator"
-	"dappco.re/go/inference/agent/provider"
-	"dappco.re/go/inference/agent/queue"
-	"dappco.re/go/inference/agent/work"
-	"dappco.re/go/inference/agent/workspace"
-	coreio "dappco.re/go/io"
-	coreprocess "dappco.re/go/process"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/agent/gitserver"
+	"github.com/dappcore/go-inference/go/agent/orchestrator"
+	"github.com/dappcore/go-inference/go/agent/provider"
+	"github.com/dappcore/go-inference/go/agent/queue"
+	"github.com/dappcore/go-inference/go/agent/work"
+	"github.com/dappcore/go-inference/go/agent/workspace"
+	coreio "github.com/dappcore/go-io/go"
+	coreprocess "github.com/dappcore/go-process/go"
 )
 
 const (
@@ -334,7 +334,7 @@ func composeNativeAgent(ctx context.Context, input agentBootstrapInput, factorie
 		if err := ctx.Err(); err != nil {
 			return core.Fail(core.E("tui.composeNativeAgent", "agent bootstrap context is done", err))
 		}
-		return core.Fail(core.E("tui.composeNativeAgent", "native execution requires a hardened dappco.re/go/inference release/update before composition", contractResult.Err()))
+		return core.Fail(core.E("tui.composeNativeAgent", "native execution requires a hardened github.com/dappcore/go-inference/go release/update before composition", contractResult.Err()))
 	}
 
 	policyResult := factories.LoadPolicy(input.Files.Medium, input.Files.Paths.Agents)
@@ -353,11 +353,11 @@ func composeNativeAgent(ctx context.Context, input agentBootstrapInput, factorie
 	engineOptions := orchestrator.Options{}
 	if !setAgentOrchestratorDurationOption(&engineOptions, "AttemptTimeout", attemptTimeout) ||
 		!setAgentOrchestratorDurationOption(&engineOptions, "CleanupTimeout", defaultAgentCleanupTimeout) {
-		return core.Fail(core.E("tui.composeNativeAgent", "native execution requires a hardened dappco.re/go/inference release/update with attempt and cleanup timeout options", nil))
+		return core.Fail(core.E("tui.composeNativeAgent", "native execution requires a hardened github.com/dappcore/go-inference/go release/update with attempt and cleanup timeout options", nil))
 	}
 	managerOptions := workspace.ManagerOptions{}
 	if !setAgentWorkspaceDurationOption(&managerOptions, "CleanupTimeout", defaultAgentCleanupTimeout) {
-		return core.Fail(core.E("tui.composeNativeAgent", "native execution requires a hardened dappco.re/go/inference release/update with bounded workspace cleanup", nil))
+		return core.Fail(core.E("tui.composeNativeAgent", "native execution requires a hardened github.com/dappcore/go-inference/go release/update with bounded workspace cleanup", nil))
 	}
 
 	workspaceMediumResult := factories.OpenWorkspaceMedium(input.Files.Paths.Workspaces)
@@ -509,7 +509,7 @@ func nativeWorkspacePreflight(ctx context.Context) core.Result {
 		if err := ctx.Err(); err != nil {
 			return core.Fail(core.E("tui.nativeWorkspacePreflight", "preflight context is done", err))
 		}
-		return core.Fail(core.E("tui.nativeWorkspacePreflight", "native execution requires a hardened dappco.re/go/inference release/update", result.Err()))
+		return core.Fail(core.E("tui.nativeWorkspacePreflight", "native execution requires a hardened github.com/dappcore/go-inference/go release/update", result.Err()))
 	}
 	return result
 }

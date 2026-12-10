@@ -2,12 +2,12 @@
 
 # identity.go — aliases to state + sampler conversion
 
-**Package**: `dappco.re/go/inference`
+**Package**: `github.com/dappcore/go-inference/go`
 **File**: `go/identity.go`
 
 ## What this is
 
-A thin re-export layer. The identity types (`ModelIdentity`, `TokenizerIdentity`, etc.), the `Bundle` envelope, and the project-seed helpers live in the `dappco.re/go/inference/model/state` subpackage; this file aliases them into the parent `inference` package so consumers importing only `dappco.re/go/inference` see the common names.
+A thin re-export layer. The identity types (`ModelIdentity`, `TokenizerIdentity`, etc.), the `Bundle` envelope, and the project-seed helpers live in the `github.com/dappcore/go-inference/go/model/state` subpackage; this file aliases them into the parent `inference` package so consumers importing only `github.com/dappcore/go-inference/go` see the common names.
 
 Two real bits of code on top: `SamplerConfigFromGenerateConfig` + `GenerateConfigFromSamplerConfig`.
 
@@ -29,7 +29,7 @@ The project-seed surface is re-exported in full: the `ProjectSeedMode`, `Project
 A consumer writes:
 
 ```go
-import "dappco.re/go/inference"
+import "github.com/dappcore/go-inference/go"
 
 func report(c inference.CapabilityReport) {
     if c.Adapter.Hash == "" { ... }           // AdapterIdentity from inference

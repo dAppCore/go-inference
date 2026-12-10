@@ -5,7 +5,7 @@
 OCR via the host GLM-OCR vision-language decoder. model/arch/zai-org/glmocr is a pure-CPU
 float32 forward pass — like model/arch/openai/whisper (see pkg/transcribe), it never touches the
 GPU registry the chat/eval examples blank-import (no metallib, no engine backend needed), so this
-example has no `_ "dappco.re/go/inference/examples/internal/engine"` line.
+example has no `_ "github.com/dappcore/go-inference/examples/internal/engine"` line.
 
 Fetch a snapshot first:
 

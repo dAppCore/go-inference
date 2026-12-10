@@ -30,10 +30,10 @@ import (
 	"os"
 	"strings"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/parser"
-	openaicompat "dappco.re/go/inference/serving/provider/openai"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/parser"
+	openaicompat "github.com/dappcore/go-inference/go/serving/provider/openai"
 )
 
 // Indices into history below — named so the receipts read as claims, not magic numbers.

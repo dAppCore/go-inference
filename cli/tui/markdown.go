@@ -7,8 +7,8 @@ import (
 	"sync"
 	"time"
 
-	tea "dappco.re/go/render/display/tui"
-	"dappco.re/go/render/display/tui/markdown"
+	tea "github.com/dappcore/go-render/go/display/tui"
+	"github.com/dappcore/go-render/go/display/tui/markdown"
 )
 
 type markdownCacheKey struct {

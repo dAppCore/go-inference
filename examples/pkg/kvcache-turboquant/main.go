@@ -27,8 +27,8 @@ import (
 	"strings"
 	"time"
 
-	"dappco.re/go/inference"
-	_ "dappco.re/go/inference/examples/internal/engine" // registers the platform engine
+	"github.com/dappcore/go-inference/go"
+	_ "github.com/dappcore/go-inference/examples/internal/engine" // registers the platform engine
 )
 
 func main() {

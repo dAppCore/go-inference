@@ -5,7 +5,7 @@ package serve
 import (
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // fakeLem writes an executable stand-in for the lem binary to a temp dir: it
@@ -72,7 +72,7 @@ func TestManager_Manager_Start_Good(t *core.T) {
 		}
 		time.Sleep(10 * time.Millisecond)
 	}
-	core.AssertEqual(t, "serve\n--addr\n:0\n--model\n/models/chat\n--embed-model\n/models/embed\n--scheduler\nbatch\n", string(data))
+	core.AssertEqual(t, "serve\n--addr\n:0\n--cors\nwails://localhost,http://wails.localhost\n--model\n/models/chat\n--embed-model\n/models/embed\n--scheduler\nbatch\n", string(data))
 }
 
 func TestManager_Manager_Start_Bad(t *core.T) {

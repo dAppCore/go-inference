@@ -4,7 +4,7 @@ Base: `751d7dfdff81583751ebeb71d58ba5030f69480a` (lane/composedrip). `model/comp
 14,319 lines. Every registered arch is dual-routed at this base; the factory-vs-composed A/B sweep
 receipt is banked by the orchestrator on the pre-delete tree.
 
-Method: repo-wide grep split into REAL imports (`"dappco.re/go/inference/model/composed"`) vs
+Method: repo-wide grep split into REAL imports (`"github.com/dappcore/go-inference/go/model/composed"`) vs
 comment-only mentions. Classification of every engine/metal importer traced from the factory
 arch-session call path (`arch_qwen_fused.go` → chain machinery) vs the composed backend hook
 registrations (`composed.X = localImpl` assignments).

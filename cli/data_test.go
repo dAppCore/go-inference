@@ -10,9 +10,9 @@ import (
 	"path/filepath"
 	"testing"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/dataset"
-	"dappco.re/go/inference/serving/chathistory"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/dataset"
+	"github.com/dappcore/go-inference/go/serving/chathistory"
 )
 
 // dataTestHome redirects $HOME to a fresh t.TempDir() so every `lem data`

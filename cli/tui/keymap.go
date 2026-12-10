@@ -2,7 +2,7 @@
 
 package tui
 
-import "dappco.re/go/render/display/tui/key"
+import "github.com/dappcore/go-render/go/display/tui/key"
 
 type keyMap struct {
 	NewSession      key.Binding

@@ -10,7 +10,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // TestRunSpecCommand_WritesFullSurface runs the spec exporter and asserts it

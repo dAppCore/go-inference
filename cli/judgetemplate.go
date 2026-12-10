@@ -6,8 +6,8 @@ import (
 	"math"
 	"strconv"
 
-	core "dappco.re/go"
-	coreio "dappco.re/go/io"
+	core "github.com/dappcore/go"
+	coreio "github.com/dappcore/go-io/go"
 )
 
 // judgeTemplate is one parsed judge template — front matter (name,

@@ -2,9 +2,9 @@
 
 # state/project_seed.go — project-seed workflow helpers
 
-**Package**: `dappco.re/go/inference/model/state`
+**Package**: `github.com/dappcore/go-inference/go/model/state`
 **File**: `go/model/state/project_seed.go`
-**Aliased into**: `dappco.re/go/inference`
+**Aliased into**: `github.com/dappcore/go-inference/go`
 
 ## What this is
 

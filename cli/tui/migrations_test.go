@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"dappco.re/go/orm"
-	"dappco.re/go/store"
+	"github.com/dappcore/orm/go"
+	"github.com/dappcore/go-store/go"
 )
 
 func TestMigrations_Good(t *testing.T) {

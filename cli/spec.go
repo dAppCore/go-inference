@@ -7,11 +7,11 @@ import (
 	"flag"
 	"io"
 
-	core "dappco.re/go"
-	goapi "dappco.re/go/api"
-	"dappco.re/go/inference/engine/driver"
-	"dappco.re/go/inference/kv/sessionkv"
-	infapi "dappco.re/go/inference/serving/api"
+	core "github.com/dappcore/go"
+	goapi "github.com/dappcore/api/go"
+	"github.com/dappcore/go-inference/go/engine/driver"
+	"github.com/dappcore/go-inference/go/kv/sessionkv"
+	infapi "github.com/dappcore/go-inference/go/serving/api"
 )
 
 // runSpecCommand builds the OpenAPI document for lem's HTTP surface from the

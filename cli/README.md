@@ -1,7 +1,7 @@
 # cli — the `lem` binary
 
 The command-line front end for go-inference: one Go module
-(`dappco.re/go/inference/cli`) whose root package builds the binary. The
+(`github.com/dappcore/go-inference/cli`) whose root package builds the binary. The
 binary's name and version are build-time choices, not code — the Taskfile's
 `BIN_NAME`/`VERSION` vars and the Makefile's `CLI_NAME`/`CLI_VERSION` thread
 them (`-X main.version=…`), and usage lines print whatever argv[0] says, so a

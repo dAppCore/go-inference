@@ -2,7 +2,7 @@
 
 # serving/provider/openai — Chat Completions native server
 
-**Package**: `dappco.re/go/inference/serving/provider/openai`
+**Package**: `github.com/dappcore/go-inference/go/serving/provider/openai`
 **Route**: `POST /v1/chat/completions`
 
 ## What this is

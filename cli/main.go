@@ -4,23 +4,23 @@
 // OpenAI/Anthropic/Ollama-compatible HTTP API for a local model, compiled from
 // go-inference alone (no go-mlx). Each subcommand is thin flag-parsing that
 // wires a go-inference library — the serve business logic lives in
-// dappco.re/go/inference/serving, not here.
+// github.com/dappcore/go-inference/go/serving, not here.
 //
 //	lem serve --model ~/models/gemma-4-e2b-it-4bit --addr :36911
 package main
 
 import (
-	"dappco.re/go/inference/cli/tui"
+	"github.com/dappcore/go-inference/cli/tui"
 
 	"context"
 	"io"
 	"os/signal"
 	"syscall"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 
-	_ "dappco.re/go/inference/engine/hip"    // registers the ROCm/CUDA/CPU backend via init() (linux/amd64; no-op stub off-platform)
-	_ "dappco.re/go/inference/model/builtin" // registers the built-in arches (gemma3/gemma4/mistral/qwen3)
+	_ "github.com/dappcore/go-inference/go/engine/hip"    // registers the ROCm/CUDA/CPU backend via init() (linux/amd64; no-op stub off-platform)
+	_ "github.com/dappcore/go-inference/go/model/builtin" // registers the built-in arches (gemma3/gemma4/mistral/qwen3)
 )
 
 func main() {

@@ -7,14 +7,14 @@ import (
 	"flag"
 	"io"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/train"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/train"
 )
 
 // runSSDCommand parses the ssd flags and hands them to train.RunSSDCommand.
 // Thin: flag parsing + one library call + exit mapping. All self-distillation
 // business logic (load, sample the frozen base, capture the trace, stop) lives
-// in dappco.re/go/inference/train.
+// in github.com/dappcore/go-inference/go/train.
 func runSSDCommand(ctx context.Context, args []string, stdout, stderr io.Writer) int {
 	fs := flag.NewFlagSet(cliCommandName("ssd"), flag.ContinueOnError)
 	fs.SetOutput(stderr)

@@ -6,7 +6,7 @@ import (
 	"context"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 const defaultAgentUnavailableReason = "agent capability not installed; the go/agent provider has not been connected"

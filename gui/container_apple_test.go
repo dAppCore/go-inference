@@ -1,8 +1,8 @@
 package main
 
 import (
-	core "dappco.re/go"
-	"dappco.re/go/container"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-container/go"
 	"github.com/wailsapp/wails/v3/pkg/application"
 )
 

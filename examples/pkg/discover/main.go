@@ -14,7 +14,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"dappco.re/go/inference"
+	"github.com/dappcore/go-inference/go"
 )
 
 func main() {

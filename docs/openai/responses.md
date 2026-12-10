@@ -2,7 +2,7 @@
 
 # serving/provider/openai/responses.go — Responses API surface
 
-**Package**: `dappco.re/go/inference/serving/provider/openai`
+**Package**: `github.com/dappcore/go-inference/go/serving/provider/openai`
 **File**: `go/serving/provider/openai/responses.go`
 **Route**: `POST /v1/responses`
 

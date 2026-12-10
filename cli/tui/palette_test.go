@@ -10,10 +10,10 @@ import (
 	"github.com/charmbracelet/lipgloss"
 	"github.com/charmbracelet/x/ansi"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/dataset"
-	tea "dappco.re/go/render/display/tui"
-	"dappco.re/go/render/display/tui/list"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/dataset"
+	tea "github.com/dappcore/go-render/go/display/tui"
+	"github.com/dappcore/go-render/go/display/tui/list"
 )
 
 // paletteWithCommands builds a commandPalette over an explicit command set —

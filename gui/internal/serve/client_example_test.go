@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 // ExampleClient_Status reads the live serve status from a daemon. Here an

@@ -2,7 +2,7 @@
 
 # probe.go — observability bus DTOs
 
-**Package**: `dappco.re/go/inference`
+**Package**: `github.com/dappcore/go-inference/go`
 **File**: `go/probe.go`
 
 ## What this is
@@ -60,7 +60,7 @@ A backend with no `ProbeSink` injected emits to a no-op default.
 
 > Note: `GenerateConfig.ProbeSink` (see [options.md](options.md)) is a
 > separate, narrower interface — `probe.Sink` from
-> `dappco.re/go/inference/eval/probe` — used to attach a telemetry sink
+> `github.com/dappcore/go-inference/go/eval/probe` — used to attach a telemetry sink
 > to a single generation call. The `ProbeSink` / `ProbeEvent` DTOs here
 > are the portable event shapes.
 

@@ -7,11 +7,11 @@ import (
 	"sort"
 	"time"
 
-	tea "dappco.re/go/render/display/tui"
-	"dappco.re/go/render/display/tui/list"
-	"dappco.re/go/render/display/tui/style"
+	tea "github.com/dappcore/go-render/go/display/tui"
+	"github.com/dappcore/go-render/go/display/tui/list"
+	"github.com/dappcore/go-render/go/display/tui/style"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 )
 
 const (

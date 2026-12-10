@@ -7,7 +7,7 @@ import (
 	"syscall"
 	"time"
 
-	core "dappco.re/go"
+	core "github.com/dappcore/go"
 	execabs "golang.org/x/sys/execabs"
 )
 
@@ -50,6 +50,11 @@ func NewManager(binary, addr string) *Manager {
 // Addr returns the listen address the manager spawns serve on.
 func (m *Manager) Addr() string { return m.addr }
 
+// WebviewOrigins are the origins the desktop's own webview calls the serve
+// from: Wails serves the app at wails://localhost on macOS and Linux, and at
+// http://wails.localhost on Windows (WebView2).
+const WebviewOrigins = "wails://localhost,http://wails.localhost"
+
 // Start spawns `lem serve --addr <addr>` with optional chat model, embeddings
 // model and scheduler flags. Empty option values leave their corresponding CLI
 // flags absent; in particular an empty scheduler keeps scheduling off. Start is
@@ -63,9 +68,9 @@ func (m *Manager) Start(modelPath, embedModelPath, scheduler string) core.Result
 	}
 
 	// The desktop's webview is a different origin from the serve, so the
-	// browser side of the app can only call it with CORS armed. Any-origin is
-	// the right scope for a loopback serve the app itself manages.
-	args := []string{"serve", "--addr", m.addr, "--cors", "*"}
+	// chat can only call it with CORS armed, and only for the webview's own
+	// origins: "*" would let any page open in a browser drive the model.
+	args := []string{"serve", "--addr", m.addr, "--cors", WebviewOrigins}
 	if modelPath != "" {
 		args = append(args, "--model", modelPath)
 	}

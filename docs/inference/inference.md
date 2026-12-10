@@ -2,7 +2,7 @@
 
 # inference.go — TextModel + Backend + registry
 
-**Package**: `dappco.re/go/inference`
+**Package**: `github.com/dappcore/go-inference/go`
 **File**: `go/inference.go`
 
 ## What this is
@@ -85,7 +85,7 @@ func init() { inference.Register(metalBackend{}) }
 ```
 
 A consumer pulls a backend in with a blank import —
-`_ "dappco.re/go/inference/engine/metal"` — which triggers that `init()`;
+`_ "github.com/dappcore/go-inference/go/engine/metal"` — which triggers that `init()`;
 the consumer's own code references no platform-specific symbols.
 
 Five operations on the global registry:
@@ -165,7 +165,7 @@ inspector.
 
 Each engine lives behind build tags — `engine/metal` builds only on
 `darwin && arm64`, `engine/hip` only on `linux && amd64`. A caller
-importing `_ "dappco.re/go/inference/engine/metal"` triggers its
+importing `_ "github.com/dappcore/go-inference/go/engine/metal"` triggers its
 `init()` and the backend appears in the registry; the caller's own code
 references no platform-specific symbols. (The Metal engine is no-cgo —
 it drives Apple GPU via purego — so the gate is the build tag, not a

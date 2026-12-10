@@ -10,7 +10,7 @@
 //   - Discover — enumerate loadable models on disk (see models.go).
 //
 // The wire contract (status shape, admin route paths) is reused directly from
-// dappco.re/go/inference/serving/admin, so the tray and the daemon it talks to
+// github.com/dappcore/go-inference/go/serving/admin, so the tray and the daemon it talks to
 // cannot drift on the JSON or the URL. The package is deliberately free of file
 // I/O and Wails types: the Bearer token is injected as a func so the client
 // stays a plain, httptest-able unit.
@@ -22,8 +22,8 @@ import (
 	"net/http"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/serving/admin"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/serving/admin"
 )
 
 // statusTimeout bounds a single status probe. The tray polls on a timer, so a

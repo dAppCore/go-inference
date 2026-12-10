@@ -7,9 +7,9 @@ import (
 	"flag"
 	"io"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/eval/bench"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/eval/bench"
 )
 
 // runBenchCommand parses the bench flags and drives bench.RunMatrix — the reproducible benchmark

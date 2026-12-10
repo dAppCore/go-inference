@@ -2,7 +2,7 @@
 
 # serving/provider/openai/services.go — embeddings / rerank / cache / cancel handlers
 
-**Package**: `dappco.re/go/inference/serving/provider/openai`
+**Package**: `github.com/dappcore/go-inference/go/serving/provider/openai`
 **File**: `go/serving/provider/openai/services.go`
 
 ## What this is

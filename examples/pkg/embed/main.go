@@ -3,7 +3,7 @@
 // Text embeddings via the host BERT encoder. model/bert is a pure-CPU
 // float32 forward pass — it never touches the GPU registry the chat/eval
 // examples blank-import (no metallib, no engine backend needed), so this
-// example has no `_ "dappco.re/go/inference/examples/internal/engine"` line.
+// example has no `_ "github.com/dappcore/go-inference/examples/internal/engine"` line.
 //
 //	go run ./pkg/embed -model ~/.cache/huggingface/hub/models--BAAI--bge-small-en-v1.5/snapshots/<rev>
 //
@@ -19,8 +19,8 @@ import (
 	"math"
 	"os"
 
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/model/arch/bert"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/model/arch/bert"
 )
 
 func main() {

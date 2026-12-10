@@ -5,7 +5,7 @@
 // built on Bubble Tea + Bubbles + Lip Gloss.
 package tui
 
-import "dappco.re/go/render/display/tui/style"
+import "github.com/dappcore/go-render/go/display/tui/style"
 
 // theme contains semantic colours rather than component-specific paint. Every
 // colour is adaptive so the same hierarchy remains legible on light terminals.

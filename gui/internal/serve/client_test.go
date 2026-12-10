@@ -7,8 +7,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/serving/admin"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/serving/admin"
 )
 
 // statusServer returns an httptest server answering the admin status path with

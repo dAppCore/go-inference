@@ -5,9 +5,9 @@ description: Token, Message, config structs, functional options, and all support
 
 # Types
 
-The types below are defined in the root `inference` package (`dappco.re/go/inference`) — the shared contract. The repository has many other packages (`engine/metal`, `engine/hip`, `serving/`, `model/`, `kv/`, `decode/`, `train/`, `eval/`, `model/state`, and the `cli/` module), but the contract types every engine and consumer share live at the root.
+The types below are defined in the root `inference` package (`github.com/dappcore/go-inference/go`) — the shared contract. The repository has many other packages (`engine/metal`, `engine/hip`, `serving/`, `model/`, `kv/`, `decode/`, `train/`, `eval/`, `model/state`, and the `cli/` module), but the contract types every engine and consumer share live at the root.
 
-Fallible operations in this package return `core.Result` (from `dappco.re/go`), not `(T, error)` — see [Interfaces](interfaces.md).
+Fallible operations in this package return `core.Result` (from `github.com/dappcore/go`), not `(T, error)` — see [Interfaces](interfaces.md).
 
 ## Core value types
 

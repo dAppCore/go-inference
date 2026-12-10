@@ -9,7 +9,7 @@ import (
 	"fmt"
 	"os"
 
-	lemsdk "dappco.re/go/inference/lemsdk"
+	lemsdk "github.com/dappcore/go-inference/go/lemsdk"
 )
 
 func main() {

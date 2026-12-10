@@ -3,12 +3,12 @@
 package main
 
 import (
-	"dappco.re/go/inference/eval/score/lek"
-	"dappco.re/go/inference/train"
+	"github.com/dappcore/go-inference/go/eval/score/lek"
+	"github.com/dappcore/go-inference/go/train"
 )
 
 // lekScoreFunc returns the score-cascade hook backed by the LEK phonetics/
-// heuristic scorer (dappco.re/go/inference/eval/score/lek). It is the
+// heuristic scorer (github.com/dappcore/go-inference/go/eval/score/lek). It is the
 // go-inference driver's scorer: the train library stays scorer-neutral (a nil
 // hook disables the cascade), and cmd/lem — the binary that owns the model and
 // picks the scorer — injects this concrete one into the sft and ssd configs.

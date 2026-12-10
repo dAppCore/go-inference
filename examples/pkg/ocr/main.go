@@ -4,7 +4,7 @@
 // decoder. model/arch/deepseek-ai/deepseekvl2 is a pure-CPU float32 forward pass — like
 // model/arch/openai/whisper (see pkg/transcribe) and model/arch/bert (see pkg/embed), it never
 // touches the GPU registry the chat/eval examples blank-import (no metallib, no engine backend
-// needed), so this example has no `_ "dappco.re/go/inference/examples/internal/engine"` line.
+// needed), so this example has no `_ "github.com/dappcore/go-inference/examples/internal/engine"` line.
 // DeepSeek-OCR's vision-encoder-conditioned MoE decoder is a genuinely different shape from the
 // decoder-only causal-LM inference.TextModel assumes, so it is driven directly rather than
 // through inference.LoadModel (mirroring the CLI: `lem ocr`, not `lem generate`).
@@ -21,7 +21,7 @@ import (
 	"fmt"
 	"os"
 
-	"dappco.re/go/inference/model/arch/deepseek-ai/deepseekvl2"
+	"github.com/dappcore/go-inference/go/model/arch/deepseek-ai/deepseekvl2"
 )
 
 func main() {

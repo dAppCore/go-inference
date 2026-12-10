@@ -10,9 +10,9 @@ import (
 	"github.com/charmbracelet/lipgloss"
 	"github.com/charmbracelet/x/ansi"
 
-	core "dappco.re/go"
-	"dappco.re/go/inference/dataset"
-	tea "dappco.re/go/render/display/tui"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-inference/go/dataset"
+	tea "github.com/dappcore/go-render/go/display/tui"
 )
 
 func keyMsg(s string) tea.KeyPressMsg {

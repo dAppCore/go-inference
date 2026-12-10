@@ -2,7 +2,7 @@
 
 # serving/provider/ollama — Ollama-compatible native server
 
-**Package**: `dappco.re/go/inference/serving/provider/ollama`
+**Package**: `github.com/dappcore/go-inference/go/serving/provider/ollama`
 **Routes**: `/api/chat`, `/api/generate`, `/api/tags`, `/api/show`
 
 ## What this is

@@ -6,12 +6,12 @@ import (
 	_ "embed"
 	"time"
 
-	core "dappco.re/go"
-	"dappco.re/go/render/engine/html"
-	"dappco.re/go/render/engine/ctml"
-	"dappco.re/go/render/display/tui/style"
-	"dappco.re/go/inference"
-	"dappco.re/go/inference/decode/parser"
+	core "github.com/dappcore/go"
+	"github.com/dappcore/go-render/go/engine/html"
+	"github.com/dappcore/go-render/go/engine/ctml"
+	"github.com/dappcore/go-render/go/display/tui/style"
+	"github.com/dappcore/go-inference/go"
+	"github.com/dappcore/go-inference/go/decode/parser"
 )
 
 // The Tools tab: built-in demo tools the model can call. When enabled, the
