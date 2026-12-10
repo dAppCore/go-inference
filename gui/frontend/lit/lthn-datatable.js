@@ -14,7 +14,7 @@
  *   focus-visible ring); checkboxes are labelled; the grid sets aria-busy when loading.
  * Events: `sort` {key,dir} · `selection` {rows} · `rowclick` {row}.
  */
-import { LitElement, html, nothing } from "https://esm.run/lit@3.1.4";
+import { LitElement, html, nothing } from "lit";
 
 const define = (n, c) => { if (!customElements.get(n)) customElements.define(n, c); };
 const STATUS = {

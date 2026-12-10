@@ -13,7 +13,7 @@ func TestTray_NewTrayService_Good(t *core.T) {
 	snapshot := service.GetSnapshot()
 
 	core.AssertEqual(t, "TrayService", name)
-	core.AssertEqual(t, TraySnapshot{}, snapshot)
+	core.AssertEqual(t, emptyTraySnapshot(), snapshot)
 }
 
 func TestTray_NewTrayService_Bad(t *core.T) {
@@ -52,7 +52,7 @@ func TestTray_TrayService_SetServices_Bad(t *core.T) {
 	snapshot := tray.GetSnapshot()
 
 	core.AssertNil(t, tray.dashboard)
-	core.AssertEqual(t, TraySnapshot{}, snapshot)
+	core.AssertEqual(t, emptyTraySnapshot(), snapshot)
 }
 
 func TestTray_TrayService_SetServices_Ugly(t *core.T) {
@@ -107,7 +107,7 @@ func TestTray_TrayService_ServiceStartup_Bad(t *core.T) {
 
 	err := tray.ServiceStartup(ctx, application.ServiceOptions{})
 	core.AssertTrue(t, err.OK)
-	core.AssertEqual(t, TraySnapshot{}, tray.GetSnapshot())
+	core.AssertEqual(t, emptyTraySnapshot(), tray.GetSnapshot())
 }
 
 func TestTray_TrayService_ServiceStartup_Ugly(t *core.T) {
@@ -116,7 +116,7 @@ func TestTray_TrayService_ServiceStartup_Ugly(t *core.T) {
 	snapshot := tray.GetSnapshot()
 
 	core.AssertTrue(t, err.OK)
-	core.AssertEqual(t, TraySnapshot{}, snapshot)
+	core.AssertEqual(t, emptyTraySnapshot(), snapshot)
 }
 
 func TestTray_TrayService_ServiceShutdown_Good(t *core.T) {
@@ -134,7 +134,7 @@ func TestTray_TrayService_ServiceShutdown_Bad(t *core.T) {
 	snapshot := tray.GetSnapshot()
 
 	core.AssertTrue(t, err.OK)
-	core.AssertEqual(t, TraySnapshot{}, snapshot)
+	core.AssertEqual(t, emptyTraySnapshot(), snapshot)
 }
 
 func TestTray_TrayService_ServiceShutdown_Ugly(t *core.T) {
@@ -143,7 +143,7 @@ func TestTray_TrayService_ServiceShutdown_Ugly(t *core.T) {
 	got := tray.GetSnapshot()
 
 	core.AssertTrue(t, err.OK)
-	core.AssertEqual(t, TraySnapshot{}, got)
+	core.AssertEqual(t, emptyTraySnapshot(), got)
 }
 
 func TestTray_TrayService_GetSnapshot_Good(t *core.T) {
@@ -162,6 +162,10 @@ func TestTray_TrayService_GetSnapshot_Bad(t *core.T) {
 
 	core.AssertEqual(t, 0, got)
 	core.AssertFalse(t, snapshot.StackRunning)
+	// Nothing to list still goes to the page as [] (null blanked the dashboard).
+	encoded := core.JSONMarshalString(snapshot)
+	core.AssertContains(t, encoded, `"training":[]`)
+	core.AssertContains(t, encoded, `"models":[]`)
 }
 
 func TestTray_TrayService_GetSnapshot_Ugly(t *core.T) {
@@ -274,7 +278,7 @@ func TestTray_TrayService_StopAgent_Bad(t *core.T) {
 	tray.StopAgent()
 	snapshot := tray.GetSnapshot()
 
-	core.AssertEqual(t, TraySnapshot{}, snapshot)
+	core.AssertEqual(t, emptyTraySnapshot(), snapshot)
 	core.AssertNil(t, tray.agent)
 }
 
@@ -322,4 +326,10 @@ func TestTray_serveToggleLabel_Bad(t *core.T) {
 func TestTray_serveToggleLabel_Ugly(t *core.T) {
 	got := serveToggleLabel(ServeSnapshot{Managed: true})
 	core.AssertEqual(t, "Stop Serve", got)
+}
+
+// emptyTraySnapshot is what an idle tray reports: no state, and its lists
+// empty rather than nil (they reach the page as [], not null).
+func emptyTraySnapshot() TraySnapshot {
+	return TraySnapshot{Training: []TrainingRow{}, Models: []ModelInfo{}}
 }

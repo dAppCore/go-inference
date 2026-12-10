@@ -6,7 +6,7 @@ go 1.26.2
 // pure library; cli/ consumes it. Inside the repository the root go.work
 // overrides this require with the live ./go tree; standalone builds resolve
 // the released module (tag go/v0.14.0).
-require github.com/dappcore/go-inference/go v0.14.1-0.20261210121324-dd1db0c5e6d3
+require github.com/dappcore/go-inference/go v0.15.0
 
 require (
 	github.com/charmbracelet/lipgloss v1.1.1-0.20250404203927-76690c660834

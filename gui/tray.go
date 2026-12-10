@@ -90,6 +90,14 @@ func (t *TrayService) GetSnapshot() TraySnapshot {
 		snap.AgentTask = t.agent.CurrentTask()
 	}
 
+	// Lists go to the page as [], never null: a nil slice is JSON null, and
+	// the dashboard's .filter() on null left the window blank.
+	if snap.Training == nil {
+		snap.Training = []TrainingRow{}
+	}
+	if snap.Models == nil {
+		snap.Models = []ModelInfo{}
+	}
 	return snap
 }
 

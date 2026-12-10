@@ -49,6 +49,10 @@ export class ChatComponent {
 
   readonly history = signal<ChatTurn[]>([]);
   private readonly submitted = signal<{ prompt: string; seq: number } | null>(null);
+  /** True from send until the answer is finished. reply.isLoading() can't say
+   *  this: a stream resource counts as resolved as soon as the stream starts,
+   *  which hid the live answer and let a second send through mid-answer. */
+  readonly streaming = signal(false);
   private seq = 0;
 
   readonly reply = resource({
@@ -69,7 +73,7 @@ export class ChatComponent {
 
   send(): void {
     const prompt = this.draft.trim();
-    if (prompt === '' || this.reply.isLoading()) {
+    if (prompt === '' || this.streaming()) {
       return;
     }
     this.history.update((h) => [...h, { role: 'user', content: prompt }]);
@@ -89,6 +93,7 @@ export class ChatComponent {
   ): Promise<void> {
     let content = '';
     let thought = '';
+    this.streaming.set(true);
     try {
       const messages = [
         ...this.history()
@@ -150,6 +155,8 @@ export class ChatComponent {
       if (!abortSignal.aborted) {
         out.set({ error: err instanceof Error ? err : new Error(String(err)) });
       }
+    } finally {
+      this.streaming.set(false);
     }
   }
 }

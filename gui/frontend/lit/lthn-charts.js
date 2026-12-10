@@ -11,7 +11,7 @@
  * States: `loading` → skeleton · no data → the `empty-label` message.
  * A11y: the plot carries role="img" + an auto aria-label summarising type + series.
  */
-import { LitElement, html, svg, nothing } from "https://esm.run/lit@3.1.4";
+import { LitElement, html, svg, nothing } from "lit";
 import { chartTheme, seriesColor } from "../foundations/chart-defaults.js";
 
 const define = (n, c) => { if (!customElements.get(n)) customElements.define(n, c); };

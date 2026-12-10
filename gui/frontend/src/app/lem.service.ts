@@ -93,9 +93,38 @@ export class LemService {
   readonly error = signal('');
   readonly updatedAt = signal('');
 
+  /* Inside the app the page is served from Wails' own origin (wails://localhost,
+     or http://wails.localhost on Windows); anywhere else there is no Go side. */
+  private readonly inWails =
+    location.protocol === 'wails:' || location.hostname === 'wails.localhost';
+
+  /* The Go services, called by name through the runtime the app itself serves
+     (/wails/runtime.js, always the Go side's own version): "main.TrayService.GetSnapshot".
+     v3 has no window.go: that was v2. */
+  private runtime?: Promise<{ Call: { ByName(name: string, ...args: unknown[]): Promise<unknown> } }>;
+
+  private call<T>(name: string): Promise<T> {
+    const url = '/wails/runtime.js';
+    this.runtime ??= import(/* @vite-ignore */ url);
+    return this.runtime.then((rt) => rt.Call.ByName('main.' + name) as Promise<T>);
+  }
+
+  private readonly calls: WailsBindings['main'] = {
+    TrayService: {
+      GetSnapshot: () => this.call<TraySnapshot>('TrayService.GetSnapshot'),
+      StartStack: () => this.call<void>('TrayService.StartStack'),
+      StopStack: () => this.call<void>('TrayService.StopStack'),
+      StartAgent: () => this.call<void>('TrayService.StartAgent'),
+      StopAgent: () => this.call<void>('TrayService.StopAgent'),
+    },
+    DockerService: {
+      GetStatus: () =>
+        this.call<{ running: boolean; services: Record<string, ContainerStatus> }>('DockerService.GetStatus'),
+    },
+  };
+
   private get bindings(): WailsBindings['main'] | null {
-    const w = window as unknown as { go?: WailsBindings };
-    return w.go?.main ?? null;
+    return this.inWails ? this.calls : null;
   }
 
   constructor() {
@@ -111,7 +140,8 @@ export class LemService {
     }
     this.bridge.set('connected');
     try {
-      this.snapshot.set(await b.TrayService.GetSnapshot());
+      const snap = await b.TrayService.GetSnapshot();
+      this.snapshot.set({ ...snap, training: snap.training ?? [], models: snap.models ?? [] });
       const docker = await b.DockerService.GetStatus();
       this.services.set(Object.values(docker.services ?? {}));
       this.error.set('');

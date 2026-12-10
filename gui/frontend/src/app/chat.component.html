@@ -10,7 +10,7 @@
       </div>
     }
 
-    @if (reply.isLoading()) {
+    @if (streaming()) {
       <div class="turn">
         @if (liveTurn().thought) {
           <div class="thought">{{ liveTurn().thought }}</div>
@@ -27,7 +27,7 @@
       </div>
     }
 
-    @if (history().length === 0 && !reply.isLoading()) {
+    @if (history().length === 0 && !streaming()) {
       <div class="empty">
         <lthn-brand-mark size="sm"></lthn-brand-mark>
         <p>Chat with the loaded model — reasoning streams in the dim channel, the answer below it.</p>
@@ -39,12 +39,12 @@
     <input
       name="draft"
       [(ngModel)]="draft"
-      [disabled]="reply.isLoading()"
+      [disabled]="streaming()"
       placeholder="Ask the local model…"
       aria-label="Ask the local model"
       autocomplete="off"
     />
-    <button type="submit" class="nbtn" [disabled]="reply.isLoading()">
+    <button type="submit" class="nbtn" [disabled]="streaming()">
       <lthn-icon name="paper-plane" size="11"></lthn-icon> Send
     </button>
   </form>
