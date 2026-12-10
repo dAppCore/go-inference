@@ -1586,6 +1586,12 @@ func includedHash(root string, included []string) core.Result {
 	if mediumErr != nil {
 		return core.Fail(core.E("workspace.includedHash", "failed to open reviewed source medium", mediumErr))
 	}
+	// The medium holds an os.Root, an open handle on root: leaked, it pinned
+	// the reviewed tree until GC, and Windows won't remove a directory while
+	// any handle on it is open.
+	if closer, ok := medium.(interface{ Close() error }); ok {
+		defer closer.Close()
+	}
 	entries := make([]string, 0, len(included))
 	for _, path := range included {
 		if path == "" || core.PathIsAbs(path) || path == ".." || core.HasPrefix(path, "../") || core.HasPrefix(path, `..\`) {

@@ -118,8 +118,8 @@ func (a *Agent) resolveCheckpointPath(ctx context.Context, target string) core.R
 	remoteDir := target
 	filename := "adapters.safetensors"
 	if core.HasSuffix(target, ".safetensors") {
-		remoteDir = core.PathDir(target)
-		filename = core.PathBase(target)
+		remoteDir = remotePathDir(target)
+		filename = remotePathBase(target)
 	}
 
 	dirname := remoteDir
@@ -129,13 +129,13 @@ func (a *Agent) resolveCheckpointPath(ctx context.Context, target string) core.R
 		}
 	}
 	if dirname == "" {
-		dirname = core.PathBase(remoteDir)
+		dirname = remotePathBase(remoteDir)
 	}
 	if dirname == "" {
 		dirname = target
 	}
 	if core.HasPrefix(dirname, "/") {
-		dirname = core.PathBase(dirname)
+		dirname = remotePathBase(dirname)
 	}
 
 	modelTag, labelPrefix, stem := AdapterMeta(dirname)
@@ -165,7 +165,7 @@ func (a *Agent) resolveCheckpointPath(ctx context.Context, target string) core.R
 // path exactly, or uniquely by basename when exact matching is unavailable.
 func matchCheckpointTarget(checkpoints []Checkpoint, target string) (Checkpoint, bool) {
 	var baseMatches []Checkpoint
-	targetBase := core.PathBase(target)
+	targetBase := remotePathBase(target)
 
 	for _, cp := range checkpoints {
 		if target == cp.RemoteDir || target == cp.Dirname {
@@ -174,11 +174,11 @@ func matchCheckpointTarget(checkpoints []Checkpoint, target string) (Checkpoint,
 		if equalsPathJoin(target, cp.RemoteDir, cp.Filename) {
 			return cp, true
 		}
-		if targetBase != "" && targetBase == core.PathBase(cp.RemoteDir) {
+		if targetBase != "" && targetBase == remotePathBase(cp.RemoteDir) {
 			baseMatches = append(baseMatches, cp)
 			continue
 		}
-		if targetBase != "" && targetBase == core.PathBase(cp.Dirname) {
+		if targetBase != "" && targetBase == remotePathBase(cp.Dirname) {
 			baseMatches = append(baseMatches, cp)
 		}
 	}
@@ -280,4 +280,38 @@ func (a *Agent) influxClient() *datapipe.InfluxClient {
 	}
 	a.influx = datapipe.NewInfluxClient(url, db)
 	return a.influx
+}
+
+// remotePathBase and remotePathDir split a path on the M3 host, which is POSIX
+// whatever this machine is: core.PathBase/PathDir use the local separator and
+// turn "/base/adapters-99b" into "\\base\\adapters-99b" on Windows.
+//
+//	remotePathBase("/base/adapters-27b/x.safetensors") // "x.safetensors"
+//	remotePathDir("/base/adapters-27b/x.safetensors")  // "/base/adapters-27b"
+func remotePathBase(p string) string {
+	p = core.TrimSuffix(p, "/")
+	if i := lastSlash(p); i >= 0 {
+		return p[i+1:]
+	}
+	return p
+}
+
+func remotePathDir(p string) string {
+	i := lastSlash(p)
+	switch {
+	case i < 0:
+		return "."
+	case i == 0:
+		return "/"
+	}
+	return p[:i]
+}
+
+func lastSlash(p string) int {
+	for i := len(p) - 1; i >= 0; i-- {
+		if p[i] == '/' {
+			return i
+		}
+	}
+	return -1
 }

@@ -90,7 +90,7 @@ func TestMetricsDir_Good_HonoursEnvPrecedence(t *testing.T) {
 		t.Fatalf("metricsDir() with HOME = %q, want %q", got, want)
 	}
 
-	testenv.SetHome(t, "")
+	t.Setenv("HOME", "") // HOME alone: SetHome would clear USERPROFILE too on Windows
 	got = requireMetricsDir(t, metricsDir())
 	if want := core.JoinPath("/userprofile", "Lethean", "lem", "ai", "metrics"); got != want {
 		t.Fatalf("metricsDir() with USERPROFILE = %q, want %q", got, want)

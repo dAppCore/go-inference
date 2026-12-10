@@ -1029,7 +1029,7 @@ func TestRun_Orchestrator_Retry_Good(t *testing.T) {
 			fixture.adapter.mu.Unlock()
 			orchestratorAssertContinuationOrder(t, built.Continuation, "Make a tested change", "earlier durable output")
 			worktrees := orchestratorRunGit(t, project.ClonePath, "worktree", "list", "--porcelain")
-			core.AssertEqual(t, 1, core.Count(worktrees, parent.Worktree))
+			core.AssertEqual(t, 1, core.Count(core.PathToSlash(worktrees), core.PathToSlash(parent.Worktree))) // git lists C:/… on Windows
 			orchestratorAssertNoControlFiles(t, item.Repository, parent.Worktree)
 			writeResult := core.WriteFile(core.PathJoin(parent.Worktree, "durable-child.txt"), []byte("child\n"), 0o600)
 			core.AssertTrue(t, writeResult.OK, writeResult.Error())
@@ -1529,7 +1529,10 @@ func TestRunOrchestratorPreparationCleanupRecoveryFailsClosedUntilCloseRetry(t *
 	core.AssertEqual(t, work.RunPreparing, stored.Value.(work.Run).Status)
 	firstClose := fixture.orchestrator.Close()
 	core.AssertFalse(t, firstClose.OK)
-	core.AssertContains(t, firstClose.Error(), worktreePath)
+	// The path sits inside the JSON recovery receipt, so it's matched as
+	// JSON spells it (on Windows every backslash is doubled).
+	quotedWorktree := core.JSONMarshalString(worktreePath)
+	core.AssertContains(t, firstClose.Error(), quotedWorktree[1:len(quotedWorktree)-1])
 	fixture.server.mu.Lock()
 	serverClosed := fixture.server.closed
 	fixture.server.mu.Unlock()

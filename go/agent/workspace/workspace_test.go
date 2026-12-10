@@ -328,6 +328,10 @@ func workspaceNewFixture(t *testing.T) workspaceFixture {
 	if filesErr != nil {
 		t.Fatalf("NewSandboxed failed: %s", filesErr)
 	}
+	// The medium holds an open handle on root (an os.Root); Windows won't
+	// let TempDir remove a directory with one open. Cleanups run LIFO, so
+	// this closes it before TempDir's RemoveAll.
+	t.Cleanup(func() { _ = files.(interface{ Close() error }).Close() })
 	runner := &workspaceTestRunner{}
 	serverRoot := core.PathJoin(t.TempDir(), "private repos")
 	core.AssertTrue(t, core.MkdirAll(serverRoot, 0o700).OK)

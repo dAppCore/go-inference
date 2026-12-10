@@ -349,6 +349,14 @@ func writeOllamaGenerateFrame(w io.Writer, buf []byte, model, response string) [
 // Fast path: scan for the first byte that needs escaping and bulk-copy the safe
 // run, so the common all-safe delta is a single append. Equivalence is locked
 // by FuzzAppendJSONStringHTML against core.JSONMarshalString.
+// jsonInvalidUTF8 is how encoding/json writes an invalid UTF-8 byte: "\\ufffd"
+// up to Go 1.26, the raw U+FFFD from 1.27 (json/v2 underneath). Asked once,
+// so the parity holds on whichever Go builds this.
+var jsonInvalidUTF8 = func() []byte {
+	quoted := core.JSONMarshalString("\xff")
+	return []byte(quoted[1 : len(quoted)-1])
+}()
+
 func appendJSONStringHTML(buf []byte, s string) []byte {
 	buf = append(buf, '"')
 	start := 0
@@ -383,12 +391,12 @@ func appendJSONStringHTML(buf []byte, s string) []byte {
 		}
 		c, size := utf8.DecodeRuneInString(s[i:])
 		if c == utf8.RuneError && size == 1 {
-			// Invalid UTF-8 byte — encoding/json emits the escaped
-			// replacement char, not the raw � rune bytes.
+			// Invalid UTF-8 byte: the replacement char, spelt as this Go's
+			// encoding/json spells it (escaped up to Go 1.26, raw from 1.27).
 			if start < i {
 				buf = append(buf, s[start:i]...)
 			}
-			buf = append(buf, '\\', 'u', 'f', 'f', 'f', 'd')
+			buf = append(buf, jsonInvalidUTF8...)
 			i += size
 			start = i
 			continue

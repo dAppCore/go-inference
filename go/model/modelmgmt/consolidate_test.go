@@ -9,6 +9,9 @@ import (
 
 func installConsolidateScripts(t *core.T, sshBody, scpBody string) {
 	t.Helper()
+	if core.OS() == "windows" {
+		t.Skip("the fake ssh/scp are sh scripts on a ':'-joined PATH")
+	}
 	dir := t.TempDir()
 	ssh := core.JoinPath(dir, "ssh")
 	scp := core.JoinPath(dir, "scp")
