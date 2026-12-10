@@ -161,7 +161,7 @@ func (inspector inspectorState) View(target app, width, height int) string {
 // inspector style, exactly as the raw builder text previously inherited it
 // from fitPane.
 func inspectorTheme(styles uiStyles) *html.TermTheme {
-	theme := html.DefaultTermTheme()
+	theme := html.TermThemeFor(true)
 	theme.Text = styles.inspector
 	theme.Classes = map[string]style.Style{
 		"inspector-title": styles.title,

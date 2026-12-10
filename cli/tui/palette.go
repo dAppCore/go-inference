@@ -226,7 +226,7 @@ func commandPaletteBindings(palette *commandPalette, width int) ctml.Bindings {
 // same bypass datalist.ctml uses to borrow the overlay band chrome from a
 // primary panel.
 func commandPaletteTheme(styles uiStyles) *html.TermTheme {
-	theme := html.DefaultTermTheme()
+	theme := html.TermThemeFor(true)
 	theme.Text = styles.answer
 	theme.Heading = styles.title
 	theme.Header = style.New()

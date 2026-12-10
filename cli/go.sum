@@ -174,8 +174,8 @@ github.com/dappcore/go-process/go v0.17.1 h1:NVhRHORFBqL3lBJ94tueDkdRC+fuNXD86XX
 github.com/dappcore/go-process/go v0.17.1/go.mod h1:1j9is86JtYFHnNdeSP8ArMUJFt0PYSJclTPxn/V1W34=
 github.com/dappcore/go-ratelimit/go v0.13.0 h1:yfOga9IaIIDxT/dNi2MHo+bh15NWVSs2x5HOoszcHRc=
 github.com/dappcore/go-ratelimit/go v0.13.0/go.mod h1:SwW4uJI8VLLdbZm/YlxYaEVUWTuzZ4+vBq0E4MjDDQg=
-github.com/dappcore/go-render/go v0.22.0 h1:JZpwSpi78i+22CmgGD/VgJPRfPTxZF4wnINME9PgVv0=
-github.com/dappcore/go-render/go v0.22.0/go.mod h1:HVIIMWvTpS47QjlO59VDIPtpVY+mVQ9tEtEoTQmjqDY=
+github.com/dappcore/go-render/go v0.22.1 h1:OOzl3i4kJGLtamIZT6Xtn1TOWr/+joexzL9XpB7tFU4=
+github.com/dappcore/go-render/go v0.22.1/go.mod h1:HVIIMWvTpS47QjlO59VDIPtpVY+mVQ9tEtEoTQmjqDY=
 github.com/dappcore/go-store/go v0.16.0 h1:e8cKzuQsml58vxS1ZmB63Nav60ptrjhE1MoqJYFMnUc=
 github.com/dappcore/go-store/go v0.16.0/go.mod h1:SLl0iW/u3xvv3tY01nt5E8FVUIeHSEAelgNsQ16q+Nk=
 github.com/dappcore/go-update/go v0.14.0 h1:XitODCQNG6CedM4EIA6iCpvMuUHnl+cklH5h48OK51E=

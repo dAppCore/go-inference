@@ -58,6 +58,7 @@ func TestAppFiles_Good(t *testing.T) {
 	if !ok {
 		t.Fatalf("openAppFilesAt value = %T, want appFiles", result.Value)
 	}
+	t.Cleanup(func() { _ = files.Medium.(interface{ Close() error }).Close() }) // an open handle on root
 	for _, directory := range []string{appWorkspacesPath, files.Paths.Packs, files.Paths.Exports, appJudgesPath} {
 		if !files.Medium.IsDir(directory) {
 			t.Errorf("medium directory %q was not created", directory)
@@ -113,7 +114,7 @@ func TestAppFiles_Ugly(t *testing.T) {
 // a second call against the same HOME.
 func TestOpenJudgesDir_Good(t *testing.T) {
 	home := t.TempDir()
-	t.Setenv("HOME", home)
+	setTestHome(t, home)
 
 	want := core.Path(home, ".lem", "judges")
 
@@ -142,8 +143,16 @@ func TestOpenJudgesDir_Bad(t *testing.T) {
 	if err := os.WriteFile(blocker, []byte("not a directory"), 0o600); err != nil {
 		t.Fatalf("write blocker fixture: %v", err)
 	}
-	t.Setenv("HOME", blocker)
+	setTestHome(t, blocker)
 
 	result := OpenJudgesDir()
 	core.AssertFalse(t, result.OK, "OpenJudgesDir over a blocked root must fail")
+}
+
+// setTestHome points the home directory at dir: HOME, and on Windows
+// USERPROFILE, which is what core.UserHomeDir reads there.
+func setTestHome(t *testing.T, dir string) {
+	t.Helper()
+	t.Setenv("HOME", dir)
+	t.Setenv("USERPROFILE", dir)
 }

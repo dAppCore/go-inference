@@ -81,7 +81,7 @@ require (
 	github.com/dappcore/go-container/go v0.14.0
 	github.com/dappcore/go-io/go v0.16.3
 	github.com/dappcore/go-process/go v0.17.1
-	github.com/dappcore/go-render/go v0.22.0
+	github.com/dappcore/go-render/go v0.22.1
 	github.com/dappcore/go-store/go v0.16.0
 	github.com/dappcore/go-update/go v0.14.0
 	github.com/dappcore/orm/go v0.2.0

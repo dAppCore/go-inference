@@ -810,7 +810,7 @@ func OpenDatasetStore() core.Result {
 	// subdirectories) before the DuckDB adapter ever touches it — the same
 	// preparation loadDefaultWorkspace runs for lem.duckdb, applied here to
 	// datasets.duckdb's separate root-relative path.
-	if ensured := openAppFilesAt(paths.Root); !ensured.OK {
+	if ensured := ensureAppLayout(paths.Root); !ensured.OK {
 		return core.Fail(core.E("tui.OpenDatasetStore", "ensure application layout", resultError(ensured)))
 	}
 	return newDuckDatasetStore(paths.Datasets)

@@ -828,6 +828,7 @@ func TestAgentAdapterDurableCleanupRecoveryAfterTransientPersistenceFailureReope
 	if filesErr != nil {
 		t.Fatalf("construct cleanup recovery workspace medium: %s", filesErr)
 	}
+	t.Cleanup(func() { _ = files.(interface{ Close() error }).Close() }) // an os.Root handle: Windows won't remove a dir with one open
 	runner := &agentAdapterRecoveryGitRunner{}
 	server := &agentAdapterRecoveryGitServer{root: core.PathJoin(root, "private-git")}
 	managerIDs := &agentAdapterRecoveryIDs{prefix: "review-"}
@@ -917,6 +918,7 @@ func TestAgentAdapterDurableCleanupRecoveryAfterTransientPersistenceFailureReope
 	if restartedFilesErr != nil {
 		t.Fatalf("construct restarted cleanup workspace medium: %s", restartedFilesErr)
 	}
+	t.Cleanup(func() { _ = restartedFiles.(interface{ Close() error }).Close() }) // an os.Root handle: Windows won't remove a dir with one open
 	restartedRunner := &agentAdapterRecoveryGitRunner{}
 	restartedServer := &agentAdapterRecoveryGitServer{root: server.root}
 	restartedManagerIDs := &agentAdapterRecoveryIDs{prefix: "restart-review-"}
@@ -941,7 +943,8 @@ func TestAgentAdapterDurableCleanupRecoveryAfterTransientPersistenceFailureReope
 	guardedReview := restartedEngine.ReviewChanges(context.Background(), run.ID)
 	core.AssertFalse(t, guardedReview.OK)
 	core.AssertContains(t, guardedReview.Error(), "retained review cleanup recovery")
-	core.AssertContains(t, guardedReview.Error(), receipt.Worktree)
+	quotedWorktree := core.JSONMarshalString(receipt.Worktree) // inside the JSON receipt: backslashes doubled on Windows
+	core.AssertContains(t, guardedReview.Error(), quotedWorktree[1:len(quotedWorktree)-1])
 	restartedManagerIDs.mu.Lock()
 	managerIDCountAfterGuard := restartedManagerIDs.next
 	restartedManagerIDs.mu.Unlock()
@@ -1137,6 +1140,7 @@ func newDurableResumeReceiptEngine(t *testing.T, store orchestrator.Store, at ti
 	if filesErr != nil {
 		t.Fatalf("construct durable receipt workspace medium: %v", filesErr)
 	}
+	t.Cleanup(func() { _ = files.(interface{ Close() error }).Close() }) // an os.Root handle: Windows won't remove a dir with one open
 	managerResult := workspace.NewManager(workspace.ManagerOptions{
 		Root: workspaceRoot, Files: files, Git: agentAdapterDirectGitRunner{}, Server: &fixtureGitServer{},
 		IDs: func() string { return "durable-review" }, Now: func() time.Time { return at },

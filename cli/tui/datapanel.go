@@ -594,7 +594,7 @@ func dataListBindings(panel *dataPanel, width int) ctml.Bindings {
 // with no filter widget between them the bands join back into the
 // contiguous list this panel always drew.
 func dataListTheme(styles uiStyles) *html.TermTheme {
-	theme := html.DefaultTermTheme()
+	theme := html.TermThemeFor(true)
 	theme.Text = styles.answer
 	theme.Header = style.New()
 	theme.Footer = style.New()
@@ -690,7 +690,7 @@ func (panel *dataPanel) dataDetailBindings(width int) ctml.Bindings {
 // palette, so the .ctml render reuses uiStyles paint exactly — no colours
 // of its own.
 func dataDetailTheme(styles uiStyles) *html.TermTheme {
-	theme := html.DefaultTermTheme()
+	theme := html.TermThemeFor(true)
 	theme.Text = styles.answer
 	theme.Classes = map[string]style.Style{
 		"detail-empty":   styles.status,

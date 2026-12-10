@@ -661,6 +661,10 @@ func TestAppShutdownPreservesAllCloseErrors_Ugly(t *testing.T) {
 	if model.closes.Load() != 1 {
 		t.Fatalf("underlying model Close calls = %d, want 1", model.closes.Load())
 	}
+	// The failed shutdown keeps state and repository for a retry; release them
+	// here (state.db stays open otherwise, and Windows can't clean TempDir).
+	_ = resources.State.Close()
+	_ = resources.Repository.Close()
 }
 
 func TestAppShutdownRetriesAgentOwnershipBeforeClosingDependencies(t *testing.T) {

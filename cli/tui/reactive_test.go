@@ -122,7 +122,7 @@ func testReactivePaths(t *testing.T) appPaths {
 	if !ok {
 		t.Fatalf("appPathsAt value = %T, want appPaths", result.Value)
 	}
-	if err := os.MkdirAll(paths.Root+"/"+paths.Workspaces, 0700); err != nil {
+	if err := os.MkdirAll(paths.Workspaces, 0700); err != nil { // already absolute: under Root
 		t.Fatalf("create workspace state directory: %v", err)
 	}
 	return paths
