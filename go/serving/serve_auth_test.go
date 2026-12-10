@@ -97,6 +97,9 @@ func TestWriteAdminToken_Good(t *testing.T) {
 	if !stat.OK {
 		t.Fatalf("stat: %v", stat.Value)
 	}
+	if core.OS() == "windows" {
+		return // no POSIX mode bits: the profile directory's ACL is what guards it
+	}
 	if info, ok := stat.Value.(interface{ Mode() core.FileMode }); ok {
 		if perm := info.Mode().Perm(); perm != 0o600 {
 			t.Fatalf("token file mode = %o, want 0600", perm)

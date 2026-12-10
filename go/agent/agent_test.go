@@ -889,3 +889,20 @@ func TestAgent_Agent_Influx_Ugly(t *core.T) {
 	second := agent.Influx()
 	core.AssertEqual(t, first, second)
 }
+
+func TestAgent_remotePathBase_Good(t *core.T) {
+	core.AssertEqual(t, "x.safetensors", remotePathBase("/base/adapters-27b/x.safetensors"))
+	core.AssertEqual(t, "adapters-27b", remotePathBase("/base/adapters-27b/"))
+}
+
+func TestAgent_remotePathBase_Ugly(t *core.T) {
+	// A backslash is part of a POSIX name, not a separator.
+	core.AssertEqual(t, `a\b`, remotePathBase(`/x/a\b`))
+	core.AssertEqual(t, "plain", remotePathBase("plain"))
+}
+
+func TestAgent_remotePathDir_Good(t *core.T) {
+	core.AssertEqual(t, "/base/adapters-27b", remotePathDir("/base/adapters-27b/x.safetensors"))
+	core.AssertEqual(t, "/", remotePathDir("/x"))
+	core.AssertEqual(t, ".", remotePathDir("x"))
+}

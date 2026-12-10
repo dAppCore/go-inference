@@ -234,3 +234,18 @@ func TestTokenizer_WorldTokenizer_EOS_Good(t *testing.T) {
 		t.Fatalf("EOS() = %d, want 0 (<|rwkv_tokenizer_end_of_text|>, bos=eos=pad)", got)
 	}
 }
+
+// TestTokenizer_parseWorldTokenizerHex_Ugly proves a CRLF vocab parses the same as LF.
+func TestTokenizer_parseWorldTokenizerHex_Ugly(t *testing.T) {
+	lf, err := parseWorldTokenizerHex("61\n6162\n")
+	if err != nil {
+		t.Fatalf("LF: %v", err)
+	}
+	crlf, err := parseWorldTokenizerHex("61\r\n6162\r\n")
+	if err != nil {
+		t.Fatalf("CRLF: %v", err)
+	}
+	if len(lf.toBytes) != 2 || len(crlf.toBytes) != 2 || string(crlf.toBytes[2]) != "ab" {
+		t.Fatalf("CRLF vocab = %v, want the LF table %v", crlf.toBytes, lf.toBytes)
+	}
+}

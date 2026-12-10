@@ -151,7 +151,7 @@ func TestServing_ServeProfile_ResolveServeDraftBlock_Good(t *testing.T) {
 // tuned-profile directory — ~/Lethean/lem/tuning, the path tune writes to and
 // serve resolves from.
 func TestServing_ServeProfile_StandardTuningProfileDir_Good(t *testing.T) {
-	if got := standardTuningProfileDir(); !core.HasSuffix(got, core.JoinPath("Lethean", "lem", "tuning")) {
+	if got := standardTuningProfileDir(); !core.HasSuffix(core.PathToSlash(got), core.JoinPath("Lethean", "lem", "tuning")) {
 		t.Fatalf("standardTuningProfileDir = %q, want a .../Lethean/lem/tuning path", got)
 	}
 }

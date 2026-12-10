@@ -1,0 +1,3 @@
+# Embedded data is read byte for byte: never let git rewrite its line endings
+# (autocrlf on Windows turned the rwkv7 vocab's LF into CRLF).
+go/model/arch/rwkv7/data/** -text

@@ -84,6 +84,7 @@ func parseWorldTokenizerHex(text string) (*WorldTokenizer, error) {
 	tok := &WorldTokenizer{root: &trieNode{}, toBytes: make(map[int32][]byte), toID: make(map[string]int32)}
 	id := int32(0)
 	for _, line := range lines {
+		line = core.TrimSuffix(line, "\r") // a CRLF checkout (git autocrlf on Windows)
 		if line == "" {
 			continue
 		}

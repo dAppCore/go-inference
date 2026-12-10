@@ -248,10 +248,11 @@ func TestTrainCheckpoint_LoadResumeMetadata_Ugly(t *testing.T) {
 }
 
 // --- checkpointMetadataPath ---
+// (local paths: native separators, compared in slash form)
 
 // Good: a plain directory path gets the sidecar joined inside it.
 func TestCheckpointMetadataPath_Good(t *testing.T) {
-	if got := checkpointMetadataPath("/ckpt/step-1"); got != "/ckpt/step-1/train_checkpoint.json" {
+	if got := core.PathToSlash(checkpointMetadataPath("/ckpt/step-1")); got != "/ckpt/step-1/train_checkpoint.json" {
 		t.Fatalf("checkpointMetadataPath(dir) = %q, want /ckpt/step-1/train_checkpoint.json", got)
 	}
 }
@@ -259,7 +260,7 @@ func TestCheckpointMetadataPath_Good(t *testing.T) {
 // Bad: a .safetensors file path places the sidecar in the PARENT dir,
 // never inside the file path itself.
 func TestCheckpointMetadataPath_Bad(t *testing.T) {
-	if got := checkpointMetadataPath("/ckpt/adapter.safetensors"); got != "/ckpt/train_checkpoint.json" {
+	if got := core.PathToSlash(checkpointMetadataPath("/ckpt/adapter.safetensors")); got != "/ckpt/train_checkpoint.json" {
 		t.Fatalf("checkpointMetadataPath(.safetensors) = %q, want /ckpt/train_checkpoint.json", got)
 	}
 }
@@ -267,10 +268,10 @@ func TestCheckpointMetadataPath_Bad(t *testing.T) {
 // Ugly: a bare filename with no directory component still resolves
 // cleanly for both the directory and .safetensors branches.
 func TestCheckpointMetadataPath_Ugly(t *testing.T) {
-	if got := checkpointMetadataPath("adapter.safetensors"); got != "train_checkpoint.json" {
+	if got := core.PathToSlash(checkpointMetadataPath("adapter.safetensors")); got != "train_checkpoint.json" {
 		t.Fatalf("checkpointMetadataPath(bare .safetensors) = %q, want train_checkpoint.json", got)
 	}
-	if got := checkpointMetadataPath("ckpt"); got != "ckpt/train_checkpoint.json" {
+	if got := core.PathToSlash(checkpointMetadataPath("ckpt")); got != "ckpt/train_checkpoint.json" {
 		t.Fatalf("checkpointMetadataPath(bare dir) = %q, want ckpt/train_checkpoint.json", got)
 	}
 }
