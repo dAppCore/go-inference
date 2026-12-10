@@ -99,7 +99,7 @@ func TestLoadDefaultWorkspaceContext_UnhardenedRuntimeFailsBeforeStateMutation(t
 		t.Skip("linked inference module exposes the hardened runtime contract")
 	}
 	home := t.TempDir()
-	t.Setenv("HOME", home)
+	setTestHome(t, home)
 	result := loadDefaultWorkspaceContext(context.Background())
 	core.AssertFalse(t, result.OK)
 	core.AssertContains(t, result.Error(), "release/update")
@@ -110,7 +110,7 @@ func TestLoadDefaultWorkspaceContext_UnhardenedRuntimeFailsBeforeStateMutation(t
 
 func TestLoadDefaultCheckWorkspaceContext_BypassesNativeRuntimeContract(t *testing.T) {
 	home := t.TempDir()
-	t.Setenv("HOME", home)
+	setTestHome(t, home)
 	result := loadDefaultCheckWorkspaceContext(context.Background())
 	core.AssertTrue(t, result.OK, result.Error())
 	resources, ok := result.Value.(*workspaceResources)

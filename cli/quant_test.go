@@ -271,7 +271,7 @@ func TestDefaultOutDir(t *testing.T) {
 		{"no dense tag kept", "/models/gemma-4bit", "gguf-q4_k_m", "/models/gemma-4bit-gguf-q4_k_m"},
 	} {
 		t.Run(tc.name, func(t *testing.T) {
-			if got := defaultOutDir(tc.src, tc.suffix); got != tc.want {
+			if got := core.PathToSlash(defaultOutDir(tc.src, tc.suffix)); got != tc.want { // local path: native separators
 				t.Errorf("defaultOutDir(%q, %q) = %q, want %q", tc.src, tc.suffix, got, tc.want)
 			}
 		})

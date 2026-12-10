@@ -114,7 +114,8 @@ func drainTokens(seq iter.Seq[inference.Token]) []string {
 func TestModelFingerprint(t *testing.T) {
 	t.Run("Good/absolute path", func(t *testing.T) {
 		got := modelFingerprint("/models/gemma-4-e2b-it-4bit")
-		if got != "path:/models/gemma-4-e2b-it-4bit" {
+		// The absolute form of the path (on Windows that gains the drive).
+		if want := "path:" + core.PathAbs("/models/gemma-4-e2b-it-4bit").String(); got != want {
 			t.Errorf("modelFingerprint = %q", got)
 		}
 	})

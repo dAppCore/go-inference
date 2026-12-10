@@ -154,8 +154,26 @@ func OpenJudgesDir() core.Result {
 	if !ok {
 		return core.Fail(core.E("tui.OpenJudgesDir", "invalid application paths result", nil))
 	}
-	if ensured := openAppFilesAt(paths.Root); !ensured.OK {
+	if ensured := ensureAppLayout(paths.Root); !ensured.OK {
 		return core.Fail(core.E("tui.OpenJudgesDir", "ensure application layout", resultError(ensured)))
 	}
 	return core.Ok(paths.Judges)
+}
+
+// ensureAppLayout makes sure root's standard layout exists and lets go of the
+// medium it opened to do so: that medium holds an open handle on root, and
+// dropping it leaked the handle (Windows then can't remove or rename root).
+//
+//	if r := ensureAppLayout(paths.Root); !r.OK { return r }
+func ensureAppLayout(root string) core.Result {
+	opened := openAppFilesAt(root)
+	if !opened.OK {
+		return opened
+	}
+	if files, ok := opened.Value.(appFiles); ok {
+		if closer, ok := files.Medium.(interface{ Close() error }); ok {
+			_ = closer.Close()
+		}
+	}
+	return core.Ok(nil)
 }

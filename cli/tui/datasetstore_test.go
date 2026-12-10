@@ -408,7 +408,7 @@ func TestDuckDatasetStore_TempRootIsolation(t *testing.T) {
 // there in the second).
 func TestOpenDatasetStore_Good(t *testing.T) {
 	home := t.TempDir()
-	t.Setenv("HOME", home)
+	setTestHome(t, home)
 
 	first := OpenDatasetStore()
 	core.RequireTrue(t, first.OK, "OpenDatasetStore first open")
@@ -446,7 +446,7 @@ func TestOpenDatasetStore_Bad(t *testing.T) {
 	if err := os.WriteFile(blocker, []byte("not a directory"), 0o600); err != nil {
 		t.Fatalf("write blocker fixture: %v", err)
 	}
-	t.Setenv("HOME", blocker)
+	setTestHome(t, blocker)
 
 	result := OpenDatasetStore()
 	core.AssertFalse(t, result.OK, "OpenDatasetStore over a blocked root must fail")

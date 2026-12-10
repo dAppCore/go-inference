@@ -43,7 +43,7 @@ func adminTokenFile(home string) string {
 // idempotently; rotate replaces it with a different one.
 func TestRunServeCommand_AdminToken(t *testing.T) {
 	home := t.TempDir()
-	t.Setenv("HOME", home)
+	setTestHome(t, home)
 	tokenFile := adminTokenFile(home)
 
 	// First print generates the token (the file did not exist).
@@ -90,7 +90,7 @@ func TestRunServeCommand_AdminTokenFailClosed(t *testing.T) {
 	if r := core.WriteFile(blocker, []byte("not a directory"), 0o644); !r.OK {
 		t.Fatalf("write blocker: %v", r.Err())
 	}
-	t.Setenv("HOME", blocker)
+	setTestHome(t, blocker)
 
 	var stdout, stderr bytes.Buffer
 	if code := runServeCommand(context.Background(), []string{"--print-admin-token"}, &stdout, &stderr); code != 1 {
@@ -105,7 +105,7 @@ func TestRunServeCommand_AdminTokenFailClosed(t *testing.T) {
 // TestRunServeCommand_AdminTokenFailClosed's boundary: no test in this file
 // boots a real server), so it is safe to run without a model.
 func TestRunServeCommand_CaptureDatasetNotFound(t *testing.T) {
-	t.Setenv("HOME", t.TempDir())
+	setTestHome(t, t.TempDir())
 	var stdout, stderr bytes.Buffer
 	code := runServeCommand(context.Background(), []string{"--capture", "no-such-dataset"}, &stdout, &stderr)
 	if code != 1 {

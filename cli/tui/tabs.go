@@ -104,7 +104,7 @@ func panelBarBindings(active panelID, kind layoutKind) ctml.Bindings {
 // top/bottom — invisible, and one row tall — so the recorded slot boxes
 // tile the rendered strip exactly.
 func panelBarTheme(styles uiStyles) *html.TermTheme {
-	theme := html.DefaultTermTheme()
+	theme := html.TermThemeFor(true)
 	theme.Text = styles.header
 	theme.Sidebar = style.New().
 		Border(style.Border{Left: " ", Right: " "}).

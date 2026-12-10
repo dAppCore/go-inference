@@ -143,7 +143,7 @@ var shellWideCTML []byte
 // any theme chrome would offset that pre-fitted content instead of leaving
 // it byte-exact.
 func shellFrameTheme(styles uiStyles) *html.TermTheme {
-	theme := html.DefaultTermTheme()
+	theme := html.TermThemeFor(true)
 	theme.Header = style.New()
 	theme.Footer = style.New()
 	return theme
@@ -339,7 +339,7 @@ var shellInspectorPairCTML []byte
 // pre-.ctml renderWorkspaceRegion's own styles.separator pane drew (git
 // history), not go-html's own similar-but-different default border colour.
 func inspectorPairTheme(styles uiStyles) *html.TermTheme {
-	theme := html.DefaultTermTheme()
+	theme := html.TermThemeFor(true)
 	theme.Header = style.New().
 		Border(style.Normal(), false, false, true, false).
 		BorderForeground(styles.theme.border)

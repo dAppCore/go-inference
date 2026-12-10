@@ -273,6 +273,13 @@ func (resources *workspaceResources) Close() core.Result {
 		}
 		resources.DatasetStore = nil
 	}
+	// Last: the application root medium holds an open handle on ~/.lem.
+	if closer, ok := resources.Files.(interface{ Close() error }); ok {
+		if err := closer.Close(); err != nil {
+			failures = append(failures, err.Error())
+		}
+		resources.Files = nil
+	}
 	if len(failures) > 0 {
 		return core.Fail(core.E("tui.workspaceResources.Close", core.Join("; ", failures...), nil))
 	}

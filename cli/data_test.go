@@ -22,7 +22,7 @@ import (
 func dataTestHome(t *testing.T) string {
 	t.Helper()
 	home := t.TempDir()
-	t.Setenv("HOME", home)
+	setTestHome(t, home)
 	return home
 }
 
@@ -720,4 +720,13 @@ func buildChatsFixture(t *testing.T, home, user string) {
 	if err := h.EndConversation(convID); err != nil {
 		t.Fatalf("end conversation: %v", err)
 	}
+}
+
+// setTestHome points the home directory at dir: HOME, and USERPROFILE, which
+// is what core.UserHomeDir reads on Windows. HOME alone sent these tests into
+// the real profile there.
+func setTestHome(t *testing.T, dir string) {
+	t.Helper()
+	t.Setenv("HOME", dir)
+	t.Setenv("USERPROFILE", dir)
 }

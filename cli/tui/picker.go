@@ -221,7 +221,7 @@ func truncatePickerTail(value string, width int) string {
 // modelPickerTheme maps the markup's class tokens onto the existing palette,
 // so the .ctml render reuses uiStyles paint exactly — no colours of its own.
 func modelPickerTheme(styles uiStyles) *html.TermTheme {
-	theme := html.DefaultTermTheme()
+	theme := html.TermThemeFor(true)
 	theme.Text = styles.answer
 	theme.Classes = map[string]style.Style{
 		"picker-title":  styles.title,

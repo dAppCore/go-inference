@@ -274,7 +274,8 @@ func TestMain_runList_Ugly(t *core.T) {
 	got := r.Error()
 
 	core.AssertFalse(t, r.OK)
-	core.AssertContains(t, got, "no such file")
+	core.AssertContains(t, got, "nope.model")
+	core.AssertTrue(t, core.IsNotExist(r.Err()), got) // the OS's own wording differs (Windows: "cannot find the file")
 }
 
 func TestMain_runInspect_Good(t *core.T) {

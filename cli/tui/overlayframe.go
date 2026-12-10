@@ -75,8 +75,11 @@ func renderBandLayout(src []byte, width int, theme *html.TermTheme, bindings ...
 // footer band keeps one row of top padding — the blank line every overlay
 // draws above its key hints — so that spacing lives in the theme, not in
 // host composition.
+// The TUI is always midnight (dark), so its themes are built for a dark
+// background and never ask the terminal: a query per render races the event
+// loop for stdin, and on Windows the read of the reply blocks for good.
 func overlayFrameTheme(styles uiStyles) *html.TermTheme {
-	theme := html.DefaultTermTheme()
+	theme := html.TermThemeFor(true)
 	theme.Text = styles.answer
 	theme.Heading = styles.title // the <h2> overlay titles
 	theme.Header = style.New()
