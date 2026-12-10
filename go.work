@@ -1,11 +1,10 @@
 go 1.26.2
 
-// Workspace mode for development. The dappco.re/* dependencies resolve from
-// released module tags (see go/go.mod) — the external/ dappcore submodules were
-// removed. go-inference's own go/ and gui/ modules are local to this workspace;
-// gui pulls github.com/dappcore/go-container/go from the proxy (released go/v0.11.0).
+// Workspace mode for working across go-inference's own modules (go/, cli/,
+// gui/, examples/). Everything else resolves from released module tags, and
+// each sibling requires go/ at a released tag too (go.mod never has replace).
 //
-// CI: GOWORK=off uses go/go.mod tags for reproducible resolution.
+// CI runs the go/ suite with GOWORK=off, so its tags are proven on their own.
 
 use (
 	./cli
