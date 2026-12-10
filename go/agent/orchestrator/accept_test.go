@@ -1083,6 +1083,10 @@ func TestAcceptDurableReviewSurvivesManagerRestart(t *testing.T) {
 	if filesErr != nil {
 		t.Fatalf("NewSandboxed failed: %s", filesErr)
 	}
+	// The medium holds an open handle on root (an os.Root); Windows won't
+	// let TempDir remove a directory with one open. Cleanups run LIFO, so
+	// this closes it before TempDir's RemoveAll.
+	t.Cleanup(func() { _ = files.(interface{ Close() error }).Close() })
 	reopenedResult := workspace.NewManager(workspace.ManagerOptions{
 		Root: root, Files: files, Git: fixture.git, Server: fixture.server,
 		IDs: fixture.ids.New, Now: fixture.clock.Now,

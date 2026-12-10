@@ -66,6 +66,15 @@ func nativeTestEnvironment(t *testing.T, name, value string) {
 	t.Setenv(name, value)
 }
 
+// skipPOSIXProviderScripts skips a test whose fake provider leans on POSIX:
+// trap TERM, msys $! pids, an extensionless #!/bin/sh found on PATH (#44).
+func skipPOSIXProviderScripts(t *testing.T) {
+	t.Helper()
+	if core.OS() == "windows" {
+		t.Skip("POSIX provider script semantics; the Windows launcher is #44")
+	}
+}
+
 func nativeTestScript(t *testing.T, body string) string {
 	t.Helper()
 	directory := core.PathJoin(t.TempDir(), "native scripts with spaces")
@@ -521,6 +530,7 @@ func TestNativeExplicitEnvironmentOverride(t *testing.T) {
 }
 
 func TestNativeShutdownKillsProcessGroup(t *testing.T) {
+	skipPOSIXProviderScripts(t)
 	launcher := nativeTestLauncher(t, "PATH")
 	script := nativeTestScript(t, "trap '' TERM\n/bin/sh -c 'trap \"\" TERM; while :; do /bin/sleep 1; done' &\nchild=$!\nprintf 'child:%s\\n' \"$child\"\nwhile :; do /bin/sleep 1; done\n")
 	childChannel := make(chan int, 1)
@@ -553,6 +563,7 @@ func TestNativeShutdownKillsProcessGroup(t *testing.T) {
 }
 
 func TestNativeLauncherCloseJoinsProcesses(t *testing.T) {
+	skipPOSIXProviderScripts(t)
 	service := nativeTestService(t, true)
 	result := NewNativeLauncher(service, []string{"PATH"})
 	core.AssertTrue(t, result.OK, result.Error())
@@ -571,6 +582,7 @@ func TestNativeLauncherCloseJoinsProcesses(t *testing.T) {
 }
 
 func TestNativeAdaptersEndToEndLifecycleReceipt(t *testing.T) {
+	skipPOSIXProviderScripts(t)
 	for _, providerName := range []string{"codex", "claude", "opencode"} {
 		t.Run(providerName, func(t *testing.T) {
 			fixture := newOrchestratorFixture(t)
@@ -639,6 +651,7 @@ func TestNativeAdaptersEndToEndLifecycleReceipt(t *testing.T) {
 }
 
 func TestNativeInterruptionRecoveryAndResumeReceipt(t *testing.T) {
+	skipPOSIXProviderScripts(t)
 	fixture := newOrchestratorFixture(t)
 	executable := nativeInterruptedReceiptScript(t)
 	nativeReceiptRuntime(t, fixture, "codex", executable)

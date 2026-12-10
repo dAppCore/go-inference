@@ -893,6 +893,10 @@ func newOrchestratorFixture(t *testing.T) *orchestratorFixture {
 	if mediumErr != nil {
 		t.Fatalf("NewSandboxed failed: %s", mediumErr)
 	}
+	// The medium holds an open handle on root (an os.Root); Windows won't
+	// let TempDir remove a directory with one open. Cleanups run LIFO, so
+	// this closes it before TempDir's RemoveAll.
+	t.Cleanup(func() { _ = medium.(interface{ Close() error }).Close() })
 	git := &orchestratorTestGitRunner{}
 	managerResult := workspace.NewManager(workspace.ManagerOptions{
 		Root: root, Files: medium, Git: git, Server: server,

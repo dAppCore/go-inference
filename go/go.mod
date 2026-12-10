@@ -16,7 +16,7 @@ require (
 	github.com/dappcore/go-i18n/go v0.15.1
 	github.com/dappcore/go-io/go v0.16.3
 	github.com/dappcore/go-log/go v0.14.0
-	github.com/dappcore/go-process/go v0.17.1
+	github.com/dappcore/go-process/go v0.17.2
 	github.com/dappcore/go-ratelimit/go v0.13.0
 	github.com/dappcore/go-store/go v0.16.0
 	github.com/dappcore/mcp/go v0.20.0
